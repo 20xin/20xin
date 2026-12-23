@@ -6,19 +6,18 @@
 
 <p align="center">
   <strong>One stereo file. Up to eight stems. Your mix.</strong><br>
-  脑放声学实验室 · 把一首成品歌重新放上调音台。
+  脑放声学实验室 · 一句话调音，最多八轨
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe">Windows x64 installer</a></strong>
+  <strong><a href="https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe">Download EXE</a></strong>
   · <a href="README.zh-CN.md"><strong>中文介绍</strong></a>
-  · <a href="https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip">Portable ZIP</a>
-  · <a href="https://www.2j8.com/en/">Website</a>
+  · <a href="https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip">Portable&nbsp;ZIP</a>
 </p>
 
 The chorus hits and the singer disappears behind the guitars. All you have is a stereo file. **What if you could reach for the vocal fader?**
 
-**20xinaudio** is a free Windows music player with a real-time mixer. Local AI separates a song into parts you can solo, pan and EQ. Bring out the lead vocal, follow the bass line or switch between two mixes while the song keeps playing.
+**20xinaudio** is a free Windows x64 music player with a real-time mixer. Local AI separates a song into parts you can solo, pan and EQ. Bring out the lead vocal, follow the bass line or switch between two mixes while the song keeps playing.
 
 ![The 20xinaudio mixer with eight music channels, two mic inputs, a backing bus, a vocal bus and the master](images/mixer.png)
 
@@ -32,13 +31,13 @@ You can type that into the player or say it into the command mic. Here’s what 
 
 ![Tuning plan showing the first eight of 26 edits, including the bass EQ, low-band ratio and threshold](images/plan.png)
 
-| Goal | Settings | Listening test |
-| --- | --- | --- |
-| Tighter bass | **−1.6 dB at 85 Hz**, low band at **2.2:1** | Can you hear the end of one bass note before the next kick lands? |
-| Vocals forward | Vocal reverb send **11% → 7.5%**, plus **0.9 dB at 2.48 kHz** | Does the first syllable come through more clearly? |
-| Wider stage | Backing bus width **100% → 110%** and lead vocal width **100% → 85%** | Do the instruments spread out while the singer stays centered? |
+| Goal | What changed and what to listen for |
+| --- | --- |
+| Tighter bass | **−1.6 dB at 85 Hz** and a low-band compression ratio of **2.2:1**.<br>Can you hear the end of one bass note before the next kick lands? |
+| Vocals forward | Vocal reverb send **11% → 7.5%**, plus **0.9 dB at 2.48 kHz**.<br>Does the first syllable come through more clearly? |
+| Wider stage | Backing bus width **100% → 110%** and lead vocal width **100% → 85%**.<br>Do the instruments spread out while the singer stays centered? |
 
-**Why narrow the vocal when you asked for a wider mix?** A tighter center gives the instruments more room on either side. The lead stays in focus as the backing spreads out.
+**Why narrow the vocal when you asked for a wider mix?** The lead stays in focus at the center while the backing spreads out to either side.
 
 Open **Plan** to inspect the target, previous value, new value and reason for each edit. Lock a channel to keep automatic tuning away from it. You can still edit it by hand.
 
@@ -127,11 +126,9 @@ The installer includes the speech models. You can tune by voice without a cloud 
 
 ## Install on Windows
 
-| Download | Choose this when… |
-| --- | --- |
-| **[20xinaudio.exe](https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe)** | You want the installer or are upgrading from 1.1.9 or earlier. Close the old app first. |
-| **[Portable Windows x64 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip)** | You want a self-contained folder. Extract every file to a new directory before launching. |
-| [Release files and checksums](https://github.com/20xin/20xin/releases/latest) | You need SHA256SUMS.txt or the matching FFmpeg source and build information. |
+- **[20xinaudio.exe](https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe)** for first-time installs and upgrades from 1.1.9 or earlier. Close the old app first.
+- **[Portable Windows x64 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip)** for a self-contained folder. Extract every file to a new directory before launching.
+- [Release files and checksums](https://github.com/20xin/20xin/releases/latest) include SHA256SUMS.txt and the matching FFmpeg source and build information.
 
 Use Windows 10 or 11 x64, .NET Framework 4.8 and the [Microsoft Visual C++ x64 runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist). Setup follows the Windows display language and falls back to English. The installer and installed program share the same filename. Keep the installer outside the application folder.
 

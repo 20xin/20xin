@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe">下载 Windows 安装包</a></strong>
-  · <a href="https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip">免安装版</a>
+  <strong><a href="https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe">下载 EXE</a></strong>
+  · <a href="https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip">免安装 ZIP</a>
   · <a href="https://www.2j8.com/">官网</a>
   · <a href="README.md">English</a>
 </p>
@@ -22,9 +22,9 @@
 
 ![分轨混音界面，八路音乐、两路麦克风、伴奏总线、人声总线和总混](images/mixer-zh.png)
 
-<p align="center"><strong>13 条处理链 · 每轨 24 段动态 EQ &nbsp; · &nbsp; 26 种混音风格 · 80 套预设</strong></p>
+<p align="center"><strong>13 条处理链 · 每轨 24 段动态 EQ &nbsp; · &nbsp; 26&nbsp;种混音风格 · 80&nbsp;套预设</strong></p>
 
-## 说一句话，看看调音台动了多少地方
+## 一句话，26 项调整
 
 > **低频收紧一些，人声靠前一点，声场更宽一些。**
 
@@ -32,11 +32,11 @@
 
 ![调音前核对，显示调整对象、原值、目标值、增减量和原因](images/plan-zh.png)
 
-| 想听到的变化 | 这次实际生成的设置 | 试听时留意 |
-| --- | --- | --- |
-| 低频收紧 | 在 **85 Hz 削 1.6 dB**，低频压缩比调到 **2.2:1** | 下一脚底鼓落下时，上一颗贝斯音的尾巴还在拖吗？ |
-| 人声靠前 | 主唱混响发送量从 **11% 降到 7.5%**，在 **2.48 kHz 提升 0.9 dB** | 歌手开口的第一个字，能不能听得更清楚？ |
-| 声场拉宽 | 伴奏总线宽度从 **100% 增到 110%**，主唱轨宽度从 **100% 收窄到 85%** | 两边的乐器铺开以后，正中间的人声还站得稳吗？ |
+| 调音目标 | 这次改了什么，试听时听什么 |
+| --- | --- |
+| 低频收紧 | 在 **85 Hz 削 1.6 dB**，低频压缩比调到 **2.2:1**。<br>下一脚底鼓落下时，上一颗贝斯音的尾巴还在拖吗？ |
+| 人声靠前 | 主唱混响发送量从 **11% 降到 7.5%**，在 **2.48 kHz 提升 0.9 dB**。<br>歌手开口的第一个字，能不能听得更清楚？ |
+| 声场拉宽 | 伴奏总线宽度从 **100% 增到 110%**，主唱轨宽度从 **100% 收窄到 85%**。<br>两边的乐器铺开以后，正中间的人声还站得稳吗？ |
 
 **为什么想要更宽的声场，反而要收窄主唱？** 把两侧的伴奏展开，同时让人声聚在中间，舞台就有了宽度，主唱也不容易听起来散成一片。
 
@@ -130,11 +130,9 @@
 
 ## 下载与升级
 
-| 下载 | 适合谁 |
-| --- | --- |
-| **[20xinaudio.exe 完整安装包](https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe)** | 首次安装，或从 1.1.9 及更早版本升级。升级前请先退出旧版。 |
-| [Windows x64 免安装版](https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip) | 想单独放在一个文件夹使用。请完整解压到新目录再启动。 |
-| [官网直下](https://www.2j8.com/down/20xinaudio.exe) · [发行说明与校验值](https://github.com/20xin/20xin/releases/latest) | 备用下载、SHA256SUMS.txt 和 FFmpeg 对应源码。 |
+- **[20xinaudio.exe 完整安装包](https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe)** 适合首次安装或从 1.1.9 及更早版本升级。升级前请先退出旧版。
+- [Windows x64 免安装版](https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip) 请完整解压到新目录再启动。
+- [官网直下](https://www.2j8.com/down/20xinaudio.exe) · [发行说明与校验值](https://github.com/20xin/20xin/releases/latest) 提供备用下载、SHA256SUMS.txt 和 FFmpeg 对应源码。
 
 支持 Windows 10 / 11 x64，使用 .NET Framework 4.8 和 [Microsoft Visual C++ x64 运行库](https://learn.microsoft.com/zh-cn/cpp/windows/latest-supported-vc-redist)。安装时默认选择系统显示语言，未匹配时默认英文。安装程序和主程序同名，请把安装包放在安装目录之外。
 
