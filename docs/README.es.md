@@ -19,7 +19,7 @@ Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/late
 | **Voces apagadas** | Reduce la acumulación en los medios graves y ajusta la presencia. Tras la separación puedes tratar la voz principal por separado. |
 | **Sibilantes o platillos estridentes** | Usa un de-esser para la voz y EQ dinámica para los agudos. Ajusta el umbral y la reducción máxima para conservar los detalles suaves. |
 | **Centro débil en auriculares** | Ajusta la mezcla cruzada entre canales, la anchura estéreo y el tamaño de la imagen. |
-| **Imagen desplazada en altavoces** | Compensa el retardo entre izquierda y derecha según tu posición. Alinea graves, medios y agudos de forma independiente y centra los graves. |
+| **Imagen desplazada en altavoces** | Compensa el retardo entre izquierda y derecha según tu posición. Alinea graves, medios y agudos de forma indepen&shy;diente y centra los graves. |
 
 Guarda una escena por equipo. Copia A en B y compara el mismo fragmento a una sonoridad similar. El ajuste actúa sobre la señal de reproducción. El resultado depende de los transductores, el ajuste de los auriculares, la colocación y la acústica de la sala.
 
@@ -33,18 +33,18 @@ Guarda una escena por equipo. Copia A en B y compara el mismo fragmento a una so
 | --- | --- |
 | **Mezclador** | 321 ajustes × 13 cadenas + 16 controles globales = **4.189 valores por escena**. Fader de −48 a +12 dB, ganancia de entrada ±18 dB. |
 | **EQ dinámica** | **24 bandas por cadena**. 24 Hz–20 kHz, Q 0,2–14, ganancia ±15 dB en pasos de 0,1 dB, rango dinámico ±12 dB. |
-| **Rutas de EQ** | Estéreo, centro, lados, izquierda o derecha. 8 fuentes de detección. Ataque 0,2–160 ms, recuperación 10–1.800 ms. |
-| **Compresor** | Relación 1:1–20:1, ataque 0,1–250 ms, recuperación 8–2.400 ms. Cadena lateral, compresión paralela, puerta de ruido y transitorios. |
-| **Multibanda** | 3 compresores independientes. Cruces 45–650 Hz y 900 Hz–14,5 kHz. Hasta 12:1 por banda. |
+| **Rutas de EQ** | Estéreo, centro, lados, izquierda o derecha. 8 fuentes de detección. Ataque 0,2–160 ms, recupe&shy;ración 10–1.800 ms. |
+| **Compresor** | Relación 1:1–20:1, ataque 0,1–250 ms, recupe&shy;ración 8–2.400 ms. Cadena lateral, compresión paralela, puerta de ruido y transi&shy;torios. |
+| **Multibanda** | 3 compresores indepen&shy;dientes. Cruces 45–650 Hz y 900 Hz–14,5 kHz. Hasta 12:1 por banda. |
 | **De-esser** | 2,5–14 kHz, atenuación máxima de 18 dB. Escucha aislada de la banda de detección. |
 | **Imagen estéreo** | Anchura 0–200 %, mezcla cruzada 0–80 %, graves mono 0–450 Hz, rotación ±45°. |
-| **Alineación** | 5 retardos independientes para graves, medios, agudos, izquierda y derecha. **0–40 ms en pasos de 0,05 ms**. |
-| **Reverberación y eco** | Prerretardo 0–160 ms, ajuste RT60 0,15–9 s, eco 10–1.500 ms. |
-| **Dos micrófonos** | 16 timbres vocales. Corrección independiente 0–100 %, transposición ±5 semitonos, ajuste fino ±50 cents. La voz atenúa una banda concreta del acompañamiento. |
-| **Limitador** | Techo de −18 a 0 dB, recuperación 10–1.000 ms. |
-| **Mezcla automática** | 26 estilos y 80 presets de efectos. Cambiar de estilo sustituye la mezcla automática anterior y conserva los ajustes manuales. |
-| **Entrada y salida** | Reproductor, interfaz de audio o retorno del sistema. WASAPI compartido o exclusivo. Procesamiento en coma flotante a 48 kHz, sobremuestreo opcional hasta 384 kHz / 32 bits en equipos compatibles. |
-| **Exportación** | WAV PCM de 24 bits, WAV flotante de 32 bits, FLAC de 24 bits, ALAC, MP3 320 kbps, AAC 256 kbps u Opus 192 kbps. Conserva el original. |
+| **Retardos** | 5 retardos indepen&shy;dientes para graves, medios, agudos, izquierda y derecha. **0–40 ms en pasos de 0,05 ms**. |
+| **Reverb y eco** | Prerretardo 0–160 ms, ajuste RT60 0,15–9 s, eco 10–1.500 ms. |
+| **Dos micros** | 16 timbres vocales. Corrección indepen&shy;diente 0–100 %, trans&shy;posición ±5 semitonos, ajuste fino ±50 cents. La voz atenúa una banda concreta del acompa&shy;ñamiento. |
+| **Limitador** | Techo de −18 a 0 dB, recupe&shy;ración 10–1.000 ms. |
+| **Mezcla auto** | 26 estilos y 80 presets de efectos. Cambiar de estilo sustituye la mezcla automática anterior y conserva los ajustes manuales. |
+| **Entrada y salida** | Reproductor, interfaz de audio o retorno del sistema. WASAPI compartido o exclusivo. Procesa&shy;miento en coma flotante a 48 kHz, sobre&shy;muestreo opcional hasta 384 kHz / 32 bits en equipos compatibles. |
+| **Exportar** | WAV PCM de 24 bits, WAV flotante de 32 bits, FLAC de 24 bits, ALAC, MP3 320 kbps, AAC 256 kbps u Opus 192 kbps. Conserva el original. |
 
 [Mezclador](images/mixer.png) · [EQ dinámica](images/dynamic-eq.png) · [Plan de ajustes](images/plan.png) · [Micrófonos](images/vocals.png)
 

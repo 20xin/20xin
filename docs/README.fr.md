@@ -17,7 +17,7 @@ Windows 10 / 11 x64 · [Installation Windows](https://github.com/20xin/20xin/rel
 | **Grave trop léger** | Renforcez le bas du spectre avec un filtre en plateau. Utilisez l’EQ paramétrique pour équilibrer la grosse caisse et la basse. |
 | **Basses qui traînent** | Atténuez la fréquence de résonance. L’EQ dynamique ou la compression des graves limite les crêtes les plus fortes. |
 | **Voix voilée** | Dégagez les bas médiums et réglez la présence. Après séparation, vous pouvez traiter le chant principal seul. |
-| **Sifflantes ou cymbales agressives** | Utilisez un dé-esseur sur la voix et un EQ dynamique sur les aigus. Réglez le seuil et l’atténuation maximale pour préserver les détails à faible niveau. |
+| **Sifflantes ou cymbales agressives** | Utilisez un dé-esseur sur la voix et un EQ dynamique sur les aigus. Réglez le seuil et l’atté&shy;nuation maximale pour préserver les détails à faible niveau. |
 | **Centre creux au casque** | Ajustez le mélange croisé des canaux, la largeur stéréo et la taille de l’image sonore. |
 | **Image décalée sur enceintes** | Réglez le retard gauche et droit au point d’écoute. Alignez séparément les graves, médiums et aigus, puis recentrez les basses. |
 
@@ -34,16 +34,16 @@ Enregistrez une scène par équipement. Copiez A vers B et comparez le même pas
 | **Console** | 321 réglages × 13 chaînes + 16 commandes globales = **4 189 valeurs par scène**. Fader de −48 à +12 dB, gain d’entrée ±18 dB. |
 | **EQ dynamique** | **24 bandes par chaîne**. 24 Hz–20 kHz, Q 0,2–14, gain ±15 dB par pas de 0,1 dB, plage dynamique ±12 dB. |
 | **Routage EQ** | Stéréo, centre, côtés, gauche ou droite. 8 sources de détection. Attaque 0,2–160 ms, relâchement 10–1 800 ms. |
-| **Compresseur** | Ratio 1:1–20:1, attaque 0,1–250 ms, relâchement 8–2 400 ms. Sidechain, compression parallèle, porte de bruit et traitement des transitoires. |
-| **Multibande** | 3 compresseurs indépendants. Coupures 45–650 Hz et 900 Hz–14,5 kHz. Jusqu’à 12:1 par bande. |
-| **Dé-esseur** | 2,5–14 kHz, atténuation maximale de 18 dB. Écoute isolée de la bande de détection. |
+| **Compression** | Ratio 1:1–20:1, attaque 0,1–250 ms, relâchement 8–2 400 ms. Sidechain, compression parallèle, porte de bruit et traitement des transi&shy;toires. |
+| **Multibande** | 3 compres&shy;seurs indé&shy;pendants. Coupures 45–650 Hz et 900 Hz–14,5 kHz. Jusqu’à 12:1 par bande. |
+| **Dé-esseur** | 2,5–14 kHz, atté&shy;nuation maximale de 18 dB. Écoute isolée de la bande de détection. |
 | **Image stéréo** | Largeur 0–200 %, crossfeed 0–80 %, grave mono 0–450 Hz, rotation ±45°. |
-| **Alignement temporel** | 5 retards pour graves, médiums, aigus, gauche et droite. **0–40 ms par pas de 0,05 ms** chacun. |
-| **Réverbération et écho** | Pré-délai 0–160 ms, réglage RT60 0,15–9 s, écho 10–1 500 ms. |
-| **Deux micros** | 16 timbres vocaux. Correction indépendante 0–100 %, transposition ±5 demi-tons, accord fin ±50 cents. La voix atténue une bande de fréquences de l’accompagnement. |
+| **Retards** | 5 retards pour graves, médiums, aigus, gauche et droite. **0–40 ms par pas de 0,05 ms** chacun. |
+| **Réverb et écho** | Pré-délai 0–160 ms, réglage RT60 0,15–9 s, écho 10–1 500 ms. |
+| **Deux micros** | 16 timbres vocaux. Correction indé&shy;pendante 0–100 %, trans&shy;position ±5 demi-tons, accord fin ±50 cents. La voix atténue une bande de fré&shy;quences de l’accompa&shy;gnement. |
 | **Limiteur** | Plafond de −18 à 0 dB, relâchement 10–1 000 ms. |
-| **Mixage auto** | 26 styles et 80 préréglages d’effets. Le nouveau style remplace le mixage automatique précédent et conserve les réglages manuels. |
-| **Entrées et sorties** | Lecteur, interface audio ou boucle de retour système. WASAPI partagé ou exclusif. Traitement en virgule flottante à 48 kHz, suréchantillonnage jusqu’à 384 kHz / 32 bits sur matériel compatible. |
+| **Mix auto** | 26 styles et 80 préréglages d’effets. Le nouveau style remplace le mixage automatique précédent et conserve les réglages manuels. |
+| **Entrées et sorties** | Lecteur, interface audio ou boucle de retour système. WASAPI partagé ou exclusif. Traitement en virgule flottante à 48 kHz, suréchan&shy;tillonnage jusqu’à 384 kHz / 32 bits sur matériel compatible. |
 | **Export** | WAV PCM 24 bits, WAV flottant 32 bits, FLAC 24 bits, ALAC, MP3 320 kbps, AAC 256 kbps ou Opus 192 kbps. Le fichier original est conservé. |
 
 [Console](images/mixer.png) · [EQ dynamique](images/dynamic-eq.png) · [Plan de réglage](images/plan.png) · [Micros](images/vocals.png)

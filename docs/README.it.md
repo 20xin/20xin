@@ -17,7 +17,7 @@ Windows 10 / 11 x64 · [Programma di installazione](https://github.com/20xin/20x
 | **Bassi poco corposi** | Usa un filtro low shelf per dare peso ai bassi e l’EQ parametrico per bilanciare cassa e basso. |
 | **Bassi gonfi o con code lunghe** | Attenua la banda di risonanza e controlla i picchi con l’EQ dinamico o il compressore della banda bassa. |
 | **Voci ovattate** | Riduci l’accumulo nei medio-bassi e regola la presenza. Dopo la separazione puoi intervenire sulla sola voce principale. |
-| **Sibilanti o piatti aggressivi** | Usa il de-esser sulla voce e l’EQ dinamico sugli acuti. Imposta soglia e attenuazione massima per conservare i dettagli a basso livello. |
+| **Sibilanti o piatti aggressivi** | Usa il de-esser sulla voce e l’EQ dinamico sugli acuti. Imposta soglia e attenua&shy;zione massima per conservare i dettagli a basso livello. |
 | **Centro poco definito in cuffia** | Regola il crossfeed, l’ampiezza stereo e le dimensioni dell’immagine sonora. |
 | **Immagine spostata sui diffusori** | Regola i ritardi sinistro e destro dal punto di ascolto. Allinea separatamente bassi, medi e alti e centra le basse frequenze. |
 
@@ -31,20 +31,20 @@ Salva una scena per ogni dispositivo. Copia A in B e confronta lo stesso passagg
 
 | Modulo | Funzioni e intervalli |
 | --- | --- |
-| **Mixer** | 321 impostazioni × 13 catene + 16 controlli globali = **4.189 valori per scena**. Fader da −48 a +12 dB, guadagno in ingresso ±18 dB. |
+| **Mixer** | 321 imposta&shy;zioni × 13 catene + 16 controlli globali = **4.189 valori per scena**. Fader da −48 a +12 dB, guadagno in ingresso ±18 dB. |
 | **EQ dinamico** | **24 bande per catena**. 24 Hz–20 kHz, Q 0,2–14, guadagno ±15 dB con passi di 0,1 dB, intervallo dinamico ±12 dB. |
-| **Routing EQ** | Stereo, Mid, Side, sinistra o destra. 8 sorgenti di rilevamento. Attacco 0,2–160 ms, rilascio 10–1.800 ms. |
-| **Compressore** | Rapporto 1:1–20:1, attacco 0,1–250 ms, rilascio 8–2.400 ms. Sidechain, compressione parallela, gate e controllo dei transienti. |
-| **Multibanda** | 3 compressori indipendenti. Frequenze di incrocio 45–650 Hz e 900 Hz–14,5 kHz. Fino a 12:1 per banda. |
-| **De-esser** | 2,5–14 kHz, attenuazione massima 18 dB. Ascolto in solo della banda di rilevamento. |
+| **Routing EQ** | Stereo, Mid, Side, sinistra o destra. 8 sorgenti di rileva&shy;mento. Attacco 0,2–160 ms, rilascio 10–1.800 ms. |
+| **Compres&shy;sore** | Rapporto 1:1–20:1, attacco 0,1–250 ms, rilascio 8–2.400 ms. Sidechain, compres&shy;sione parallela, gate e controllo dei transienti. |
+| **Multi&shy;banda** | 3 compressori indi&shy;pendenti. Frequenze di incrocio 45–650 Hz e 900 Hz–14,5 kHz. Fino a 12:1 per banda. |
+| **De-esser** | 2,5–14 kHz, attenua&shy;zione massima 18 dB. Ascolto in solo della banda di rileva&shy;mento. |
 | **Immagine stereo** | Ampiezza 0–200%, crossfeed 0–80%, bassi in mono 0–450 Hz, rotazione ±45°. |
-| **Allineamento** | 5 ritardi indipendenti per bassi, medi, alti, sinistra e destra. **0–40 ms con passi di 0,05 ms** ciascuno. |
-| **Riverbero ed eco** | Pre-ritardo 0–160 ms, impostazione RT60 0,15–9 s, eco 10–1.500 ms. |
-| **Due microfoni** | 16 timbri vocali. Correzione indipendente 0–100%, trasposizione ±5 semitoni, regolazione fine ±50 cent. La voce attiva l’attenuazione selettiva dell’accompagnamento. |
+| **Ritardi** | 5 ritardi indi&shy;pendenti per bassi, medi, alti, sinistra e destra. **0–40 ms con passi di 0,05 ms** ciascuno. |
+| **Riverbero ed eco** | Pre-ritardo 0–160 ms, imposta&shy;zione RT60 0,15–9 s, eco 10–1.500 ms. |
+| **Due microfoni** | 16 timbri vocali. Correzione indi&shy;pendente 0–100%, traspo&shy;sizione ±5 semitoni, regolazione fine ±50 cent. La voce attiva l’attenua&shy;zione selettiva dell’accom&shy;pagna&shy;mento. |
 | **Limiter** | Soglia massima da −18 a 0 dB, rilascio 10–1.000 ms. |
-| **Mix automatico** | 26 stili e 80 preset di effetti. Il cambio di stile sostituisce il mix automatico precedente e mantiene le regolazioni manuali. |
-| **Ingressi e uscite** | Lettore, interfaccia audio o loopback di sistema. WASAPI condiviso o esclusivo. Elaborazione a 48 kHz in virgola mobile, sovracampionamento fino a 384 kHz / 32 bit su dispositivi compatibili. |
-| **Esportazione** | WAV PCM a 24 bit, WAV float a 32 bit, FLAC a 24 bit, ALAC, MP3 320 kbps, AAC 256 kbps o Opus 192 kbps. Il file originale resta intatto. |
+| **Mix auto** | 26 stili e 80 preset di effetti. Il cambio di stile sostituisce il mix automatico precedente e mantiene le regolazioni manuali. |
+| **Ingressi e uscite** | Lettore, interfaccia audio o loopback di sistema. WASAPI condiviso o esclusivo. Elabora&shy;zione a 48 kHz in virgola mobile, sovra&shy;campio&shy;namento fino a 384 kHz / 32 bit su dispositivi compatibili. |
+| **Export** | WAV PCM a 24 bit, WAV float a 32 bit, FLAC a 24 bit, ALAC, MP3 320 kbps, AAC 256 kbps o Opus 192 kbps. Il file originale resta intatto. |
 
 [Mixer](images/mixer.png) · [EQ dinamico](images/dynamic-eq.png) · [Piano di regolazione](images/plan.png) · [Microfoni](images/vocals.png)
 

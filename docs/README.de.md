@@ -12,14 +12,14 @@ Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/l
 
 ## Kopfhörer und Lautsprecher abstimmen
 
-| Höreindruck | Einstellmöglichkeiten |
+| Klang | Einstellung |
 | --- | --- |
-| **Zu wenig Bass** | Ein Tiefen-Shelving-Filter gibt dem Bass mehr Gewicht. Mit dem parametrischen EQ lassen sich Kick und Bass ausbalancieren. |
-| **Dröhnen und langer Nachklang** | Resonanzen gezielt absenken. Dynamischer EQ oder Tiefbandkompressor fangen laute Spitzen ab. |
-| **Stimme klingt dumpf** | Überlagerungen in den unteren Mitten reduzieren und Präsenz anpassen. Nach der Trennung lässt sich der Leadgesang einzeln regeln. |
+| **Zu wenig Bass** | Ein Low-Shelf-Filter gibt dem Bass mehr Gewicht. Mit dem para&shy;metrischen EQ lassen sich Kick und Bass aus&shy;balancieren. |
+| **Dröhnen und langer Nachklang** | Resonanzen gezielt absenken. Dynamischer EQ oder Tiefband&shy;kompressor fangen laute Spitzen ab. |
+| **Stimme klingt dumpf** | Über&shy;lagerungen in den unteren Mitten reduzieren und Präsenz anpassen. Nach der Trennung lässt sich der Leadgesang einzeln regeln. |
 | **S-Laute oder Becken zu scharf** | De-Esser für Gesang, dynamischer EQ für Höhen. Schwelle und maximale Absenkung schonen leise Details. |
-| **Schwache Mitte im Kopfhörer** | Mit Crossfeed, Stereobreite und Abbildungsgröße die Mitte stabilisieren. |
-| **Schallbild seitlich versetzt** | Linken und rechten Kanal auf den Hörplatz abstimmen. Laufzeiten für Tiefen, Mitten und Höhen getrennt regeln und tiefe Frequenzen zentrieren. |
+| **Schwache Mitte im Kopfhörer** | Mit Crossfeed, Stereo&shy;breite und Abbildungs&shy;größe die Mitte stabi&shy;lisieren. |
+| **Mitte versetzt** | Linken und rechten Kanal auf den Hörplatz abstimmen. Laufzeiten für Tiefen, Mitten und Höhen getrennt regeln und tiefe Frequenzen zentrieren. |
 
 Speichern Sie eine Szene pro Gerät. Kopieren Sie A nach B und vergleichen Sie dieselbe Passage bei ähnlicher Lautheit. Die Bearbeitung wirkt auf das Wiedergabesignal. Das Ergebnis hängt von Treibern, Sitz, Aufstellung und Raumakustik ab.
 
@@ -31,19 +31,19 @@ Speichern Sie eine Szene pro Gerät. Kopieren Sie A nach B und vergleichen Sie d
 
 | Bereich | Funktionen und Werte |
 | --- | --- |
-| **Mischpult** | 321 Einstellungen × 13 Wege + 16 globale Regler = **4.189 Werte pro Szene**. Fader −48 bis +12 dB, Eingangspegel ±18 dB. |
-| **Dynamischer EQ** | **24 Bänder pro Signalweg**. 24 Hz–20 kHz, Q 0,2–14, Gain ±15 dB in 0,1-dB-Schritten, Dynamikbereich ±12 dB. |
-| **EQ-Routing** | Stereo, Mitte, Seite, links oder rechts. 8 Detektorquellen. Attack 0,2–160 ms, Release 10–1.800 ms. |
-| **Kompression** | Verhältnis 1:1–20:1, Attack 0,1–250 ms, Release 8–2.400 ms. Sidechain, Parallelkompression, Gate und Transientenbearbeitung. |
-| **Multiband** | 3 getrennte Kompressoren. Trennfrequenzen 45–650 Hz und 900 Hz–14,5 kHz. Je Band bis 12:1. |
+| **Mischpult** | 321 Einstellungen × 13 Wege + 16 globale Regler = **4.189 Werte pro Szene**. Fader −48 bis +12 dB, Eingangs&shy;pegel ±18 dB. |
+| **Dynamik-EQ** | **24 Bänder pro Signalweg**. 24 Hz–20 kHz, Q 0,2–14, Gain ±15 dB in 0,1-dB-Schritten, Dynamik&shy;bereich ±12 dB. |
+| **EQ-Routing** | Stereo, Mitte, Seite, links oder rechts. 8 Detektor&shy;quellen. Attack 0,2–160 ms, Release 10–1.800 ms. |
+| **Kompressor** | Verhältnis 1:1–20:1, Attack 0,1–250 ms, Release 8–2.400 ms. Sidechain, Parallel&shy;kompression, Gate und Transienten&shy;bearbeitung. |
+| **Multiband** | 3 getrennte Kompres&shy;soren. Trenn&shy;frequenzen 45–650 Hz und 900 Hz–14,5 kHz. Je Band bis 12:1. |
 | **De-Esser** | 2,5–14 kHz, bis 18 dB Absenkung. Detektorband solo abhören. |
 | **Stereobild** | Breite 0–200 %, Crossfeed 0–80 %, Monobass 0–450 Hz, Rotation ±45°. |
 | **Laufzeit** | 5 Regler für Tiefen, Mitten, Höhen, links und rechts. Jeweils **0–40 ms in 0,05-ms-Schritten**. |
-| **Hall und Echo** | Vorverzögerung 0–160 ms, RT60-Einstellung 0,15–9 s, Echo 10–1.500 ms. |
-| **Zwei Mikrofone** | 16 Stimmklänge. Separate Tonhöhenkorrektur 0–100 %, Transposition ±5 Halbtöne, Feinstimmung ±50 Cent. Frequenzselektives Ducking der Begleitung. |
+| **Hall und Echo** | Vor&shy;verzögerung 0–160 ms, RT60-Einstellung 0,15–9 s, Echo 10–1.500 ms. |
+| **Zwei Mikrofone** | 16 Stimmklänge. Separate Tonhöhen&shy;korrektur 0–100 %, Transposition ±5 Halbtöne, Feinstimmung ±50 Cent. Frequenz&shy;selektives Ducking der Begleitung. |
 | **Limiter** | Obergrenze −18 bis 0 dB, Release 10–1.000 ms. |
 | **Automix** | 26 Mischstile und 80 Effekt-Presets. Ein Stilwechsel ersetzt den bisherigen Automix und behält manuelle Einstellungen bei. |
-| **Ein- und Ausgabe** | Player, Audiointerface oder Loopback. WASAPI gemeinsam oder exklusiv. 48 kHz Fließkomma, optionales Upsampling bis 384 kHz / 32 Bit bei geeigneter Hardware. |
+| **Ein- und Ausgabe** | Player, Audio&shy;interface oder Loopback. WASAPI gemeinsam oder exklusiv. 48 kHz Fließ&shy;komma, optionales Upsampling bis 384 kHz / 32 Bit bei geeigneter Hardware. |
 | **Export** | 24-Bit-PCM-WAV, 32-Bit-Float-WAV, 24-Bit-FLAC, ALAC, MP3 320 kbps, AAC 256 kbps oder Opus 192 kbps. Das Original bleibt erhalten. |
 
 [Mixer](images/mixer.png) · [Dynamischer EQ](images/dynamic-eq.png) · [Änderungsplan](images/plan.png) · [Mikrofone](images/vocals.png)

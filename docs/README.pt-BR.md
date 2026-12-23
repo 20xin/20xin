@@ -33,18 +33,18 @@ Salve uma cena para cada equipamento. Copie A para B e compare o mesmo trecho co
 | --- | --- |
 | **Mesa de mixagem** | 321 ajustes × 13 cadeias + 16 controles globais = **4.189 valores por cena**. Fader de −48 a +12 dB, ganho de entrada ±18 dB. |
 | **EQ dinâmico** | **24 bandas por cadeia**. 24 Hz–20 kHz, Q 0,2–14, ganho ±15 dB em passos de 0,1 dB, faixa dinâmica ±12 dB. |
-| **Roteamento do EQ** | Estéreo, centro, laterais, esquerdo ou direito. 8 fontes de detecção. Ataque 0,2–160 ms, liberação 10–1.800 ms. |
+| **Rotas do EQ** | Estéreo, centro, laterais, esquerdo ou direito. 8 fontes de detecção. Ataque 0,2–160 ms, liberação 10–1.800 ms. |
 | **Compressor** | Relação 1:1–20:1, ataque 0,1–250 ms, liberação 8–2.400 ms. Sidechain, compressão paralela, gate e controle de transientes. |
-| **Multibanda** | 3 compressores independentes. Cortes de 45–650 Hz e 900 Hz–14,5 kHz. Até 12:1 por banda. |
-| **De-esser** | 2,5–14 kHz, atenuação máxima de 18 dB. Monitoramento da banda de detecção em solo. |
+| **Multibanda** | 3 compres&shy;sores indepen&shy;dentes. Cortes de 45–650 Hz e 900 Hz–14,5 kHz. Até 12:1 por banda. |
+| **De-esser** | 2,5–14 kHz, atenuação máxima de 18 dB. Monitora&shy;mento da banda de detecção em solo. |
 | **Imagem estéreo** | Largura 0–200%, crossfeed 0–80%, graves em mono 0–450 Hz, rotação ±45°. |
-| **Alinhamento** | 5 controles de atraso para graves, médios, agudos, esquerda e direita. **0–40 ms em passos de 0,05 ms** por controle. |
+| **Atrasos** | 5 controles de atraso para graves, médios, agudos, esquerda e direita. **0–40 ms em passos de 0,05 ms** por controle. |
 | **Reverb e eco** | Pré-atraso 0–160 ms, ajuste de RT60 0,15–9 s, eco 10–1.500 ms. |
-| **Dois microfones** | 16 timbres vocais. Correção individual 0–100%, transposição ±5 semitons, ajuste fino ±50 cents. A voz aciona a atenuação seletiva do acompanhamento. |
+| **Dois mics** | 16 timbres vocais. Correção individual 0–100%, trans&shy;posição ±5 semitons, ajuste fino ±50 cents. A voz aciona a atenuação seletiva do acompa&shy;nhamento. |
 | **Limitador** | Teto de −18 a 0 dB, liberação 10–1.000 ms. |
-| **Mixagem automática** | 26 estilos e 80 presets de efeitos. A troca de estilo substitui a mixagem automática anterior e preserva os ajustes manuais. |
-| **Entrada e saída** | Player, interface de áudio ou loopback do sistema. WASAPI compartilhado ou exclusivo. Processamento em ponto flutuante a 48 kHz, com upsampling até 384 kHz / 32 bits em equipamentos compatíveis. |
-| **Exportação** | WAV PCM de 24 bits, WAV float de 32 bits, FLAC de 24 bits, ALAC, MP3 320 kbps, AAC 256 kbps ou Opus 192 kbps. Salva um novo arquivo e mantém o original. |
+| **Mix auto** | 26 estilos e 80 presets de efeitos. A troca de estilo substitui a mixagem automática anterior e preserva os ajustes manuais. |
+| **Entrada e saída** | Player, interface de áudio ou loopback do sistema. WASAPI compar&shy;tilhado ou exclusivo. Processa&shy;mento em ponto flutuante a 48 kHz, com upsampling até 384 kHz / 32 bits em equipa&shy;mentos compatíveis. |
+| **Exportar** | WAV PCM de 24 bits, WAV float de 32 bits, FLAC de 24 bits, ALAC, MP3 320 kbps, AAC 256 kbps ou Opus 192 kbps. Salva um novo arquivo e mantém o original. |
 
 [Mixer](images/mixer.png) · [EQ dinâmico](images/dynamic-eq.png) · [Plano de ajustes](images/plan.png) · [Microfones](images/vocals.png)
 
