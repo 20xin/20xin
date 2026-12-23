@@ -8,7 +8,17 @@
 
 **24 バンドのダイナミック EQ · 5 系統の遅延調整 · 13 チャンネルのミキサー · 80 種のエフェクトプリセット**
 
-Windows 10 / 11 x64 · [Windows 版](https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe) · [ポータブル ZIP](https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip) · [リリース](https://github.com/20xin/20xin/releases/latest) · [公式サイト](https://www.2j8.com/ja/)
+Windows 10 / 11 x64 · [Windows 版](https://github.com/20xin/20xin/releases/download/v1.1.11/20xinaudio_setup_Windows_1.1.11.exe) · [ポータブル ZIP](https://github.com/20xin/20xin/releases/download/v1.1.11/20xinaudio_1.1.11_Windows_x64.zip) · [リリース](https://github.com/20xin/20xin/releases/latest) · [公式サイト](https://www.2j8.com/ja/)
+
+## 1.1.11 · コードを見ながら練習
+
+ギターソロを 0.7 倍に落として音を聴き取り、少しずつ元の速さに戻して練習できます。音程を保ったまま、スライダーで **0.3 倍から 3.0 倍** まで **0.1 倍刻み** で調整できます。
+
+- **逆再生とフェードイン**　通常再生と逆再生を切り替えられます。再生または再開ボタンを押すたびに、1 秒かけて設定した音量まで上がります。
+- **テンポ、調性、コード**　端末上でテンポ（BPM）、キー（長調・短調）、コード進行を推定します。曲に合わせてコードが 2 行で上にスクロールし、現在のコードが赤く表示されます。転調や複雑な和声があると、推定がずれる場合があります。
+- **更新通知**　起動するたびに更新を確認し、新しいバージョンがあれば通知します。インストールのタイミングは自分で選べます。更新後の初回起動時には、選択した表示言語（全 11 言語）で変更点を確認できます。「更新 → 更新内容」からも開けます。
+
+![速度スライダー、逆再生、2 行のコード表示を備えたプレーヤー](images/player.png)
 
 ## ヘッドホンとスピーカーの音質調整
 
@@ -61,9 +71,9 @@ Windows 10 / 11 x64 · [Windows 版](https://github.com/20xin/20xin/releases/lat
 
 Windows 10 / 11 x64、.NET Framework 4.8、Microsoft Visual C++ x64 ランタイム。Windows の表示言語を優先し、未対応の場合は英語を選択します。
 
-1.1.9 以前からの更新はアプリを終了し、完全版インストーラーを使用してください。ダウンロードした 20xinaudio.exe はインストール先の外に置きます。ZIP はすべて展開してください。
+1.1.10 では「更新 → ダウンロードする」を選び、検証が終わったらインストールするタイミングを選べます。1.1.9 以前ではアプリを終了し、完全版インストーラー `20xinaudio_setup_Windows_1.1.11.exe` を実行してください。インストール後の実行ファイルは引き続き `20xinaudio.exe` です。ポータブル版は ZIP 全体を展開してください。
 
-インストーラーに Windows Authenticode 署名はありません。SHA-256 を SHA256SUMS.txt と照合してください。更新確認とバナー取得には通信を使用します。使用統計と障害報告は任意です。
+インストーラーに Windows Authenticode 署名はありません。SHA-256 を [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.11/SHA256SUMS.txt) と照合してください。更新確認とバナー取得には通信を使用します。使用統計と障害報告は任意です。
 
 </details>
 

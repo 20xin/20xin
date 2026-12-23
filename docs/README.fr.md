@@ -8,7 +8,17 @@
 
 **EQ dynamique à 24 bandes · 5 retards indépendants · 13 voies de mixage · 80 préréglages d’effets**
 
-Windows 10 / 11 x64 · [Installation Windows](https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe) · [ZIP portable](https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip) · [Versions](https://github.com/20xin/20xin/releases/latest) · [Site officiel](https://www.2j8.com/fr/)
+Windows 10 / 11 x64 · [Installation Windows](https://github.com/20xin/20xin/releases/download/v1.1.11/20xinaudio_setup_Windows_1.1.11.exe) · [ZIP portable](https://github.com/20xin/20xin/releases/download/v1.1.11/20xinaudio_1.1.11_Windows_x64.zip) · [Versions](https://github.com/20xin/20xin/releases/latest) · [Site officiel](https://www.2j8.com/fr/)
+
+## 1.1.11 · Travaillez un morceau en suivant les accords
+
+Ralentissez un solo de guitare à 0,7× pour distinguer les notes, puis revenez progressivement à la vitesse d’origine. Le curseur va de **0,3× à 3,0×** par pas de **0,1×**, sans changer la hauteur des notes.
+
+- **Lecture inversée et fondu d’entrée.** Passez de la lecture normale à la lecture inversée. Chaque fois que vous lancez ou reprenez la lecture, le volume monte progressivement jusqu’au niveau choisi en une seconde.
+- **Tempo, tonalité et accords.** Le lecteur estime localement le tempo (BPM), la tonalité majeure ou mineure et la suite d’accords. Deux lignes d’accords défilent vers le haut au fil du morceau. L’accord en cours apparaît en rouge. Les modulations et les harmonies complexes peuvent réduire la précision.
+- **Mises à jour.** À chaque démarrage, l’application recherche les mises à jour et signale toute nouvelle version. Vous choisissez quand l’installer. Au premier lancement après la mise à jour, les nouveautés s’affichent dans la langue choisie parmi les 11 proposées. Retrouvez-les sous **Mise à jour → Nouveautés**.
+
+![Lecteur avec curseur de vitesse, lecture inversée et deux lignes d’accords](images/player.png)
 
 ## Réglage du casque et des enceintes
 
@@ -61,9 +71,9 @@ Choisissez le micro de commande ou saisissez votre demande. Le plan indique la c
 
 Windows 10 / 11 x64, .NET Framework 4.8 et Microsoft Visual C++ x64. L’installation reprend la langue de Windows ou utilise l’anglais si elle est indisponible.
 
-Pour une mise à jour depuis la version 1.1.9 ou antérieure, fermez l’application et utilisez le programme d’installation complet. Conservez le fichier 20xinaudio.exe téléchargé hors du dossier cible. Décompressez le ZIP en entier.
+Depuis la version 1.1.10, choisissez **Mise à jour → Télécharger** et décidez quand installer la mise à jour une fois la vérification terminée. Avec la version 1.1.9 ou une version antérieure, fermez l’application et lancez le programme d’installation complet `20xinaudio_setup_Windows_1.1.11.exe`. Le fichier installé garde le nom `20xinaudio.exe`. Pour la version portable, décompressez le ZIP en entier.
 
-Le programme d’installation ne porte pas de signature Windows Authenticode. Vérifiez le SHA-256 dans SHA256SUMS.txt. La vérification des mises à jour et le chargement des bandeaux utilisent Internet. Les statistiques et rapports d’erreurs sont facultatifs.
+Le programme d’installation ne porte pas de signature Windows Authenticode. Vérifiez le SHA-256 dans [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.11/SHA256SUMS.txt). La vérification des mises à jour et le chargement des bandeaux utilisent Internet. Les statistiques et rapports d’erreurs sont facultatifs.
 
 </details>
 

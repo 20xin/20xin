@@ -8,7 +8,17 @@
 
 **24-band dynamic EQ · 5 independent delays · 13 mixer channels · 80 effects presets**
 
-Windows 10 / 11 x64 · [Download EXE](https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip) · [Releases](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/en/)
+Windows 10 / 11 x64 · [Download EXE](https://github.com/20xin/20xin/releases/download/v1.1.11/20xinaudio_setup_Windows_1.1.11.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.11/20xinaudio_1.1.11_Windows_x64.zip) · [Releases](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/en/)
+
+## 1.1.11 · Practice with the chords in view
+
+Slow a guitar solo to 0.7× to pick out the notes, then work back up to full speed. The slider runs from **0.3× to 3.0×** in **0.1× steps** while preserving pitch.
+
+- **Reverse and fade-in.** Switch between forward and reverse playback. Each time you press Play or Resume, the sound fades in over one second.
+- **Tempo, key and chords.** The player estimates tempo (BPM), major or minor key and chord changes locally. Two rows of chords scroll up as the music plays, with the current chord in red. Key changes and complex harmonies can affect accuracy.
+- **Update notifications.** The app checks for updates at every launch and prompts you before installation. Release notes open once after each update in your chosen interface language, with 11 languages supported. Revisit them under **Update → What’s new**.
+
+![Music player with a speed slider, reverse control and two rows of chords](images/player.png)
 
 ## Headphone and speaker tuning
 
@@ -61,9 +71,9 @@ Select a command microphone or type a request. The tuning plan shows the target,
 
 Windows 10 / 11 x64, .NET Framework 4.8 and the Microsoft Visual C++ x64 runtime. Setup follows the system display language and falls back to English.
 
-Close 1.1.9 or earlier and use the full installer. Keep the downloaded 20xinaudio.exe outside the application directory. Extract the entire ZIP for portable use.
+On 1.1.10, choose **Update → Download** and pick when to install after verification. On 1.1.9 or earlier, close the app and run the full installer, `20xinaudio_setup_Windows_1.1.11.exe`. The installed app is still `20xinaudio.exe`. For portable use, extract the entire ZIP.
 
-The installer has no Windows Authenticode signature. Compare its SHA-256 with SHA256SUMS.txt. The app checks for updates and banners online. Usage statistics and fault reports are optional.
+The installer has no Windows Authenticode signature. Compare its SHA-256 with [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.11/SHA256SUMS.txt). The app checks for updates and banners online. Usage statistics and fault reports are optional.
 
 </details>
 

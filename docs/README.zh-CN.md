@@ -8,7 +8,17 @@
 
 **24 段动态 EQ · 5 项独立延时 · 13 路混音 · 80 套音效预设**
 
-Windows 10 / 11 x64 · [安装包](https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe) · [免安装 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip) · [版本与校验值](https://github.com/20xin/20xin/releases/latest) · [官网](https://www.2j8.com/)
+Windows 10 / 11 x64 · [安装包](https://github.com/20xin/20xin/releases/download/v1.1.11/20xinaudio_setup_Windows_1.1.11.exe) · [免安装 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.11/20xinaudio_1.1.11_Windows_x64.zip) · [版本与校验值](https://github.com/20xin/20xin/releases/latest) · [官网](https://www.2j8.com/)
+
+## 1.1.11 · 跟着和弦练琴
+
+听不清一段吉他独奏时，可以把速度拖到 0.7×，听清音符后再逐档回到原速。滑条范围为 **0.3×–3.0×**，每档 **0.1×**，变速时保持音高。
+
+- **倒放与淡入**　可以在正放和倒放之间切换。手动点击播放或继续时，音量在 1 秒内渐升到设定值。
+- **节拍、调式与和弦**　播放器在本机估算速度（BPM）、大小调和和弦进行。两行和弦跟随音乐向上滚动，当前和弦标红。转调和复杂和声可能影响识别结果。
+- **更新提示**　每次启动都会检查更新。发现新版时会先提示，由你决定何时安装。升级后首次打开会用当前界面语言显示更新内容，支持 11 种语言。可在「更新 → 本版变化」中重看。
+
+![音乐播放器中的变速、倒放和两行和弦](images/player-zh.png)
 
 ## 耳机与音响调音
 
@@ -61,9 +71,9 @@ Windows 10 / 11 x64 · [安装包](https://github.com/20xin/20xin/releases/lates
 
 支持 Windows 10 / 11 x64，使用 .NET Framework 4.8 和 Microsoft Visual C++ x64 运行库。安装时默认选择系统显示语言，未匹配时使用英文。
 
-从 1.1.9 或更早版本升级，请退出旧版并使用完整安装包。下载的 20xinaudio.exe 请放在安装目录之外。免安装版需要完整解压。
+1.1.10 用户可在软件中点击「更新 → 下载更新」，校验完成后选择安装时间。从 1.1.9 或更早版本升级，请退出旧版，运行完整安装包 `20xinaudio_setup_Windows_1.1.11.exe`。安装后的主程序仍为 `20xinaudio.exe`。免安装版请完整解压 ZIP 文件。
 
-安装包尚无 Windows Authenticode 发布者签名，请核对 SHA256SUMS.txt 中的 SHA-256。软件联网检查更新并读取横幅，使用统计和故障日志可自愿分享。
+安装包尚无 Windows Authenticode 发布者签名，请核对 [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.11/SHA256SUMS.txt) 中的 SHA-256。软件联网检查更新并读取横幅，使用统计和故障日志可自愿分享。
 
 </details>
 
