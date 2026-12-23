@@ -1,0 +1,70 @@
+# <img src="images/brain.svg" width="34" height="34" alt=""> 20xinaudio
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Español](README.es.md) · **Français** · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Русский](README.ru.md)
+
+**Un meilleur son sur des casques et des enceintes abordables**
+
+20xinaudio est un lecteur de musique gratuit pour Windows avec une console de mixage en temps réel. Il permet de maîtriser les basses qui résonnent, de clarifier les voix, d’adoucir les aigus et de recentrer l’image stéréo sur casque, enceintes de bureau ou chaîne hi-fi. Les ingénieurs du son peuvent aussi isoler et traiter les parties d’un mixage stéréo.
+
+**EQ dynamique à 24 bandes · 5 retards indépendants · 13 voies de mixage · 80 préréglages d’effets**
+
+Windows 10 / 11 x64 · [Installation Windows](https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe) · [ZIP portable](https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip) · [Versions](https://github.com/20xin/20xin/releases/latest) · [Site officiel](https://www.2j8.com/fr/)
+
+## Réglage du casque et des enceintes
+
+| À l’écoute | Réglages disponibles |
+| --- | --- |
+| **Grave trop léger** | Renforcez le bas du spectre avec un filtre en plateau. Utilisez l’EQ paramétrique pour équilibrer la grosse caisse et la basse. |
+| **Basses qui traînent** | Atténuez la fréquence de résonance. L’EQ dynamique ou la compression des graves limite les crêtes les plus fortes. |
+| **Voix voilée** | Dégagez les bas médiums et réglez la présence. Après séparation, vous pouvez traiter le chant principal seul. |
+| **Sifflantes ou cymbales agressives** | Utilisez un dé-esseur sur la voix et un EQ dynamique sur les aigus. Réglez le seuil et l’atténuation maximale pour préserver les détails à faible niveau. |
+| **Centre creux au casque** | Ajustez le mélange croisé des canaux, la largeur stéréo et la taille de l’image sonore. |
+| **Image décalée sur enceintes** | Réglez le retard gauche et droit au point d’écoute. Alignez séparément les graves, médiums et aigus, puis recentrez les basses. |
+
+Enregistrez une scène par équipement. Copiez A vers B et comparez le même passage à volume perçu similaire. Le traitement agit sur le signal lu. Le résultat dépend des transducteurs, du port du casque, du placement des enceintes et de l’acoustique.
+
+## Mixage professionnel et mastering
+
+**13 chaînes de traitement indépendantes** pour 8 voies musicales, 2 micros, le bus d’accompagnement, le bus voix et le master. La séparation estime jusqu’à 8 pistes à partir d’un fichier stéréo. Écoutez chaque piste en solo pour repérer la repisse, attribuez son rôle et verrouillez les voies à exclure du mixage automatique.
+
+![Console](images/mixer.png)
+
+| Module | Fonctions et plages |
+| --- | --- |
+| **Console** | 321 réglages × 13 chaînes + 16 commandes globales = **4 189 valeurs par scène**. Fader de −48 à +12 dB, gain d’entrée ±18 dB. |
+| **EQ dynamique** | **24 bandes par chaîne**. 24 Hz–20 kHz, Q 0,2–14, gain ±15 dB par pas de 0,1 dB, plage dynamique ±12 dB. |
+| **Routage EQ** | Stéréo, centre, côtés, gauche ou droite. 8 sources de détection. Attaque 0,2–160 ms, relâchement 10–1 800 ms. |
+| **Compresseur** | Ratio 1:1–20:1, attaque 0,1–250 ms, relâchement 8–2 400 ms. Sidechain, compression parallèle, porte de bruit et traitement des transitoires. |
+| **Multibande** | 3 compresseurs indépendants. Coupures 45–650 Hz et 900 Hz–14,5 kHz. Jusqu’à 12:1 par bande. |
+| **Dé-esseur** | 2,5–14 kHz, atténuation maximale de 18 dB. Écoute isolée de la bande de détection. |
+| **Image stéréo** | Largeur 0–200 %, crossfeed 0–80 %, grave mono 0–450 Hz, rotation ±45°. |
+| **Alignement temporel** | 5 retards pour graves, médiums, aigus, gauche et droite. **0–40 ms par pas de 0,05 ms** chacun. |
+| **Réverbération et écho** | Pré-délai 0–160 ms, réglage RT60 0,15–9 s, écho 10–1 500 ms. |
+| **Deux micros** | 16 timbres vocaux. Correction indépendante 0–100 %, transposition ±5 demi-tons, accord fin ±50 cents. La voix atténue une bande de fréquences de l’accompagnement. |
+| **Limiteur** | Plafond de −18 à 0 dB, relâchement 10–1 000 ms. |
+| **Mixage auto** | 26 styles et 80 préréglages d’effets. Le nouveau style remplace le mixage automatique précédent et conserve les réglages manuels. |
+| **Entrées et sorties** | Lecteur, interface audio ou boucle de retour système. WASAPI partagé ou exclusif. Traitement en virgule flottante à 48 kHz, suréchantillonnage jusqu’à 384 kHz / 32 bits sur matériel compatible. |
+| **Export** | WAV PCM 24 bits, WAV flottant 32 bits, FLAC 24 bits, ALAC, MP3 320 kbps, AAC 256 kbps ou Opus 192 kbps. Le fichier original est conservé. |
+
+[Console](images/mixer.png) · [EQ dynamique](images/dynamic-eq.png) · [Plan de réglage](images/plan.png) · [Micros](images/vocals.png)
+
+## Commandes vocales et texte hors ligne
+
+Choisissez le micro de commande ou saisissez votre demande. Le plan indique la cible, les valeurs avant et après ainsi que le motif de chaque réglage. Annulation et comparaison A/B disponibles.
+
+`plus de basses` · `élargis la scène sonore` · `rapproche la voix`
+
+11 langues d’interface et 10 langues de reconnaissance vocale. Les deux écritures chinoises utilisent le mandarin. Les modèles fournis fonctionnent sur votre PC. [Exemples de commandes](VOICE.md)
+
+<details>
+<summary><strong>Installation et confidentialité</strong></summary>
+
+Windows 10 / 11 x64, .NET Framework 4.8 et Microsoft Visual C++ x64. L’installation reprend la langue de Windows ou utilise l’anglais si elle est indisponible.
+
+Pour une mise à jour depuis la version 1.1.9 ou antérieure, fermez l’application et utilisez le programme d’installation complet. Conservez le fichier 20xinaudio.exe téléchargé hors du dossier cible. Décompressez le ZIP en entier.
+
+Le programme d’installation ne porte pas de signature Windows Authenticode. Vérifiez le SHA-256 dans SHA256SUMS.txt. La vérification des mises à jour et le chargement des bandeaux utilisent Internet. Les statistiques et rapports d’erreurs sont facultatifs.
+
+</details>
+
+[Composants requis](https://learn.microsoft.com/fr-fr/cpp/windows/latest-supported-vc-redist) · [Confidentialité](PRIVACY.md) · [Licences](LICENSES.md) · [Signaler un problème](https://github.com/20xin/20xin/issues) · [Soutenir](https://www.2j8.com/fr/support/)

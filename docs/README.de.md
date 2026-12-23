@@ -1,0 +1,70 @@
+# <img src="images/brain.svg" width="34" height="34" alt=""> 20xinaudio
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **Deutsch** · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Русский](README.ru.md)
+
+**Besserer Klang für günstige Kopfhörer und Lautsprecher**
+
+20xinaudio ist ein kostenloser Musikplayer mit Echtzeitmischer für Windows. Stimmen Sie Kopfhörer, Schreibtischlautsprecher und Hi-Fi-Anlagen ab. Reduzieren Sie dröhnende Bässe, verbessern Sie die Sprachverständlichkeit und glätten Sie scharfe Höhen. Für den professionellen Mix lassen sich einzelne Stimmen und Instrumente aus einer Stereodatei trennen und separat bearbeiten.
+
+**24-Band-Dynamik-EQ · 5 unabhängige Verzögerungen · 13 Mixerkanäle · 80 Effekt-Presets**
+
+Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/de/)
+
+## Kopfhörer und Lautsprecher abstimmen
+
+| Höreindruck | Einstellmöglichkeiten |
+| --- | --- |
+| **Zu wenig Bass** | Ein Tiefen-Shelving-Filter gibt dem Bass mehr Gewicht. Mit dem parametrischen EQ lassen sich Kick und Bass ausbalancieren. |
+| **Dröhnen und langer Nachklang** | Resonanzen gezielt absenken. Dynamischer EQ oder Tiefbandkompressor fangen laute Spitzen ab. |
+| **Stimme klingt dumpf** | Überlagerungen in den unteren Mitten reduzieren und Präsenz anpassen. Nach der Trennung lässt sich der Leadgesang einzeln regeln. |
+| **S-Laute oder Becken zu scharf** | De-Esser für Gesang, dynamischer EQ für Höhen. Schwelle und maximale Absenkung schonen leise Details. |
+| **Schwache Mitte im Kopfhörer** | Mit Crossfeed, Stereobreite und Abbildungsgröße die Mitte stabilisieren. |
+| **Schallbild seitlich versetzt** | Linken und rechten Kanal auf den Hörplatz abstimmen. Laufzeiten für Tiefen, Mitten und Höhen getrennt regeln und tiefe Frequenzen zentrieren. |
+
+Speichern Sie eine Szene pro Gerät. Kopieren Sie A nach B und vergleichen Sie dieselbe Passage bei ähnlicher Lautheit. Die Bearbeitung wirkt auf das Wiedergabesignal. Das Ergebnis hängt von Treibern, Sitz, Aufstellung und Raumakustik ab.
+
+## Mixing und Mastering
+
+**13 unabhängige Signalwege** für 8 Musikkanäle, 2 Mikrofone, Begleitung, Gesang und Master. Die KI schätzt bis zu 8 Einzelspuren aus einer Stereomischung. Spuren solo abhören, Übersprechen prüfen, Rollen zuweisen und fertige Kanäle für den Automix sperren.
+
+![Mixer](images/mixer.png)
+
+| Bereich | Funktionen und Werte |
+| --- | --- |
+| **Mischpult** | 321 Einstellungen × 13 Wege + 16 globale Regler = **4.189 Werte pro Szene**. Fader −48 bis +12 dB, Eingangspegel ±18 dB. |
+| **Dynamischer EQ** | **24 Bänder pro Signalweg**. 24 Hz–20 kHz, Q 0,2–14, Gain ±15 dB in 0,1-dB-Schritten, Dynamikbereich ±12 dB. |
+| **EQ-Routing** | Stereo, Mitte, Seite, links oder rechts. 8 Detektorquellen. Attack 0,2–160 ms, Release 10–1.800 ms. |
+| **Kompression** | Verhältnis 1:1–20:1, Attack 0,1–250 ms, Release 8–2.400 ms. Sidechain, Parallelkompression, Gate und Transientenbearbeitung. |
+| **Multiband** | 3 getrennte Kompressoren. Trennfrequenzen 45–650 Hz und 900 Hz–14,5 kHz. Je Band bis 12:1. |
+| **De-Esser** | 2,5–14 kHz, bis 18 dB Absenkung. Detektorband solo abhören. |
+| **Stereobild** | Breite 0–200 %, Crossfeed 0–80 %, Monobass 0–450 Hz, Rotation ±45°. |
+| **Laufzeit** | 5 Regler für Tiefen, Mitten, Höhen, links und rechts. Jeweils **0–40 ms in 0,05-ms-Schritten**. |
+| **Hall und Echo** | Vorverzögerung 0–160 ms, RT60-Einstellung 0,15–9 s, Echo 10–1.500 ms. |
+| **Zwei Mikrofone** | 16 Stimmklänge. Separate Tonhöhenkorrektur 0–100 %, Transposition ±5 Halbtöne, Feinstimmung ±50 Cent. Frequenzselektives Ducking der Begleitung. |
+| **Limiter** | Obergrenze −18 bis 0 dB, Release 10–1.000 ms. |
+| **Automix** | 26 Mischstile und 80 Effekt-Presets. Ein Stilwechsel ersetzt den bisherigen Automix und behält manuelle Einstellungen bei. |
+| **Ein- und Ausgabe** | Player, Audiointerface oder Loopback. WASAPI gemeinsam oder exklusiv. 48 kHz Fließkomma, optionales Upsampling bis 384 kHz / 32 Bit bei geeigneter Hardware. |
+| **Export** | 24-Bit-PCM-WAV, 32-Bit-Float-WAV, 24-Bit-FLAC, ALAC, MP3 320 kbps, AAC 256 kbps oder Opus 192 kbps. Das Original bleibt erhalten. |
+
+[Mixer](images/mixer.png) · [Dynamischer EQ](images/dynamic-eq.png) · [Änderungsplan](images/plan.png) · [Mikrofone](images/vocals.png)
+
+## Lokale Sprach- und Textsteuerung
+
+Wählen Sie ein Befehlsmikrofon oder geben Sie Text ein. Der Plan zeigt Ziel, alten und neuen Wert sowie den Grund. Änderungen lassen sich rückgängig machen und per A/B vergleichen.
+
+`mehr Bass` · `Bühne verbreitern` · `Stimme nach vorne`
+
+11 Sprachen für die Oberfläche, 10 für die Spracherkennung. Beide chinesischen Schriftvarianten nutzen Mandarin. Die mitgelieferten Modelle laufen lokal. [Sprachbeispiele](VOICE.md)
+
+<details>
+<summary><strong>Installation und Datenschutz</strong></summary>
+
+Windows 10 / 11 x64, .NET Framework 4.8 und Microsoft Visual C++ x64. Das Setup übernimmt die Windows-Anzeigesprache, andernfalls Englisch.
+
+Für ein Upgrade von 1.1.9 oder älter schließen Sie die App und führen das vollständige Setup aus. Bewahren Sie die heruntergeladene 20xinaudio.exe außerhalb des Programmordners auf. Entpacken Sie die ZIP-Datei vollständig.
+
+Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-Wert mit SHA256SUMS.txt. Updates und Banner erfordern eine Internetverbindung. Nutzungsstatistiken und Fehlerberichte sind freiwillig.
+
+</details>
+
+[Laufzeit](https://learn.microsoft.com/de-de/cpp/windows/latest-supported-vc-redist) · [Datenschutz](PRIVACY.md) · [Lizenzen](LICENSES.md) · [Fehler melden](https://github.com/20xin/20xin/issues) · [Unterstützen](https://www.2j8.com/de/support/)

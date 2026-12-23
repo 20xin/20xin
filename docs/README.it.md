@@ -1,0 +1,70 @@
+# <img src="images/brain.svg" width="34" height="34" alt=""> 20xinaudio
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · **Italiano** · [Русский](README.ru.md)
+
+**Un suono migliore con cuffie e diffusori economici**
+
+20xinaudio è un lettore musicale gratuito per Windows con mixer in tempo reale. Permette di controllare i bassi rimbombanti, rendere più chiara la voce, addolcire gli acuti e migliorare l’immagine stereo di cuffie, diffusori da scrivania e impianti hi-fi. I tecnici del suono possono anche separare le parti di una registrazione stereo ed elaborarle singolarmente.
+
+**EQ dinamico a 24 bande · 5 ritardi indipendenti · 13 canali di mixaggio · 80 preset di effetti**
+
+Windows 10 / 11 x64 · [Programma di installazione](https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe) · [ZIP portatile](https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip) · [Versioni](https://github.com/20xin/20xin/releases/latest) · [Sito ufficiale](https://www.2j8.com/it/)
+
+## Regolazione di cuffie e diffusori
+
+| Cosa si sente | Come intervenire |
+| --- | --- |
+| **Bassi poco corposi** | Usa un filtro low shelf per dare peso ai bassi e l’EQ parametrico per bilanciare cassa e basso. |
+| **Bassi gonfi o con code lunghe** | Attenua la banda di risonanza e controlla i picchi con l’EQ dinamico o il compressore della banda bassa. |
+| **Voci ovattate** | Riduci l’accumulo nei medio-bassi e regola la presenza. Dopo la separazione puoi intervenire sulla sola voce principale. |
+| **Sibilanti o piatti aggressivi** | Usa il de-esser sulla voce e l’EQ dinamico sugli acuti. Imposta soglia e attenuazione massima per conservare i dettagli a basso livello. |
+| **Centro poco definito in cuffia** | Regola il crossfeed, l’ampiezza stereo e le dimensioni dell’immagine sonora. |
+| **Immagine spostata sui diffusori** | Regola i ritardi sinistro e destro dal punto di ascolto. Allinea separatamente bassi, medi e alti e centra le basse frequenze. |
+
+Salva una scena per ogni dispositivo. Copia A in B e confronta lo stesso passaggio a volume percepito simile. Il trattamento agisce sul segnale riprodotto. Il risultato dipende dai trasduttori, dalla vestibilità delle cuffie, dalla posizione dei diffusori e dall’acustica.
+
+## Mixaggio professionale e mastering
+
+**13 catene di elaborazione indipendenti** per 8 canali musicali, 2 microfoni, bus di accompagnamento, bus vocale e master. Il programma stima fino a 8 tracce da un file stereo. Ascolta ogni traccia in solo, verifica eventuali residui delle altre parti, assegna i ruoli e blocca i canali da escludere dal mix automatico.
+
+![Mixer](images/mixer.png)
+
+| Modulo | Funzioni e intervalli |
+| --- | --- |
+| **Mixer** | 321 impostazioni × 13 catene + 16 controlli globali = **4.189 valori per scena**. Fader da −48 a +12 dB, guadagno in ingresso ±18 dB. |
+| **EQ dinamico** | **24 bande per catena**. 24 Hz–20 kHz, Q 0,2–14, guadagno ±15 dB con passi di 0,1 dB, intervallo dinamico ±12 dB. |
+| **Routing EQ** | Stereo, Mid, Side, sinistra o destra. 8 sorgenti di rilevamento. Attacco 0,2–160 ms, rilascio 10–1.800 ms. |
+| **Compressore** | Rapporto 1:1–20:1, attacco 0,1–250 ms, rilascio 8–2.400 ms. Sidechain, compressione parallela, gate e controllo dei transienti. |
+| **Multibanda** | 3 compressori indipendenti. Frequenze di incrocio 45–650 Hz e 900 Hz–14,5 kHz. Fino a 12:1 per banda. |
+| **De-esser** | 2,5–14 kHz, attenuazione massima 18 dB. Ascolto in solo della banda di rilevamento. |
+| **Immagine stereo** | Ampiezza 0–200%, crossfeed 0–80%, bassi in mono 0–450 Hz, rotazione ±45°. |
+| **Allineamento** | 5 ritardi indipendenti per bassi, medi, alti, sinistra e destra. **0–40 ms con passi di 0,05 ms** ciascuno. |
+| **Riverbero ed eco** | Pre-ritardo 0–160 ms, impostazione RT60 0,15–9 s, eco 10–1.500 ms. |
+| **Due microfoni** | 16 timbri vocali. Correzione indipendente 0–100%, trasposizione ±5 semitoni, regolazione fine ±50 cent. La voce attiva l’attenuazione selettiva dell’accompagnamento. |
+| **Limiter** | Soglia massima da −18 a 0 dB, rilascio 10–1.000 ms. |
+| **Mix automatico** | 26 stili e 80 preset di effetti. Il cambio di stile sostituisce il mix automatico precedente e mantiene le regolazioni manuali. |
+| **Ingressi e uscite** | Lettore, interfaccia audio o loopback di sistema. WASAPI condiviso o esclusivo. Elaborazione a 48 kHz in virgola mobile, sovracampionamento fino a 384 kHz / 32 bit su dispositivi compatibili. |
+| **Esportazione** | WAV PCM a 24 bit, WAV float a 32 bit, FLAC a 24 bit, ALAC, MP3 320 kbps, AAC 256 kbps o Opus 192 kbps. Il file originale resta intatto. |
+
+[Mixer](images/mixer.png) · [EQ dinamico](images/dynamic-eq.png) · [Piano di regolazione](images/plan.png) · [Microfoni](images/vocals.png)
+
+## Comandi vocali e di testo offline
+
+Scegli il microfono per i comandi o scrivi la richiesta. Il piano mostra la destinazione, il valore precedente, quello nuovo e il motivo della modifica. Puoi annullare le modifiche e confrontare A/B.
+
+`più bassi` · `allarga la scena sonora` · `avvicina la voce`
+
+11 lingue per l’interfaccia e 10 per il riconoscimento vocale. Entrambe le grafie cinesi usano il mandarino. I modelli inclusi funzionano sul computer. [Esempi di comandi](VOICE.md)
+
+<details>
+<summary><strong>Installazione e privacy</strong></summary>
+
+Windows 10 / 11 x64, .NET Framework 4.8 e Microsoft Visual C++ x64. Il programma di installazione segue la lingua di Windows e usa l’inglese se non è supportata.
+
+Per aggiornare dalla versione 1.1.9 o precedente, chiudi l’app e usa il programma di installazione completo. Tieni il file 20xinaudio.exe scaricato fuori dalla cartella di destinazione. Estrai tutto lo ZIP per la versione portatile.
+
+Il programma di installazione non ha firma Windows Authenticode. Confronta il valore SHA-256 con SHA256SUMS.txt. Il controllo degli aggiornamenti e il caricamento dei banner usano Internet. Statistiche e segnalazioni di errori sono facoltative.
+
+</details>
+
+[Runtime](https://learn.microsoft.com/it-it/cpp/windows/latest-supported-vc-redist) · [Privacy](PRIVACY.md) · [Licenze](LICENSES.md) · [Segnala un problema](https://github.com/20xin/20xin/issues) · [Sostieni](https://www.2j8.com/it/support/)

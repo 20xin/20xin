@@ -1,156 +1,70 @@
-<p align="center">
-  <img src="images/brain.svg" width="62" height="62" alt="20xinaudio">
-</p>
+# <img src="images/brain.svg" width="34" height="34" alt=""> 20xinaudio
 
-<h1 align="center">20xinaudio</h1>
+**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Русский](README.ru.md)
 
-<p align="center">
-  <strong>One stereo file. Up to eight stems. Your mix.</strong><br>
-  脑放声学实验室 · 一句话调音，最多八轨
-</p>
+**Better sound from budget headphones and speakers**
 
-<p align="center">
-  <strong><a href="https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe">Download EXE</a></strong>
-  · <a href="README.zh-CN.md"><strong>中文介绍</strong></a>
-  · <a href="https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip">Portable&nbsp;ZIP</a>
-</p>
+20xinaudio is a free Windows music player and real-time mixer. Adjust the sound of your headphones, desktop speakers or hi-fi system. Reduce bass boom, bring out vocals, soften harsh treble and improve stereo focus. Mixing engineers can isolate vocals and instruments from a stereo mix, process each stem independently and export a new master.
 
-The chorus hits and the singer disappears behind the guitars. All you have is a stereo file. **What if you could reach for the vocal fader?**
+**24-band dynamic EQ · 5 independent delays · 13 mixer channels · 80 effects presets**
 
-**20xinaudio** is a free Windows x64 music player with a real-time mixer. Local AI separates a song into parts you can solo, pan and EQ. Bring out the lead vocal, follow the bass line or switch between two mixes while the song keeps playing.
+Windows 10 / 11 x64 · [Download EXE](https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip) · [Releases](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/en/)
 
-![The 20xinaudio mixer with eight music channels, two mic inputs, a backing bus, a vocal bus and the master](images/mixer.png)
+## Headphone and speaker tuning
 
-<p align="center"><strong>13 signal paths · 24-band dynamic EQ &nbsp; · &nbsp; 26&nbsp;mix&nbsp;styles · 80&nbsp;presets</strong></p>
-
-## One sentence, 26 changes
-
-> **“Tighter bass, vocals forward, wider soundstage.”**
-
-You can type that into the player or say it into the command mic. Here’s what version 1.1.10 proposed on a synthetic eight-part test mix.
-
-![Tuning plan showing the first eight of 26 edits, including the bass EQ, low-band ratio and threshold](images/plan.png)
-
-| Goal | What changed and what to listen for |
+| What you hear | What you can adjust |
 | --- | --- |
-| Tighter bass | **−1.6 dB at 85 Hz** and a low-band compression ratio of **2.2:1**.<br>Can you hear the end of one bass note before the next kick lands? |
-| Vocals forward | Vocal reverb send **11% → 7.5%**, plus **0.9 dB at 2.48 kHz**.<br>Does the first syllable come through more clearly? |
-| Wider stage | Backing bus width **100% → 110%** and lead vocal width **100% → 85%**.<br>Do the instruments spread out while the singer stays centered? |
+| **Bass sounds thin** | Add weight with a low shelf. Use parametric EQ to balance kick and bass. |
+| **Bass booms or lingers** | Cut a resonant band with parametric EQ. Use dynamic EQ or low-band compression to control peaks on louder passages. |
+| **Vocals sound muffled** | Reduce low-mid buildup and adjust vocal presence. With separation enabled, change the lead vocal independently. |
+| **Sharp consonants or cymbals** | Use the de-esser on the vocal or dynamic EQ on the treble. Set the threshold and maximum cut to preserve detail in quieter passages. |
+| **Headphones sound too wide** | Adjust crossfeed, stereo width and image size to stabilize the center. |
+| **Speakers sound off-center** | Adjust left and right delay for your listening position. Set separate delays for bass, mids and treble. Use mono bass to center the low end. |
 
-**Why narrow the vocal when you asked for a wider mix?** The lead stays in focus at the center while the backing spreads out to either side.
+Save a separate tuning scene for each pair of headphones or speakers. Copy A to B and compare the same passage at similar loudness. The software adjusts the playback signal. Results depend on the drivers, fit, speaker placement and room.
 
-Open **Plan** to inspect the target, previous value, new value and reason for each edit. Lock a channel to keep automatic tuning away from it. You can still edit it by hand.
+## Professional mixing and mastering
 
-## “More bass” and “deeper bass” sound different
+**13 independent processing chains** cover 8 music channels, 2 microphone inputs, a backing bus, a vocal bus and the master. Separate a stereo file into up to 8 estimated stems. Solo each part to check for bleed, assign its role and lock channels you want to preserve during automatic mixing.
 
-Try three requests from the same starting scene. These curves come from the app’s EQ engine. Notice how tightening the bass calls for a cut where adding weight calls for a boost.
+![Mixer](images/mixer.png)
 
-![Static EQ curves for more bass, tighter bass and deeper bass, with separate peaks and cuts between 24 Hz and 1 kHz](images/bass-eq.svg)
-
-| Request | The move |
+| Section | Controls and ranges |
 | --- | --- |
-| **More bass** | A **+1.4 dB low shelf at 105 Hz** adds weight across the bottom end. |
-| **Tighten the bass** | A **−1.6 dB bell at 85 Hz** works with multiband compression to control bass that lingers. |
-| **Deeper bass** | A **+0.7 dB shelf at 67 Hz** and **−0.7 dB at 245 Hz** shift the emphasis lower. |
+| **Mixer** | 321 settings per chain × 13 + 16 global controls = **4,189 values per scene**. Fader −48 to +12 dB, input trim ±18 dB. |
+| **Dynamic EQ** | **24 bands per chain**. 24 Hz–20 kHz, Q 0.2–14, gain ±15 dB in 0.1 dB steps, dynamic range ±12 dB. |
+| **EQ routing** | Stereo, Mid, Side, left or right. 8 detector sources. Attack 0.2–160 ms, release 10–1,800 ms. |
+| **Compression** | Ratio 1:1–20:1, attack 0.1–250 ms, release 8–2,400 ms. Sidechain, parallel mix, gate and transient shaping. |
+| **Multiband** | 3 independent compressors. Crossovers at 45–650 Hz and 900 Hz–14.5 kHz. Ratio up to 12:1 per band. |
+| **De-essing** | 2.5–14 kHz, up to 18 dB of reduction. Solo the detection band. |
+| **Stereo image** | Width 0–200%, crossfeed 0–80%, mono bass 0–450 Hz, rotation ±45°. |
+| **Time alignment** | 5 delay controls for low, mid, high, left and right. Each spans **0–40 ms in 0.05 ms steps**. |
+| **Reverb and echo** | Pre-delay 0–160 ms, RT60 setting 0.15–9 s, echo 10–1,500 ms. |
+| **Dual microphones** | 16 vocal tones. Independent pitch correction 0–100%, shift ±5 semitones, fine tuning ±50 cents. Frequency-selective backing ducking. |
+| **Limiter** | Ceiling −18 to 0 dB, release 10–1,000 ms. |
+| **Mix styles** | 26 styles and 80 effects presets. Switching styles replaces the last automatic mix and retains manual adjustments. |
+| **Audio I/O** | Local player, audio interface or system loopback. WASAPI shared or exclusive. 48 kHz floating-point processing. Optional output upsampling to 384 kHz / 32-bit on compatible devices. |
+| **Export** | 24-bit PCM WAV, 32-bit float WAV, 24-bit FLAC, ALAC, MP3 320 kbps, AAC 256 kbps or Opus 192 kbps. Render a new file without overwriting the original. |
+
+[Mixer](images/mixer.png) · [Dynamic EQ](images/dynamic-eq.png) · [Tuning plan](images/plan.png) · [Dual microphones](images/vocals.png)
+
+## Offline voice and text control
+
+Select a command microphone or type a request. The tuning plan shows the target, original value, new value and reason. Review changes, undo them or compare A/B.
+
+`more bass` · `widen the soundstage` · `bring the vocals forward`
+
+11 interface languages and 10 speech languages. Both Chinese interfaces use Mandarin. Speech recognition runs locally with the included models. [Voice commands](VOICE.md)
 
 <details>
-<summary>How to read the chart and reproduce the comparison</summary>
+<summary><strong>Installation and privacy</strong></summary>
 
-The screenshots use a synthetic eight-part reference mix. For the three EQ examples we used the same reference and default settings. Each request starts from a fresh copy. The graph covers 24 Hz to 1 kHz and shows the static EQ contribution only. Compression, the separate low-cut filter and other processing are outside the plot. These are example settings, not measurements of a headphone or predictions for every song.
+Windows 10 / 11 x64, .NET Framework 4.8 and the Microsoft Visual C++ x64 runtime. Setup follows the system display language and falls back to English.
 
-The English and Chinese commands produced matching curves. [Download the full 1,201-point EQ data from 24 Hz to 20 kHz](data/bass-eq.csv).
+Close 1.1.9 or earlier and use the full installer. Keep the downloaded 20xinaudio.exe outside the application directory. Extract the entire ZIP for portable use.
+
+The installer has no Windows Authenticode signature. Compare its SHA-256 with SHA256SUMS.txt. The app checks for updates and banners online. Usage statistics and fault reports are optional.
 
 </details>
 
-## Go from listening to engineering
-
-### Hear what the mix is hiding
-
-Use **Stereo** for whole-song processing. Switch to **8 stems · fast** for a quicker start or **8 stems · fine** for more detailed separation with a longer startup buffer. Solo the bass guitar, follow the backing harmony or listen to the snare in isolation. Check the result before adjusting it. Stem separation estimates parts from the mix, so some sound can bleed between channels.
-
-Eight music parts, two microphones, a backing bus, a vocal bus and the master give you **13 independent signal paths**. Assign a role when the automatic label misses, then pan, mute, solo or lock that channel.
-
-### Make a surgical edit
-
-Try **“Cut 2 dB at 3.2 kHz on channel three.”** For a different problem, try **“Clear up the mud.”** On the reference mix, the latter opened a band at 315 Hz with a static cut of 1.8 dB and another 0.9 dB of dynamic cut available.
-
-![The 24-band dynamic EQ on the backing bus, focused on a 315 Hz cut with a dynamic threshold](images/dynamic-eq.png)
-
-<details>
-<summary><strong>DSP specifications</strong> · 321 settings on each of 13 processing chains</summary>
-
-| Section | Controls |
-| --- | --- |
-| Dynamic EQ | 24 bands, 24 Hz–20 kHz, Q 0.2–14, static gain ±15 dB in 0.1 dB steps, dynamic range ±12 dB |
-| Channel modes | Stereo, Mid, Side, left only or right only. The 24 bands share a detector source. |
-| Dynamics | Compressor and sidechain, parallel mix, noise gate, de-esser, three-band compression, transient shaping and limiting |
-| Imaging | Stereo width 0–200%, mono bass 0–450 Hz, rotation ±45°, crossfeed, distance and height |
-| Timing and space | Low, mid, high, left and right delay controls from 0–40 ms in 0.05 ms steps, echo and reverb |
-| Routing | Local player, audio device input or system loopback. WASAPI shared and exclusive output. |
-| Sample rates | Stem separation and mixing run at 48 kHz in floating point. Six optional upsampling targets reach 384 kHz / 32-bit on supported hardware. |
-
-Each processing chain has 321 settings, including switches and modes. Add 16 global controls and a single scene holds **4,189 parameter values**.
-
-</details>
-
-### Give two singers their own sound
-
-Set **Mic 1** to gentle correction and **Mic 2** to a faster snap. Each mic has its own EQ, tone choice, pitch correction and de-essing. Use one singer per mic for pitch correction.
-
-When the vocal comes in, duck just the part of the backing that masks the words. A useful starting point is **2.45 kHz**, **Q 0.85** and **3 dB** of base ducking. Listen to the kick and bass while the singer moves in and out.
-
-<details>
-<summary>See the dual-mic setup with 22% and 65% correction</summary>
-
-![Two independent mic strips with different correction strengths, vocal blend and frequency-selective ducking](images/vocals.png)
-
-</details>
-
-### Compare a chorus, then keep your mix
-
-1. Choose a track in **[Player](images/player.png)**. Pick your output in **Routing** and start at low volume.
-2. Keep the original setup in **A**. Click **Copy**, then select **B**.
-3. On B, try **Classic rock** or **Acoustic realism**, then fine-tune the strength. Switching styles replaces the earlier automatic mix while retaining your manual settings. Effects presets can be layered separately.
-4. Replay the same passage and switch A/B. The monitor volume stays put. Match perceived loudness by ear so a louder mix doesn’t win by default.
-5. Save the scene, or stop monitoring and choose **Routing → Remaster** to render a new file. The original stays intact. Live microphone audio and monitor volume are excluded.
-
-Export **24-bit PCM WAV**, **32-bit float WAV**, **24-bit FLAC**, **ALAC**, **MP3**, **AAC** or **Opus**.
-
-## Local voice control in 10 languages
-
-The installer includes the speech models. You can tune by voice without a cloud account. In **Routing**, select a **Command mic**, click **Speak** and pause after the request. You can edit the transcript or type the command instead. Clear typed requests may apply immediately during monitoring. Use **Plan**, **Undo** and A/B to check the result.
-
-**11 interface languages** include Simplified and Traditional Chinese, English, Japanese, German, Korean, Spanish, French, Brazilian Portuguese, Italian and Russian. Both Chinese interfaces use Mandarin. Change the language to the right of **Support**.
-
-[Try commands in your language →](VOICE.md)
-
-## Install on Windows
-
-- **[20xinaudio.exe](https://github.com/20xin/20xin/releases/latest/download/20xinaudio.exe)** for first-time installs and upgrades from 1.1.9 or earlier. Close the old app first.
-- **[Portable Windows x64 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.10/20xinaudio_1.1.10_Windows_x64.zip)** for a self-contained folder. Extract every file to a new directory before launching.
-- [Release files and checksums](https://github.com/20xin/20xin/releases/latest) include SHA256SUMS.txt and the matching FFmpeg source and build information.
-
-Use Windows 10 or 11 x64, .NET Framework 4.8 and the [Microsoft Visual C++ x64 runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist). Setup follows the Windows display language and falls back to English. The installer and installed program share the same filename. Keep the installer outside the application folder.
-
-**Before listening**, lower your amplifier volume and keep microphones away from loudspeakers. Press **F12** in the app to mute and stop. **Direct** bypasses tuning, stem separation and microphones.
-
-<details>
-<summary>Verify the installer, privacy choices and source availability</summary>
-
-The Windows binaries have no Authenticode publisher signature. Compare the result of this PowerShell command with the installer entry in SHA256SUMS.txt from the same release. Keep Windows security protections enabled.
-
-```powershell
-Get-FileHash .\20xinaudio.exe -Algorithm SHA256
-```
-
-Music processing and speech recognition run locally. The app contacts the website for banners and update checks. **Install only** leaves usage statistics and fault reporting off. You can change these independently in **Update → Diagnostics**.
-
-The desktop application is distributed as compiled software. GitHub’s automatic source archives contain the public documentation. [Privacy](PRIVACY.md) · [Third-party licenses and source information](LICENSES.md)
-
-</details>
-
----
-
-**What did you hear?** [Open an issue](https://github.com/20xin/20xin/issues) with your version, signal path, the phrase you tried and what changed. Keep recordings, personal paths and private logs out of public issues.
-
-[Official website](https://www.2j8.com/en/) · [Support development](https://www.2j8.com/en/support/) · [中文完整介绍](README.zh-CN.md)
+[Runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) · [Privacy](PRIVACY.md) · [Licenses](LICENSES.md) · [Report an issue](https://github.com/20xin/20xin/issues) · [Support](https://www.2j8.com/en/support/)
