@@ -1,0 +1,31 @@
+# Voice tuning · 一句话调音
+
+Choose a language in the top-right corner. Select a command microphone and channel under Routing. Choose Stereo or an eight-stem mode. Click Speak and pause for a second after a short request, or type your request. Choose Examples to see local phrases. The non-Chinese voice workflow shows changes for review before applying them. If recognition misses a word, edit the transcript or type a shorter request.
+
+The two Chinese interfaces use Mandarin recognition. The other nine languages use the selected speech language. The app maps listening terms to specific processing changes. It does not require an online AI account.
+
+| Language | Bass | Width | Vocals | Reverb |
+| --- | --- | --- | --- | --- |
+| 简体中文 | 低频多一点 | 声场更宽一些 | 人声靠前一点 | 混响少一点 |
+| 繁體中文 | 低頻多一點 | 聲場更寬一些 | 人聲靠前一點 | 混響少一點 |
+| English | more bass | widen the soundstage | bring the vocals forward | less reverb |
+| 日本語 | 低音を増やして | 音場を広げて | ボーカルを前に | リバーブを減らして |
+| Deutsch | mehr Bass | Bühne verbreitern | Stimme nach vorne | weniger Hall |
+| 한국어 | 저음을 올려 줘 | 음장을 넓혀 줘 | 보컬을 앞으로 | 리버브를 줄여 줘 |
+| Español | más graves | amplía la escena sonora | acerca la voz | menos reverberación |
+| Français | plus de basses | élargis la scène sonore | rapproche la voix | moins de réverbération |
+| Português (Brasil) | mais graves | amplie o palco sonoro | aproxime a voz | menos reverberação |
+| Italiano | più bassi | allarga la scena sonora | avvicina la voce | meno riverbero |
+| Русский | больше баса | расширь сцену | приблизь вокал | меньше реверберации |
+
+## Listen for the difference
+
+**More bass** raises low frequencies. **Tighter bass** reduces loose resonance. **Deeper bass** changes the lowest octave. **Reduce sibilance** addresses sharp consonants, while **tame the highs** changes the broader treble balance.
+
+The source matters. To adjust an individual part, enable separation and make sure the track is available. Monitor volume and safety settings remain manual. Synthetic voice tests do not guarantee recognition for every microphone, accent or room.
+
+## 中文
+
+在“音频路由”中选择一句话指令麦及声道。点击“说话”，说完停顿约一秒或再次点击。听写不准确时可以直接修改文字。需要调整单独声部时，请先选择八轨分离，并核对声部标注。
+
+“低频多一点”调整低频量感，“低频收紧一些”针对松散轰鸣，“下潜深一点”侧重更低的频段。涉及监听音量和安全保护的设置请手动调整。

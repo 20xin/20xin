@@ -1,0 +1,19 @@
+# Playback, voice and data choices
+
+20xinaudio 1.1.10 processes music and command audio on the local device. Your music folders, playlists and settings stay on your Windows account. The command mic is active only after you select Speak. The app processes a short clip in memory, up to 18 seconds. It does not save a recording or send the command audio to a speech service. The text field may retain the most recent command locally. The optional custom model integration sends text, parameters and track features to a service on this computer.
+
+The app checks for updates and retrieves banners from www.2j8.com over HTTPS. Opening the website, support page or a partner link launches a browser. Links to GitHub or payment providers are subject to their own privacy policies.
+
+- **Install only** keeps usage statistics and fault reporting off. Local audio checks can run without sharing.
+- **Share and install** enables usage statistics and fault reports. Usage statistics include a random installation ID, session ID, version and periodic activity updates. The running app reports activity roughly every 75 seconds when enabled.
+- **Fault reports** include incident time, app version, error code and recent numeric audio measurements such as sample rate, buffer load and underruns. The website keeps fault reports for 30 days. Reports do not include music, command audio, song names, paths or device serial numbers. A pending crash report may be sent on the next launch.
+- **Update → Diagnostics** lets you change or withdraw each sharing choice separately. Turning off fault reports clears queued reports.
+- **Feedback** sends the text you submit, an optional ID, the version and receipt identifiers. Drafts stay local.
+
+GitHub issues are public. Never include private information in an issue.
+
+## 中文说明
+
+音乐和语音调音在本机处理。点击“说话”后才会启用指令麦，单次最长 18 秒。程序不保存或上传语音录音，最近一次文字指令可能保存在本机。可选的本机自训模型只接收文字、参数和音轨特征。
+
+软件会联网检查更新和读取横幅。选择“仅安装”不会授权发送使用统计和故障日志。“同意分享并安装”允许发送随机安装编号、会话编号、版本、运行统计和故障数值摘要。故障摘要在网站保留 30 天。两项授权都可在“更新 → 音频自检”中单独修改或关闭。主动留言时只提交填写的文字、可选 ID、版本和回执所需编号。请勿在公开的 GitHub 问题中贴出私人资料。
