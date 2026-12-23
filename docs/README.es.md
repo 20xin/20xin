@@ -8,15 +8,16 @@
 
 **EQ dinámica de 24 bandas · 5 retardos independientes · 13 canales de mezcla · 80 presets de efectos**
 
-Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.1.11/20xinaudio_setup_Windows_1.1.11.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.1.11/20xinaudio_1.1.11_Windows_x64.zip) · [Versiones](https://github.com/20xin/20xin/releases/latest) · [Web oficial](https://www.2j8.com/es/)
+Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.1.12/20xinaudio_setup_Windows_1.1.12.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.1.12/20xinaudio_1.1.12_Windows_x64.zip) · [Versiones](https://github.com/20xin/20xin/releases/latest) · [Web oficial](https://www.2j8.com/es/)
 
-## 1.1.11 · Practica siguiendo los acordes
+## 1.1.12 · Anticípate al cambio de acorde
 
 Reduce la velocidad de un solo de guitarra a 0,7× para distinguir las notas y vuelve poco a poco a la velocidad original. El deslizador va de **0,3× a 3,0×** en pasos de **0,1×** sin alterar el tono.
 
 - **Reproducción inversa y entrada gradual.** Alterna entre el sentido normal y el inverso. Cada vez que pulsas reproducir o reanudar, el volumen sube hasta el nivel elegido en un segundo.
-- **Tempo, tonalidad y acordes.** El reproductor estima en tu equipo el tempo (BPM), la tonalidad mayor o menor y la progresión de acordes. Dos filas de acordes avanzan hacia arriba con la música. El acorde actual aparece en rojo. Las modulaciones y las armonías complejas pueden afectar a la precisión.
-- **Avisos de actualización.** Al iniciar la aplicación se buscan actualizaciones. Si hay una versión nueva, tú decides cuándo instalarla. La primera vez que la abras tras actualizar verás las novedades en el idioma de la interfaz. Hay 11 idiomas disponibles. Vuelve a consultarlas en **Actualizar → Novedades**.
+- Cada pulso tiene una casilla. Si un acorde dura cuatro pulsos, aparece cuatro veces. El rojo marca el pulso actual, la línea indica su avance y el verde señala el próximo cambio. La cuenta atrás en segundos se ajusta a la velocidad y al sentido de reproducción.
+- El reproductor estima los BPM, el compás, la tonalidad y los acordes en tu equipo. Pulsa el compás antes de la tonalidad para reagrupar los pulsos o marcar el inicio del compás. La corrección se aplica solo a esta pista durante la sesión. El tempo libre y los arreglos complejos pueden afectar a la precisión. Los silencios y pulsos inciertos quedan en blanco.
+- **Avisos de actualización.** Al iniciar la aplicación se buscan actualizaciones. Si hay una versión nueva, tú decides cuándo instalarla. La primera vez que la abras tras actualizar verás las novedades en el idioma de la interfaz. Hay 11 idiomas disponibles. Vuelve a consultarlas en **Actualizar → Novedades**. Las notas de la versión tienen menos espacio entre párrafos y se adaptan al texto.
 
 ![Reproductor con control de velocidad, reproducción inversa y dos filas de acordes](images/player.png)
 
@@ -71,9 +72,9 @@ Selecciona un micrófono de comandos o escribe tu petición. El plan muestra el 
 
 Windows 10 / 11 x64, .NET Framework 4.8 y Microsoft Visual C++ x64. El instalador usa el idioma de Windows o el inglés si no está disponible.
 
-En la versión 1.1.10, elige **Actualizar → Descargar** y decide cuándo instalar tras la verificación. Si usas 1.1.9 o una versión anterior, cierra la aplicación y ejecuta el instalador completo `20xinaudio_setup_Windows_1.1.11.exe`. El programa instalado conserva el nombre `20xinaudio.exe`. Para la versión portátil, extrae todo el ZIP.
+En la versión 1.1.10 o 1.1.11, elige **Actualizar → Descargar** y decide cuándo instalar tras la verificación. Si usas 1.1.9 o una versión anterior, cierra la aplicación y ejecuta el instalador completo `20xinaudio_setup_Windows_1.1.12.exe`. El programa instalado conserva el nombre `20xinaudio.exe`. Para la versión portátil, extrae todo el ZIP.
 
-El instalador no tiene firma Windows Authenticode. Compara el SHA-256 con [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.11/SHA256SUMS.txt). La aplicación consulta actualizaciones y anuncios en línea. Las estadísticas y los informes de fallos son opcionales.
+El instalador no tiene firma Windows Authenticode. Compara el SHA-256 con [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.12/SHA256SUMS.txt). La aplicación consulta actualizaciones y anuncios en línea. Las estadísticas y los informes de fallos son opcionales.
 
 </details>
 
