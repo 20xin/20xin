@@ -8,9 +8,13 @@
 
 **24-band dynamic EQ · 5 independent delays · 13 mixer channels · 80 effects presets**
 
-Windows 10 / 11 x64 · [Download EXE](https://github.com/20xin/20xin/releases/download/v1.1.12/20xinaudio_setup_Windows_1.1.12.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.12/20xinaudio_1.1.12_Windows_x64.zip) · [Releases](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/en/)
+Windows 10 / 11 x64 · [Download EXE](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_setup_Windows_1.1.13.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_1.1.13_Windows_x64.zip) · [Releases](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/en/)
 
-## 1.1.12 · See when to change chords
+## 1.1.13 · Follow the melody as the chords change
+
+Start a track and listen while your PC works out the beat, chords and melody. Read numbered or staff notation on the left and browse your playlist on the right.
+
+**60%–200%** · Click the score to open it. Zoom with the wheel or +/−, click a beat to jump there, and press Esc to return. The melody is estimated. Dense mixes can cause errors.
 
 Slow a guitar solo to 0.7× to pick out the notes, then work back up to full speed. The slider runs from **0.3× to 3.0×** in **0.1× steps** while preserving pitch.
 
@@ -19,7 +23,9 @@ Slow a guitar solo to 0.7× to pick out the notes, then work back up to full spe
 - The player estimates BPM, meter, key and chords on your device. Click the meter before the key to regroup beats or mark the current beat as the start of a bar. Corrections apply to this track for the session. Rubato and dense arrangements can affect accuracy. Rests and uncertain beats stay blank.
 - **Update notifications.** The app checks for updates at every launch and prompts you before installation. Release notes open once after each update in your chosen interface language, with 11 languages supported. Revisit them under **Update → What’s new**. Release notes now use closer paragraph spacing and adapt to the length of each translation.
 
-![Music player with a speed slider, reverse control and two rows of chords](images/player.png)
+![Two-pane player with numbered notes under the chords](images/player.png)
+
+![Full-page staff notation with chord changes aligned to the beat](images/score.png)
 
 ## Headphone and speaker tuning
 
@@ -72,9 +78,9 @@ Select a command microphone or type a request. The tuning plan shows the target,
 
 Windows 10 / 11 x64, .NET Framework 4.8 and the Microsoft Visual C++ x64 runtime. Setup follows the system display language and falls back to English.
 
-On 1.1.10 or 1.1.11, choose **Update → Download** and pick when to install after verification. On 1.1.9 or earlier, close the app and run the full installer, `20xinaudio_setup_Windows_1.1.12.exe`. The installed app is still `20xinaudio.exe`. For portable use, extract the entire ZIP.
+On 1.1.10, 1.1.11 or 1.1.12, choose **Update → Download** and pick when to install after verification. On 1.1.9 or earlier, close the app and run the full installer, `20xinaudio_setup_Windows_1.1.13.exe`. The installed app is still `20xinaudio.exe`. For portable use, extract the entire ZIP.
 
-The installer has no Windows Authenticode signature. Compare its SHA-256 with [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.12/SHA256SUMS.txt). The app checks for updates and banners online. Usage statistics and fault reports are optional.
+The installer has no Windows Authenticode signature. Compare its SHA-256 with [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.13/SHA256SUMS.txt). The app checks for updates and banners online. Usage statistics and fault reports are optional.
 
 </details>
 

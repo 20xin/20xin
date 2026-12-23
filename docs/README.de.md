@@ -8,9 +8,13 @@
 
 **24-Band-Dynamik-EQ · 5 unabhängige Verzögerungen · 13 Mixerkanäle · 80 Effekt-Presets**
 
-Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.1.12/20xinaudio_setup_Windows_1.1.12.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.12/20xinaudio_1.1.12_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/de/)
+Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_setup_Windows_1.1.13.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_1.1.13_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/de/)
 
-## 1.1.12 · Den nächsten Akkordwechsel im Blick
+## 1.1.13 · Melodie und Akkorde beim Hören mitlesen
+
+Die Musik startet zuerst. Ihr PC erkennt Takt, Akkorde und Melodie im Hintergrund. Links wechseln Sie zwischen Ziffern und Noten, rechts wählen Sie Titel aus.
+
+**60%–200%** · Klicken Sie für die Vollansicht auf die Noten. Mausrad oder +/− zum Zoomen, Klick auf einen Schlag zum Springen, Esc zum Zurückkehren. Die geschätzte Melodie kann bei dichten Mischungen abweichen.
 
 Verlangsamen Sie ein Gitarrensolo auf 0,7×, um einzelne Töne herauszuhören. Steigern Sie dann das Tempo schrittweise. Der Regler reicht von **0,3× bis 3,0×** in **0,1×-Schritten**. Die Tonhöhe bleibt gleich.
 
@@ -19,7 +23,9 @@ Verlangsamen Sie ein Gitarrensolo auf 0,7×, um einzelne Töne herauszuhören. S
 - Der Player schätzt BPM, Taktart, Tonart und Akkorde lokal. Klicken Sie auf die Taktart vor der Tonart, um die Schläge neu zu gruppieren oder den Taktanfang festzulegen. Das gilt für diesen Titel in der laufenden Sitzung. Freies Tempo und dichte Arrangements können die Erkennung erschweren. Pausen und unsichere Stellen bleiben leer.
 - **Updates.** Die App sucht bei jedem Start nach Updates und meldet neue Versionen. Sie bestimmen den Installationszeitpunkt. Beim ersten Start nach einem Update erscheinen die Änderungen in der gewählten Sprache. Alle 11 Sprachen sind verfügbar. Unter **Update → Neuerungen** können Sie die Liste erneut öffnen. Die Versionshinweise passen sich der Textlänge an und haben kleinere Absatzabstände.
 
-![Player mit Geschwindigkeitsregler, Rückwärtswiedergabe und zwei Akkordzeilen](images/player.png)
+![Player und Titelliste mit Ziffernnotation unter den Akkorden](images/player-de.png)
+
+![Notenansicht mit Akkorden für jeden Schlag](images/score-de.png)
 
 ## Kopfhörer und Lautsprecher abstimmen
 
@@ -72,9 +78,9 @@ Wählen Sie ein Befehlsmikrofon oder geben Sie Text ein. Der Plan zeigt Ziel, al
 
 Windows 10 / 11 x64, .NET Framework 4.8 und Microsoft Visual C++ x64. Das Setup übernimmt die Windows-Anzeigesprache, andernfalls Englisch.
 
-Wählen Sie in 1.1.10 oder 1.1.11 **Update → Herunterladen**. Nach der Prüfung entscheiden Sie, wann Sie installieren. Bei 1.1.9 oder älter schließen Sie die App und führen das vollständige Setup `20xinaudio_setup_Windows_1.1.12.exe` aus. Die installierte Anwendung heißt weiterhin `20xinaudio.exe`. Für die portable Version entpacken Sie die gesamte ZIP-Datei.
+Wählen Sie in 1.1.10, 1.1.11 oder 1.1.12 **Update → Herunterladen**. Nach der Prüfung entscheiden Sie, wann Sie installieren. Bei 1.1.9 oder älter schließen Sie die App und führen das vollständige Setup `20xinaudio_setup_Windows_1.1.13.exe` aus. Die installierte Anwendung heißt weiterhin `20xinaudio.exe`. Für die portable Version entpacken Sie die gesamte ZIP-Datei.
 
-Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-Wert mit [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.12/SHA256SUMS.txt). Updates und Banner erfordern eine Internetverbindung. Nutzungsstatistiken und Fehlerberichte sind freiwillig.
+Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-Wert mit [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.13/SHA256SUMS.txt). Updates und Banner erfordern eine Internetverbindung. Nutzungsstatistiken und Fehlerberichte sind freiwillig.
 
 </details>
 

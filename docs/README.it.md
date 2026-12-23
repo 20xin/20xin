@@ -8,9 +8,13 @@
 
 **EQ dinamico a 24 bande · 5 ritardi indipendenti · 13 canali di mixaggio · 80 preset di effetti**
 
-Windows 10 / 11 x64 · [Programma di installazione](https://github.com/20xin/20xin/releases/download/v1.1.12/20xinaudio_setup_Windows_1.1.12.exe) · [ZIP portatile](https://github.com/20xin/20xin/releases/download/v1.1.12/20xinaudio_1.1.12_Windows_x64.zip) · [Versioni](https://github.com/20xin/20xin/releases/latest) · [Sito ufficiale](https://www.2j8.com/it/)
+Windows 10 / 11 x64 · [Programma di installazione](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_setup_Windows_1.1.13.exe) · [ZIP portatile](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_1.1.13_Windows_x64.zip) · [Versioni](https://github.com/20xin/20xin/releases/latest) · [Sito ufficiale](https://www.2j8.com/it/)
 
-## 1.1.12 · Anticipa il cambio di accordo
+## 1.1.13 · Segui melodia e accordi durante l’ascolto
+
+La musica parte subito. Il computer riconosce il ritmo, gli accordi e la melodia in background. A sinistra scegli tra numeri e pentagramma, a destra sfogli la playlist.
+
+**60%–200%** · Fai clic sullo spartito per aprirlo. Usa la rotella o +/− per lo zoom, fai clic su un battito per spostarti e premi Esc per tornare. La melodia stimata può contenere errori nei mix complessi.
 
 Rallenta un assolo di chitarra a 0,7× per distinguere le note, poi torna gradualmente alla velocità originale. Il cursore va da **0,3× a 3,0×** a passi di **0,1×**, mantenendo l’intonazione.
 
@@ -19,7 +23,9 @@ Rallenta un assolo di chitarra a 0,7× per distinguere le note, poi torna gradua
 - Il lettore stima localmente BPM, metro, tonalità e accordi. Fai clic sul metro prima della tonalità per raggruppare i movimenti o impostare l’inizio della battuta. La correzione vale per il brano durante questa sessione. Il tempo libero e gli arrangiamenti complessi possono influire sulla precisione. Le pause e i movimenti incerti restano vuoti.
 - **Aggiornamenti.** A ogni avvio l’app cerca aggiornamenti e ti avvisa se è disponibile una nuova versione. Decidi tu quando installarla. Al primo avvio dopo l’aggiornamento, le novità appaiono nella lingua scelta tra le 11 disponibili. Puoi rileggerle in **Aggiorna → Novità**. Le note di aggiornamento si adattano al testo con meno spazio tra i paragrafi.
 
-![Lettore con cursore della velocità, riproduzione inversa e due righe di accordi](images/player.png)
+![Lettore a due pannelli con notazione numerica sotto gli accordi](images/player-it.png)
+
+![Pentagramma a pagina intera con accordi per ogni battito](images/score-it.png)
 
 ## Regolazione di cuffie e diffusori
 
@@ -72,9 +78,9 @@ Scegli il microfono per i comandi o scrivi la richiesta. Il piano mostra la dest
 
 Windows 10 / 11 x64, .NET Framework 4.8 e Microsoft Visual C++ x64. Il programma di installazione segue la lingua di Windows e usa l’inglese se non è supportata.
 
-Nella versione 1.1.10 o 1.1.11, seleziona **Aggiorna → Scaricare** e decidi quando installare l’aggiornamento dopo la verifica. Con la versione 1.1.9 o precedente, chiudi l’app ed esegui il programma di installazione completo `20xinaudio_setup_Windows_1.1.12.exe`. Il programma installato mantiene il nome `20xinaudio.exe`. Per la versione portatile, estrai tutto lo ZIP.
+Nella versione 1.1.10, 1.1.11 o 1.1.12, seleziona **Aggiorna → Scaricare** e decidi quando installare l’aggiornamento dopo la verifica. Con la versione 1.1.9 o precedente, chiudi l’app ed esegui il programma di installazione completo `20xinaudio_setup_Windows_1.1.13.exe`. Il programma installato mantiene il nome `20xinaudio.exe`. Per la versione portatile, estrai tutto lo ZIP.
 
-Il programma di installazione non ha firma Windows Authenticode. Confronta il valore SHA-256 con [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.12/SHA256SUMS.txt). Il controllo degli aggiornamenti e il caricamento dei banner usano Internet. Statistiche e segnalazioni di errori sono facoltative.
+Il programma di installazione non ha firma Windows Authenticode. Confronta il valore SHA-256 con [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.13/SHA256SUMS.txt). Il controllo degli aggiornamenti e il caricamento dei banner usano Internet. Statistiche e segnalazioni di errori sono facoltative.
 
 </details>
 
