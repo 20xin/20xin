@@ -8,9 +8,15 @@
 
 **24 段动态 EQ · 5 项独立延时 · 13 路混音 · 80 套音效预设**
 
-Windows 10 / 11 x64 · [安装包](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_setup_Windows_1.1.13.exe) · [免安装 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_1.1.13_Windows_x64.zip) · [版本与校验值](https://github.com/20xin/20xin/releases/latest) · [官网](https://www.2j8.com/)
+Windows 10 / 11 x64 · [安装包](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_setup_Windows_1.1.14.exe) · [免安装 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_1.1.14_Windows_x64.zip) · [版本与校验值](https://github.com/20xin/20xin/releases/latest) · [官网](https://www.2j8.com/)
 
-## 1.1.13 · 播放时跟着和弦看谱
+## 1.1.14 · 把难练的几拍单独循环
+
+听到想练的地方，按 A 记下起点，再按 B 记下终点。播放器会立即循环这段音乐，波形和谱面同步标出范围。
+
+在整页乐谱拖选拍格，或点「选段循环」后依次点击首拍和尾拍。首尾两拍都播放。
+
+两页共用 A、B 点。切换简谱、五线谱、倍速或倒放时，选段保持不变。关闭循环会保留两点。点「清除」或切换歌曲可移除选段。
 
 选歌先播放，电脑在后台识别节拍、和弦和主旋律。左侧看简谱或五线谱，右侧管理歌单。
 
@@ -23,9 +29,9 @@ Windows 10 / 11 x64 · [安装包](https://github.com/20xin/20xin/releases/downl
 - 播放器在本机估算 BPM、拍号、调式和和弦。点调式前的拍号可以重新分组，也可以将当前拍设为小节第一拍。校正只对本次会话中的这首歌生效。自由速度和复杂配器可能影响识别，休止或不确定的拍子留空。
 - **更新提示**　每次启动都会检查更新。发现新版时会先提示，由你决定何时安装。升级后首次打开会用当前界面语言显示更新内容，支持 11 种语言。可在「更新 → 本版变化」中重看。更新说明按实际文字高度排版，缩小了段落间距。
 
-![双栏播放器与和弦下方的简谱](images/player-zh.png)
+![双栏播放器上的 A、B 时间和波形选区](images/player-zh.png)
 
-![整页五线谱和逐拍和弦](images/score-zh.png)
+![五线谱上标出的循环首拍与尾拍](images/score-zh.png)
 
 ## 耳机与音响调音
 
@@ -78,9 +84,9 @@ Windows 10 / 11 x64 · [安装包](https://github.com/20xin/20xin/releases/downl
 
 支持 Windows 10 / 11 x64，使用 .NET Framework 4.8 和 Microsoft Visual C++ x64 运行库。安装时默认选择系统显示语言，未匹配时使用英文。
 
-1.1.10、1.1.11 或 1.1.12 用户可在软件中点击「更新 → 下载更新」，校验完成后选择安装时间。从 1.1.9 或更早版本升级，请退出旧版，运行完整安装包 `20xinaudio_setup_Windows_1.1.13.exe`。安装后的主程序仍为 `20xinaudio.exe`。免安装版请完整解压 ZIP 文件。
+1.1.10、1.1.11、1.1.12 或 1.1.13 用户可在软件中点击「更新 → 下载更新」，校验完成后选择安装时间。从 1.1.9 或更早版本升级，请退出旧版，运行完整安装包 `20xinaudio_setup_Windows_1.1.14.exe`。安装后的主程序仍为 `20xinaudio.exe`。免安装版请完整解压 ZIP 文件。
 
-安装包尚无 Windows Authenticode 发布者签名，请核对 [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.13/SHA256SUMS.txt) 中的 SHA-256。软件联网检查更新并读取横幅，使用统计和故障日志可自愿分享。
+安装包尚无 Windows Authenticode 发布者签名，请核对 [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.14/SHA256SUMS.txt) 中的 SHA-256。软件联网检查更新并读取横幅，使用统计和故障日志可自愿分享。
 
 </details>
 

@@ -8,9 +8,15 @@
 
 **24-Band-Dynamik-EQ · 5 unabhängige Verzögerungen · 13 Mixerkanäle · 80 Effekt-Presets**
 
-Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_setup_Windows_1.1.13.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_1.1.13_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/de/)
+Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_setup_Windows_1.1.14.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_1.1.14_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/de/)
 
-## 1.1.13 · Melodie und Akkorde beim Hören mitlesen
+## 1.1.14 · Schwierige Takte in Schleife üben
+
+Drücken Sie am Anfang der Passage A und am Ende B. Der Player wiederholt den Abschnitt sofort. Wellenform und Noten zeigen dieselbe Auswahl.
+
+Ziehen Sie über die Noten oder klicken Sie nach „Bereich wählen“ auf den ersten und letzten Schlag. Beide werden mitgespielt.
+
+Player und Notenansicht nutzen dieselben Punkte. Notation, Tempo und Richtung lassen sich unabhängig davon ändern. Beim Ausschalten bleiben beide Punkte erhalten. „Löschen“ oder ein Titelwechsel entfernt die Auswahl.
 
 Die Musik startet zuerst. Ihr PC erkennt Takt, Akkorde und Melodie im Hintergrund. Links wechseln Sie zwischen Ziffern und Noten, rechts wählen Sie Titel aus.
 
@@ -23,9 +29,9 @@ Verlangsamen Sie ein Gitarrensolo auf 0,7×, um einzelne Töne herauszuhören. S
 - Der Player schätzt BPM, Taktart, Tonart und Akkorde lokal. Klicken Sie auf die Taktart vor der Tonart, um die Schläge neu zu gruppieren oder den Taktanfang festzulegen. Das gilt für diesen Titel in der laufenden Sitzung. Freies Tempo und dichte Arrangements können die Erkennung erschweren. Pausen und unsichere Stellen bleiben leer.
 - **Updates.** Die App sucht bei jedem Start nach Updates und meldet neue Versionen. Sie bestimmen den Installationszeitpunkt. Beim ersten Start nach einem Update erscheinen die Änderungen in der gewählten Sprache. Alle 11 Sprachen sind verfügbar. Unter **Update → Neuerungen** können Sie die Liste erneut öffnen. Die Versionshinweise passen sich der Textlänge an und haben kleinere Absatzabstände.
 
-![Player und Titelliste mit Ziffernnotation unter den Akkorden](images/player-de.png)
+![A- und B-Zeitpunkte und markierte Wellenform im Player](images/player-de.png)
 
-![Notenansicht mit Akkorden für jeden Schlag](images/score-de.png)
+![Erster und letzter Schlag der Schleife im Notensystem](images/score-de.png)
 
 ## Kopfhörer und Lautsprecher abstimmen
 
@@ -78,9 +84,9 @@ Wählen Sie ein Befehlsmikrofon oder geben Sie Text ein. Der Plan zeigt Ziel, al
 
 Windows 10 / 11 x64, .NET Framework 4.8 und Microsoft Visual C++ x64. Das Setup übernimmt die Windows-Anzeigesprache, andernfalls Englisch.
 
-Wählen Sie in 1.1.10, 1.1.11 oder 1.1.12 **Update → Herunterladen**. Nach der Prüfung entscheiden Sie, wann Sie installieren. Bei 1.1.9 oder älter schließen Sie die App und führen das vollständige Setup `20xinaudio_setup_Windows_1.1.13.exe` aus. Die installierte Anwendung heißt weiterhin `20xinaudio.exe`. Für die portable Version entpacken Sie die gesamte ZIP-Datei.
+Wählen Sie in 1.1.10, 1.1.11, 1.1.12 oder 1.1.13 **Update → Herunterladen**. Nach der Prüfung entscheiden Sie, wann Sie installieren. Bei 1.1.9 oder älter schließen Sie die App und führen das vollständige Setup `20xinaudio_setup_Windows_1.1.14.exe` aus. Die installierte Anwendung heißt weiterhin `20xinaudio.exe`. Für die portable Version entpacken Sie die gesamte ZIP-Datei.
 
-Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-Wert mit [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.13/SHA256SUMS.txt). Updates und Banner erfordern eine Internetverbindung. Nutzungsstatistiken und Fehlerberichte sind freiwillig.
+Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-Wert mit [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.14/SHA256SUMS.txt). Updates und Banner erfordern eine Internetverbindung. Nutzungsstatistiken und Fehlerberichte sind freiwillig.
 
 </details>
 

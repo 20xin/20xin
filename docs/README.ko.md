@@ -8,9 +8,15 @@
 
 **24밴드 다이내믹 EQ · 5개 독립 지연 제어 · 13채널 믹서 · 이펙트 프리셋 80종**
 
-Windows 10 / 11 x64 · [Windows 설치](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_setup_Windows_1.1.13.exe) · [포터블 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_1.1.13_Windows_x64.zip) · [릴리스](https://github.com/20xin/20xin/releases/latest) · [공식 사이트](https://www.2j8.com/ko/)
+Windows 10 / 11 x64 · [Windows 설치](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_setup_Windows_1.1.14.exe) · [포터블 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_1.1.14_Windows_x64.zip) · [릴리스](https://github.com/20xin/20xin/releases/latest) · [공식 사이트](https://www.2j8.com/ko/)
 
-## 1.1.13 · 재생하면서 코드와 멜로디 따라가기
+## 1.1.14 · 연습할 구간만 반복 재생
+
+시작 지점에서 A, 끝 지점에서 B를 누르면 해당 구간이 바로 반복됩니다. 파형과 악보에 같은 구간이 표시됩니다.
+
+전체 악보에서 드래그하거나 ‘구간 선택’ 후 첫 박자와 마지막 박자를 클릭하세요. 두 박자 모두 포함됩니다.
+
+플레이어와 악보가 A와 B를 공유합니다. 숫자보와 오선보 전환, 속도 변경, 역재생 중에도 구간이 유지됩니다. 반복을 꺼도 두 지점은 남습니다. ‘지우기’를 누르거나 곡을 바꾸면 구간이 지워집니다.
 
 음악이 먼저 재생되고 PC가 백그라운드에서 박자, 코드, 주선율을 분석합니다. 왼쪽에서 숫자보와 오선보를 바꾸고 오른쪽에서 곡을 선택하세요.
 
@@ -23,9 +29,9 @@ Windows 10 / 11 x64 · [Windows 설치](https://github.com/20xin/20xin/releases/
 - 기기에서 BPM, 박자, 조성과 코드를 추정합니다. 조성 앞의 박자를 누르면 박을 다시 묶거나 현재 박을 마디의 첫 박으로 정할 수 있습니다. 수정은 이번 실행 중 해당 곡에만 적용됩니다. 템포가 자유롭거나 편곡이 복잡하면 오류가 날 수 있고, 쉼표나 불확실한 박은 비워 둡니다.
 - **업데이트 알림**　앱을 시작할 때마다 업데이트를 확인하고 새 버전이 있으면 알려 줍니다. 설치 시점은 직접 정할 수 있습니다. 업데이트 후 처음 실행하면 선택한 언어로 변경 사항이 표시됩니다. 11개 언어를 지원하며 **업데이트 → 변경 사항**에서 다시 볼 수 있습니다. 업데이트 안내는 글 길이에 맞게 문단 간격을 줄였습니다.
 
-![코드 아래에 숫자보가 있는 2단 플레이어](images/player-ko.png)
+![플레이어의 A와 B 시간 및 파형 선택 영역](images/player-ko.png)
 
-![박자별 코드가 표시되는 전체 오선보](images/score-ko.png)
+![오선보에 표시된 반복 구간의 시작과 끝](images/score-ko.png)
 
 ## 헤드폰 및 스피커 튜닝
 
@@ -78,9 +84,9 @@ Windows 10 / 11 x64 · [Windows 설치](https://github.com/20xin/20xin/releases/
 
 Windows 10 / 11 x64, .NET Framework 4.8, Microsoft Visual C++ x64 런타임이 필요합니다. 설치 시 시스템 표시 언어를 선택하며 미지원 언어는 영어로 표시합니다.
 
-1.1.10, 1.1.11 또는 1.1.12에서는 **업데이트 → 다운로드하기**를 선택하고 검증이 끝나면 설치 시점을 정하세요. 1.1.9 이하에서는 앱을 종료한 뒤 전체 설치 파일 `20xinaudio_setup_Windows_1.1.13.exe`를 실행하세요. 설치 후 실행 파일 이름은 그대로 `20xinaudio.exe`입니다. 포터블 버전은 ZIP 전체를 압축 해제하세요.
+1.1.10, 1.1.11, 1.1.12 또는 1.1.13에서는 **업데이트 → 다운로드하기**를 선택하고 검증이 끝나면 설치 시점을 정하세요. 1.1.9 이하에서는 앱을 종료한 뒤 전체 설치 파일 `20xinaudio_setup_Windows_1.1.14.exe`를 실행하세요. 설치 후 실행 파일 이름은 그대로 `20xinaudio.exe`입니다. 포터블 버전은 ZIP 전체를 압축 해제하세요.
 
-설치 파일에는 Windows Authenticode 서명이 없습니다. SHA-256을 [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.13/SHA256SUMS.txt)와 비교하세요. 업데이트 확인 및 배너 표시에 인터넷을 사용합니다. 사용 통계 및 오류 보고는 선택 사항입니다.
+설치 파일에는 Windows Authenticode 서명이 없습니다. SHA-256을 [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.14/SHA256SUMS.txt)와 비교하세요. 업데이트 확인 및 배너 표시에 인터넷을 사용합니다. 사용 통계 및 오류 보고는 선택 사항입니다.
 
 </details>
 

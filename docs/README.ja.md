@@ -8,9 +8,15 @@
 
 **24 バンドのダイナミック EQ · 5 系統の遅延調整 · 13 チャンネルのミキサー · 80 種のエフェクトプリセット**
 
-Windows 10 / 11 x64 · [Windows 版](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_setup_Windows_1.1.13.exe) · [ポータブル ZIP](https://github.com/20xin/20xin/releases/download/v1.1.13/20xinaudio_1.1.13_Windows_x64.zip) · [リリース](https://github.com/20xin/20xin/releases/latest) · [公式サイト](https://www.2j8.com/ja/)
+Windows 10 / 11 x64 · [Windows 版](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_setup_Windows_1.1.14.exe) · [ポータブル ZIP](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_1.1.14_Windows_x64.zip) · [リリース](https://github.com/20xin/20xin/releases/latest) · [公式サイト](https://www.2j8.com/ja/)
 
-## 1.1.13 · 再生しながらコードと旋律を追う
+## 1.1.14 · 練習したいフレーズだけを繰り返す
+
+始点で A、終点で B を押すと、選んだ区間をすぐにリピートします。波形と楽譜の両方に同じ範囲が表示されます。
+
+楽譜で拍をドラッグするか「リピート範囲」を選び、最初と最後の拍をクリックします。両端の拍を含みます。
+
+プレーヤーと楽譜で A と B を共有します。数字譜と五線譜の切り替え、変速、逆再生でも区間を保ちます。リピートを解除しても両端は残ります。「クリア」または曲の切り替えで削除できます。
 
 まず曲が再生され、拍、コード、主旋律はパソコン内で解析されます。左側で数字譜と五線譜を切り替え、右側で曲を選べます。
 
@@ -23,9 +29,9 @@ Windows 10 / 11 x64 · [Windows 版](https://github.com/20xin/20xin/releases/dow
 - テンポ（BPM）、拍子、キー、コードは端末内で推定します。キーの前にある拍子をクリックすると拍のまとまりや小節の頭を調整できます。変更は今回の起動中、この曲だけに適用されます。テンポが自由な曲や複雑な編成では誤認識する場合があり、休符や判別できない拍は空欄になります。
 - **更新通知**　起動するたびに更新を確認し、新しいバージョンがあれば通知します。インストールのタイミングは自分で選べます。更新後の初回起動時には、選択した表示言語（全 11 言語）で変更点を確認できます。「更新 → 更新内容」からも開けます。更新情報の段落間隔を詰め、各言語の文字数に合わせました。
 
-![コードの下に数字譜を表示する2列のプレーヤー](images/player-ja.png)
+![プレーヤーの A・B の時刻と波形の選択範囲](images/player-ja.png)
 
-![拍に合わせてコードを示す全画面の五線譜](images/score-ja.png)
+![五線譜に表示されたリピートの始点と終点](images/score-ja.png)
 
 ## ヘッドホンとスピーカーの音質調整
 
@@ -78,9 +84,9 @@ Windows 10 / 11 x64 · [Windows 版](https://github.com/20xin/20xin/releases/dow
 
 Windows 10 / 11 x64、.NET Framework 4.8、Microsoft Visual C++ x64 ランタイム。Windows の表示言語を優先し、未対応の場合は英語を選択します。
 
-1.1.10、1.1.11 または 1.1.12 では「更新 → ダウンロードする」を選び、検証が終わったらインストールするタイミングを選べます。1.1.9 以前ではアプリを終了し、完全版インストーラー `20xinaudio_setup_Windows_1.1.13.exe` を実行してください。インストール後の実行ファイルは引き続き `20xinaudio.exe` です。ポータブル版は ZIP 全体を展開してください。
+1.1.10、1.1.11、1.1.12 または 1.1.13 では「更新 → ダウンロードする」を選び、検証が終わったらインストールするタイミングを選べます。1.1.9 以前ではアプリを終了し、完全版インストーラー `20xinaudio_setup_Windows_1.1.14.exe` を実行してください。インストール後の実行ファイルは引き続き `20xinaudio.exe` です。ポータブル版は ZIP 全体を展開してください。
 
-インストーラーに Windows Authenticode 署名はありません。SHA-256 を [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.13/SHA256SUMS.txt) と照合してください。更新確認とバナー取得には通信を使用します。使用統計と障害報告は任意です。
+インストーラーに Windows Authenticode 署名はありません。SHA-256 を [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.14/SHA256SUMS.txt) と照合してください。更新確認とバナー取得には通信を使用します。使用統計と障害報告は任意です。
 
 </details>
 
