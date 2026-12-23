@@ -8,9 +8,15 @@ O 20xinaudio é um reprodutor de música gratuito para Windows com mesa de mixag
 
 **EQ dinâmico de 24 bandas · 5 atrasos independentes · 13 canais de mixagem · 80 presets de efeitos**
 
-Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_setup_Windows_1.1.14.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_1.1.14_Windows_x64.zip) · [Versões](https://github.com/20xin/20xin/releases/latest) · [Site oficial](https://www.2j8.com/pt-br/)
+Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_setup_Windows_1.1.15.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_1.1.15_Windows_x64.zip) · [Versões](https://github.com/20xin/20xin/releases/latest) · [Site oficial](https://www.2j8.com/pt-br/)
 
-## 1.1.14 · Repita o trecho que quer praticar
+## 1.1.15 · A transcrição acompanha a voz principal
+
+O reprodutor identifica qual parte conduz a melodia em cada trecho. Quando a voz principal se destaca, ela tem prioridade tanto na notação numérica quanto na pauta. Nos interlúdios e nas músicas instrumentais, o reprodutor acompanha o instrumento que faz a melodia, como o piano ou o violino.
+
+Assim, é menos provável que o acompanhamento ou os harmônicos apareçam na melodia. Ainda pode haver notas erradas quando várias vozes ou instrumentos se sobrepõem. Selecione alguns tempos na partitura e ouça o trecho em repetição, mais devagar, para conferir as notas com a gravação.
+
+### Repita o trecho que quer praticar
 
 Pressione A no início e B no fim do trecho. O reprodutor volta ao início e repete a seleção, que aparece na forma de onda e na partitura.
 
@@ -20,7 +26,7 @@ O reprodutor e a partitura compartilham A e B. Mude a notação, a velocidade ou
 
 A música começa primeiro. O computador identifica batidas, acordes e melodia em segundo plano. À esquerda, escolha entre números e pauta. À direita, navegue pela lista.
 
-**60%–200%** · Clique na partitura para abri-la. Use a roda ou +/− para o zoom, clique em um tempo para ir até ele e pressione Esc para voltar. A melodia estimada pode ter erros em mixagens densas.
+**60%–200%** · Clique na partitura para abri-la. Use a roda ou +/− para o zoom, clique em um tempo para ir até ele e pressione Esc para voltar.
 
 Reduza a velocidade de um solo de guitarra para 0,7× para ouvir cada nota e volte aos poucos à velocidade original. O controle deslizante vai de **0,3× a 3,0×** em passos de **0,1×**, sem alterar o tom.
 
@@ -29,9 +35,9 @@ Reduza a velocidade de um solo de guitarra para 0,7× para ouvir cada nota e vol
 - O player estima BPM, compasso, tonalidade e acordes no seu computador. Clique no compasso antes da tonalidade para reagrupar os tempos ou marcar o início do compasso. A correção vale para essa faixa durante a sessão. Andamento livre e arranjos complexos podem afetar a precisão. Pausas e tempos incertos ficam em branco.
 - **Atualizações.** O aplicativo procura atualizações ao iniciar e avisa quando há uma nova versão. Você decide quando instalar. Na primeira execução após a atualização, as novidades aparecem no idioma escolhido entre os 11 disponíveis. Para revê-las, acesse **Atualizar → Novidades**. As notas da versão se ajustam ao texto com menos espaço entre os parágrafos.
 
-![Pontos A e B e seleção na forma de onda do reprodutor](images/player-pt.png)
+![Melodia em notação numérica, acordes e forma de onda no reprodutor](images/player-pt.png)
 
-![Primeiro e último tempo da repetição na pauta](images/score-pt.png)
+![Melodia e trecho selecionado para repetição na pauta em tela cheia](images/score-pt.png)
 
 ## Ajustes para fones e caixas de som
 
@@ -84,9 +90,9 @@ Escolha um microfone para comandos ou digite o pedido. O plano mostra o alvo, o 
 
 Windows 10 / 11 x64, .NET Framework 4.8 e Microsoft Visual C++ x64. O instalador segue o idioma do Windows e usa inglês quando não há uma opção compatível.
 
-Na versão 1.1.10, 1.1.11, 1.1.12 ou 1.1.13, selecione **Atualizar → Baixar** e escolha quando instalar após a verificação. Na versão 1.1.9 ou anterior, feche o aplicativo e execute o instalador completo `20xinaudio_setup_Windows_1.1.14.exe`. O aplicativo instalado continua com o nome `20xinaudio.exe`. Para usar a versão portátil, extraia todo o ZIP.
+Na versão 1.1.10, 1.1.11, 1.1.12, 1.1.13 ou 1.1.14, selecione **Atualizar → Baixar** e escolha quando instalar após a verificação. Na versão 1.1.9 ou anterior, feche o aplicativo e execute o instalador completo `20xinaudio_setup_Windows_1.1.15.exe`. O aplicativo instalado continua com o nome `20xinaudio.exe`. Para usar a versão portátil, extraia todo o ZIP.
 
-O instalador não tem assinatura Windows Authenticode. Confira o SHA-256 em [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.14/SHA256SUMS.txt). O aplicativo usa a internet para verificar atualizações e carregar banners. Estatísticas de uso e relatórios de falhas são opcionais.
+O instalador não tem assinatura Windows Authenticode. Confira o SHA-256 em [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.15/SHA256SUMS.txt). O aplicativo usa a internet para verificar atualizações e carregar banners. Estatísticas de uso e relatórios de falhas são opcionais.
 
 </details>
 

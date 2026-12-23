@@ -8,9 +8,15 @@
 
 **24 段動態 EQ · 5 組獨立延遲 · 13 路混音 · 80 組音效預設**
 
-Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_setup_Windows_1.1.14.exe) · [免安裝 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_1.1.14_Windows_x64.zip) · [版本與校驗碼](https://github.com/20xin/20xin/releases/latest) · [官網](https://www.2j8.com/zh-tw/)
+Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_setup_Windows_1.1.15.exe) · [免安裝 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_1.1.15_Windows_x64.zip) · [版本與校驗碼](https://github.com/20xin/20xin/releases/latest) · [官網](https://www.2j8.com/zh-tw/)
 
-## 1.1.14 · 單獨循環想練的幾拍
+## 1.1.15 · 扒譜優先跟隨主唱
+
+播放歌曲時，播放器會逐段判斷誰在唱或演奏主旋律。主唱清楚時，簡譜和五線譜會優先記錄主唱的旋律。到了間奏，或播放純音樂時，播放器會跟隨鋼琴、小提琴等主奏樂器。
+
+這樣能減少把伴奏或泛音記成主旋律的情況。多人合唱或樂器重疊時，仍可能出現錯音。可以在譜面上選幾拍，放慢速度反覆聽，對照原曲核對。
+
+### 單獨循環想練的幾拍
 
 聽到想練的地方，按 A 設為起點，再按 B 設為終點。播放器會立即重複這段音樂，波形和樂譜同步標出範圍。
 
@@ -20,7 +26,7 @@ Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/downl
 
 選曲後先播放，電腦會在背景辨識節拍、和弦和主旋律。左側看簡譜或五線譜，右側管理播放清單。
 
-**60%–200%** · 點選譜面進入整頁，滾輪或加減鍵可縮放。點選拍格可跳轉，按 Esc 返回。自動辨識主旋律，複雜混音可能有偏差。
+**60%–200%** · 點選譜面進入整頁，滾輪或加減鍵可縮放。點選拍格可跳轉，按 Esc 返回。
 
 聽不清楚一段吉他獨奏時，可以先把速度拉到 0.7×，聽清音符後再逐步回到原速。滑桿範圍為 **0.3×–3.0×**，每次調整 **0.1×**，變速時維持音高。
 
@@ -29,9 +35,9 @@ Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/downl
 - 播放器在本機估算 BPM、拍號、調式和和弦。按一下調式前的拍號，可重新分組或將目前這拍設為小節首拍。校正僅在本次使用期間對此曲生效。自由速度和複雜配器可能影響辨識，休止或不確定的拍子會留空。
 - **更新提示**　每次啟動都會檢查更新。有新版時會顯示通知，由你決定何時安裝。升級後首次開啟時，更新內容會以目前的介面語言顯示，支援 11 種語言。可在「更新 → 本版變化」中再次查看。更新說明會依文字高度排版，段落間距更小。
 
-![雙欄播放器上的 A、B 時間與波形選取範圍](images/player-tw.png)
+![播放器中的主旋律簡譜、和弦與波形](images/player-tw.png)
 
-![五線譜上標記的循環首拍與尾拍](images/score-tw.png)
+![整頁五線譜中的主旋律與循環選取範圍](images/score-tw.png)
 
 ## 耳機與音響調音
 
@@ -84,9 +90,9 @@ Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/downl
 
 支援 Windows 10 / 11 x64，使用 .NET Framework 4.8 與 Microsoft Visual C++ x64 執行階段。安裝時預選系統顯示語言，無對應語言時使用英文。
 
-1.1.10、1.1.11、1.1.12 或 1.1.13 使用者可在軟體中選擇「更新 → 下載更新」，驗證完成後再決定何時安裝。若從 1.1.9 或更早版本升級，請先結束舊版，執行完整安裝檔 `20xinaudio_setup_Windows_1.1.14.exe`。安裝後的主程式仍為 `20xinaudio.exe`。免安裝版請完整解壓縮 ZIP 檔。
+1.1.10、1.1.11、1.1.12、1.1.13 或 1.1.14 使用者可在軟體中選擇「更新 → 下載更新」，驗證完成後再決定何時安裝。若從 1.1.9 或更早版本升級，請先結束舊版，執行完整安裝檔 `20xinaudio_setup_Windows_1.1.15.exe`。安裝後的主程式仍為 `20xinaudio.exe`。免安裝版請完整解壓縮 ZIP 檔。
 
-安裝檔尚無 Windows Authenticode 發行者簽章，請比對 [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.14/SHA256SUMS.txt) 中的 SHA-256。軟體會連線檢查更新並載入橫幅，使用統計與錯誤報告可自行決定是否分享。
+安裝檔尚無 Windows Authenticode 發行者簽章，請比對 [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.15/SHA256SUMS.txt) 中的 SHA-256。軟體會連線檢查更新並載入橫幅，使用統計與錯誤報告可自行決定是否分享。
 
 </details>
 

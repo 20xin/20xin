@@ -8,9 +8,15 @@
 
 **24밴드 다이내믹 EQ · 5개 독립 지연 제어 · 13채널 믹서 · 이펙트 프리셋 80종**
 
-Windows 10 / 11 x64 · [Windows 설치](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_setup_Windows_1.1.14.exe) · [포터블 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_1.1.14_Windows_x64.zip) · [릴리스](https://github.com/20xin/20xin/releases/latest) · [공식 사이트](https://www.2j8.com/ko/)
+Windows 10 / 11 x64 · [Windows 설치](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_setup_Windows_1.1.15.exe) · [포터블 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_1.1.15_Windows_x64.zip) · [릴리스](https://github.com/20xin/20xin/releases/latest) · [공식 사이트](https://www.2j8.com/ko/)
 
-## 1.1.14 · 연습할 구간만 반복 재생
+## 1.1.15 · 메인 보컬을 우선으로 채보
+
+플레이어가 구간마다 어떤 파트가 주선율을 이끄는지 판단합니다. 메인 보컬이 뚜렷하면 숫자보와 오선보 모두 노래의 선율을 우선 기록합니다. 간주나 연주곡에서는 피아노, 바이올린 등 주선율을 연주하는 악기를 따라갑니다.
+
+반주나 배음을 주선율로 잘못 기록하는 경우를 줄였습니다. 여러 목소리나 악기 소리가 겹치면 여전히 음이 틀릴 수 있습니다. 악보에서 몇 박을 선택한 뒤 천천히 반복 재생하면서 원곡과 비교해 보세요.
+
+### 연습할 구간만 반복 재생
 
 시작 지점에서 A, 끝 지점에서 B를 누르면 해당 구간이 바로 반복됩니다. 파형과 악보에 같은 구간이 표시됩니다.
 
@@ -20,7 +26,7 @@ Windows 10 / 11 x64 · [Windows 설치](https://github.com/20xin/20xin/releases/
 
 음악이 먼저 재생되고 PC가 백그라운드에서 박자, 코드, 주선율을 분석합니다. 왼쪽에서 숫자보와 오선보를 바꾸고 오른쪽에서 곡을 선택하세요.
 
-**60%–200%** · 악보를 클릭해 크게 열고 휠이나 +/− 키로 크기를 조절하세요. 박자를 클릭하면 이동하고 Esc로 돌아갑니다. 복잡한 믹스에서는 주선율 인식에 오차가 생길 수 있습니다.
+**60%–200%** · 악보를 클릭해 크게 열고 휠이나 +/− 키로 크기를 조절하세요. 박자를 클릭하면 이동하고 Esc로 돌아갑니다.
 
 기타 솔로를 0.7배속으로 낮춰 음을 듣고 조금씩 원래 속도로 올려 보세요. 음높이를 유지하면서 슬라이더로 **0.3배에서 3.0배**까지 **0.1배씩** 조절할 수 있습니다.
 
@@ -29,9 +35,9 @@ Windows 10 / 11 x64 · [Windows 설치](https://github.com/20xin/20xin/releases/
 - 기기에서 BPM, 박자, 조성과 코드를 추정합니다. 조성 앞의 박자를 누르면 박을 다시 묶거나 현재 박을 마디의 첫 박으로 정할 수 있습니다. 수정은 이번 실행 중 해당 곡에만 적용됩니다. 템포가 자유롭거나 편곡이 복잡하면 오류가 날 수 있고, 쉼표나 불확실한 박은 비워 둡니다.
 - **업데이트 알림**　앱을 시작할 때마다 업데이트를 확인하고 새 버전이 있으면 알려 줍니다. 설치 시점은 직접 정할 수 있습니다. 업데이트 후 처음 실행하면 선택한 언어로 변경 사항이 표시됩니다. 11개 언어를 지원하며 **업데이트 → 변경 사항**에서 다시 볼 수 있습니다. 업데이트 안내는 글 길이에 맞게 문단 간격을 줄였습니다.
 
-![플레이어의 A와 B 시간 및 파형 선택 영역](images/player-ko.png)
+![플레이어에 표시된 주선율 숫자보와 코드, 파형](images/player-ko.png)
 
-![오선보에 표시된 반복 구간의 시작과 끝](images/score-ko.png)
+![오선보 전체 화면의 주선율과 반복 구간](images/score-ko.png)
 
 ## 헤드폰 및 스피커 튜닝
 
@@ -84,9 +90,9 @@ Windows 10 / 11 x64 · [Windows 설치](https://github.com/20xin/20xin/releases/
 
 Windows 10 / 11 x64, .NET Framework 4.8, Microsoft Visual C++ x64 런타임이 필요합니다. 설치 시 시스템 표시 언어를 선택하며 미지원 언어는 영어로 표시합니다.
 
-1.1.10, 1.1.11, 1.1.12 또는 1.1.13에서는 **업데이트 → 다운로드하기**를 선택하고 검증이 끝나면 설치 시점을 정하세요. 1.1.9 이하에서는 앱을 종료한 뒤 전체 설치 파일 `20xinaudio_setup_Windows_1.1.14.exe`를 실행하세요. 설치 후 실행 파일 이름은 그대로 `20xinaudio.exe`입니다. 포터블 버전은 ZIP 전체를 압축 해제하세요.
+1.1.10, 1.1.11, 1.1.12, 1.1.13 또는 1.1.14에서는 **업데이트 → 다운로드하기**를 선택하고 검증이 끝나면 설치 시점을 정하세요. 1.1.9 이하에서는 앱을 종료한 뒤 전체 설치 파일 `20xinaudio_setup_Windows_1.1.15.exe`를 실행하세요. 설치 후 실행 파일 이름은 그대로 `20xinaudio.exe`입니다. 포터블 버전은 ZIP 전체를 압축 해제하세요.
 
-설치 파일에는 Windows Authenticode 서명이 없습니다. SHA-256을 [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.14/SHA256SUMS.txt)와 비교하세요. 업데이트 확인 및 배너 표시에 인터넷을 사용합니다. 사용 통계 및 오류 보고는 선택 사항입니다.
+설치 파일에는 Windows Authenticode 서명이 없습니다. SHA-256을 [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.15/SHA256SUMS.txt)와 비교하세요. 업데이트 확인 및 배너 표시에 인터넷을 사용합니다. 사용 통계 및 오류 보고는 선택 사항입니다.
 
 </details>
 

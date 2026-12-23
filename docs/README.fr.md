@@ -8,9 +8,15 @@
 
 **EQ dynamique à 24 bandes · 5 retards indépendants · 13 voies de mixage · 80 préréglages d’effets**
 
-Windows 10 / 11 x64 · [Installation Windows](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_setup_Windows_1.1.14.exe) · [ZIP portable](https://github.com/20xin/20xin/releases/download/v1.1.14/20xinaudio_1.1.14_Windows_x64.zip) · [Versions](https://github.com/20xin/20xin/releases/latest) · [Site officiel](https://www.2j8.com/fr/)
+Windows 10 / 11 x64 · [Installation Windows](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_setup_Windows_1.1.15.exe) · [ZIP portable](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_1.1.15_Windows_x64.zip) · [Versions](https://github.com/20xin/20xin/releases/latest) · [Site officiel](https://www.2j8.com/fr/)
 
-## 1.1.14 · Répétez les mesures à travailler
+## 1.1.15 · La transcription suit la voix principale
+
+Le lecteur repère la partie qui porte la mélodie dans chaque passage. Quand la voix principale se distingue, il lui donne la priorité en notation chiffrée et sur la portée. Pendant les intermèdes et dans les morceaux instrumentaux, il suit l’instrument qui joue la mélodie, par exemple le piano ou le violon.
+
+L’accompagnement et les harmoniques risquent ainsi moins de se glisser dans la mélodie. Des erreurs restent possibles quand plusieurs voix ou instruments se superposent. Sélectionnez quelques temps sur la partition et écoutez-les en boucle au ralenti pour vérifier les notes à l’oreille.
+
+### Répétez les mesures à travailler
 
 Appuyez sur A au début du passage et sur B à la fin. Le lecteur répète aussitôt la sélection, visible sur la forme d’onde et la partition.
 
@@ -20,7 +26,7 @@ Le lecteur et la partition partagent A et B. La boucle est conservée si vous ch
 
 La musique démarre en premier. L’ordinateur analyse le rythme, les accords et la mélodie en arrière-plan. À gauche, choisissez la notation chiffrée ou la portée. À droite, parcourez les morceaux.
 
-**60%–200%** · Cliquez sur la partition pour l’agrandir. Zoomez avec la molette ou +/−. Cliquez sur un temps pour y aller et appuyez sur Échap pour revenir. L’estimation de la mélodie peut être imprécise dans les mixages denses.
+**60%–200%** · Cliquez sur la partition pour l’agrandir. Zoomez avec la molette ou +/−. Cliquez sur un temps pour y aller et appuyez sur Échap pour revenir.
 
 Ralentissez un solo de guitare à 0,7× pour distinguer les notes, puis revenez progressivement à la vitesse d’origine. Le curseur va de **0,3× à 3,0×** par pas de **0,1×**, sans changer la hauteur des notes.
 
@@ -29,9 +35,9 @@ Ralentissez un solo de guitare à 0,7× pour distinguer les notes, puis revenez 
 - Le lecteur estime localement le tempo (BPM), la mesure, la tonalité et les accords. Cliquez sur la mesure avant la tonalité pour regrouper les temps ou définir le début de la mesure. La correction vaut pour ce morceau pendant la session. Un tempo libre ou un arrangement complexe peut affecter la précision. Les silences et les temps incertains restent vides.
 - **Mises à jour.** À chaque démarrage, l’application recherche les mises à jour et signale toute nouvelle version. Vous choisissez quand l’installer. Au premier lancement après la mise à jour, les nouveautés s’affichent dans la langue choisie parmi les 11 proposées. Retrouvez-les sous **Mise à jour → Nouveautés**. Les notes de version s’adaptent au texte avec moins d’espace entre les paragraphes.
 
-![Points A et B et sélection sur la forme d’onde](images/player-fr.png)
+![Mélodie en notation chiffrée, accords et forme d’onde dans le lecteur](images/player-fr.png)
 
-![Premier et dernier temps de la boucle sur la portée](images/score-fr.png)
+![Mélodie et boucle sélectionnée sur la portée en pleine page](images/score-fr.png)
 
 ## Réglage du casque et des enceintes
 
@@ -84,9 +90,9 @@ Choisissez le micro de commande ou saisissez votre demande. Le plan indique la c
 
 Windows 10 / 11 x64, .NET Framework 4.8 et Microsoft Visual C++ x64. L’installation reprend la langue de Windows ou utilise l’anglais si elle est indisponible.
 
-Depuis la version 1.1.10, 1.1.11, 1.1.12 ou 1.1.13, choisissez **Mise à jour → Télécharger** et décidez quand installer la mise à jour une fois la vérification terminée. Avec la version 1.1.9 ou une version antérieure, fermez l’application et lancez le programme d’installation complet `20xinaudio_setup_Windows_1.1.14.exe`. Le fichier installé garde le nom `20xinaudio.exe`. Pour la version portable, décompressez le ZIP en entier.
+Depuis la version 1.1.10, 1.1.11, 1.1.12, 1.1.13 ou 1.1.14, choisissez **Mise à jour → Télécharger** et décidez quand installer la mise à jour une fois la vérification terminée. Avec la version 1.1.9 ou une version antérieure, fermez l’application et lancez le programme d’installation complet `20xinaudio_setup_Windows_1.1.15.exe`. Le fichier installé garde le nom `20xinaudio.exe`. Pour la version portable, décompressez le ZIP en entier.
 
-Le programme d’installation ne porte pas de signature Windows Authenticode. Vérifiez le SHA-256 dans [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.14/SHA256SUMS.txt). La vérification des mises à jour et le chargement des bandeaux utilisent Internet. Les statistiques et rapports d’erreurs sont facultatifs.
+Le programme d’installation ne porte pas de signature Windows Authenticode. Vérifiez le SHA-256 dans [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.15/SHA256SUMS.txt). La vérification des mises à jour et le chargement des bandeaux utilisent Internet. Les statistiques et rapports d’erreurs sont facultatifs.
 
 </details>
 
