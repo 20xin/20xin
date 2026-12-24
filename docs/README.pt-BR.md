@@ -6,15 +6,15 @@
 
 O 20xinaudio é um reprodutor de música gratuito para Windows com mesa de mixagem em tempo real. Permite controlar graves embolados, destacar a voz, suavizar agudos e melhorar a imagem estéreo em fones, caixas de mesa e sistemas de som. Profissionais de mixagem também podem separar uma gravação estéreo em partes e trabalhar cada uma delas.
 
-**EQ dinâmico de 24 bandas · 5 atrasos independentes · 13 canais de mixagem · 80 presets de efeitos**
+**EQ dinâmico de 24 bandas · 5 atrasos independentes · 29 canais de mixagem · 80 presets de efeitos**
 
-Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_setup_Windows_1.1.15.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_1.1.15_Windows_x64.zip) · [Versões](https://github.com/20xin/20xin/releases/latest) · [Site oficial](https://www.2j8.com/pt-br/)
+Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_setup_Windows_1.1.16.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_1.1.16_Windows_x64.zip) · [Versões](https://github.com/20xin/20xin/releases/latest) · [Site oficial](https://www.2j8.com/pt-br/)
 
-## 1.1.15 · A transcrição acompanha a voz principal
+## 1.1.16 · Separação por IA em 24 canais e partitura completa
 
-O reprodutor identifica qual parte conduz a melodia em cada trecho. Quando a voz principal se destaca, ela tem prioridade tanto na notação numérica quanto na pauta. Nos interlúdios e nas músicas instrumentais, o reprodutor acompanha o instrumento que faz a melodia, como o piano ou o violino.
+Abra a partitura em tela cheia e clique em Partes no canto superior esquerdo. Acompanhe a voz ou o instrumento principal, ou selecione vários instrumentos na mesma grade. Cada parte melódica mostra uma linha. × identifica a percussão. A partitura reúne as partes detectadas. Mixagens densas podem ter vazamentos e omissões.
 
-Assim, é menos provável que o acompanhamento ou os harmônicos apareçam na melodia. Ainda pode haver notas erradas quando várias vozes ou instrumentos se sobrepõem. Selecione alguns tempos na partitura e ouça o trecho em repetição, mais devagar, para conferir as notas com a gravação.
+A separação por IA substitui os dois modos antigos. Novos modelos locais e predefinições para até 24 partes. O ditado em mandarim reconhece melhor termos de hi-fi como palco, imagem, transientes e extensão dos graves. A separação usa buffer ao iniciar ou avançar. Para ouvir de imediato, escolha estéreo.
 
 ### Repita o trecho que quer praticar
 
@@ -37,7 +37,9 @@ Reduza a velocidade de um solo de guitarra para 0,7× para ouvir cada nota e vol
 
 ![Melodia em notação numérica, acordes e forma de onda no reprodutor](images/player-pt.png)
 
-![Melodia e trecho selecionado para repetição na pauta em tela cheia](images/score-pt.png)
+![Partitura completa](images/score-pt.png)
+
+A separação usa buffer. Em mixagens densas pode haver vazamento, classificações erradas ou notas ausentes. A partitura é um guia de estudo.
 
 ## Ajustes para fones e caixas de som
 
@@ -54,13 +56,17 @@ Salve uma cena para cada equipamento. Copie A para B e compare o mesmo trecho co
 
 ## Mixagem profissional e masterização
 
-**13 cadeias de processamento independentes** para 8 canais de música, 2 microfones, bus de acompanhamento, bus vocal e master. A separação estima até 8 pistas a partir de um arquivo estéreo. Ouça cada pista em solo, confira vazamentos, atribua funções e bloqueie canais que a mixagem automática deve preservar.
+**29 cadeias de processamento independentes** para 24 canais de música, 2 microfones, bus de acompanhamento, bus vocal e master. A separação estima até 24 pistas a partir de um arquivo estéreo. Ouça cada pista em solo, confira vazamentos, atribua funções e bloqueie canais que a mixagem automática deve preservar.
 
-![Mixer](images/mixer.png)
+Escolha Separação por IA. Auto mostra as partes detectadas e Visão geral mostra os 24 canais. Use S para ouvir em solo ou clique no nome para ajustar o EQ e as predefinições.
+
+O HTDemucs separa voz, bateria, baixo, guitarra, piano e outros sons. O YAMNet e as características do áudio ajudam a refinar a separação. São até 24 canais. Sons incertos ficam em Outros.
+
+![Mixer](images/mixer-pt.png) · [Separação por IA](images/route-pt.png)
 
 | Módulo | Funções e faixas de ajuste |
 | --- | --- |
-| **Mesa de mixagem** | 321 ajustes × 13 cadeias + 16 controles globais = **4.189 valores por cena**. Fader de −48 a +12 dB, ganho de entrada ±18 dB. |
+| **Mesa de mixagem** | 321 ajustes × 29 cadeias + 16 controles globais = **9.325 valores por cena**. Fader de −48 a +12 dB, ganho de entrada ±18 dB. |
 | **EQ dinâmico** | **24 bandas por cadeia**. 24 Hz–20 kHz, Q 0,2–14, ganho ±15 dB em passos de 0,1 dB, faixa dinâmica ±12 dB. |
 | **Rotas do EQ** | Estéreo, centro, laterais, esquerdo ou direito. 8 fontes de detecção. Ataque 0,2–160 ms, liberação 10–1.800 ms. |
 | **Compressor** | Relação 1:1–20:1, ataque 0,1–250 ms, liberação 8–2.400 ms. Sidechain, compressão paralela, gate e controle de transientes. |
@@ -75,7 +81,7 @@ Salve uma cena para cada equipamento. Copie A para B e compare o mesmo trecho co
 | **Entrada e saída** | Player, interface de áudio ou loopback do sistema. WASAPI compar&shy;tilhado ou exclusivo. Processa&shy;mento em ponto flutuante a 48 kHz, com upsampling até 384 kHz / 32 bits em equipa&shy;mentos compatíveis. |
 | **Exportar** | WAV PCM de 24 bits, WAV float de 32 bits, FLAC de 24 bits, ALAC, MP3 320 kbps, AAC 256 kbps ou Opus 192 kbps. Salva um novo arquivo e mantém o original. |
 
-[Mixer](images/mixer.png) · [EQ dinâmico](images/dynamic-eq.png) · [Plano de ajustes](images/plan.png) · [Microfones](images/vocals.png)
+[Mixer](images/mixer-pt.png) · [EQ dinâmico](images/dynamic-eq.png) · [Plano de ajustes](images/plan.png) · [Microfones](images/vocals-pt.png)
 
 ## Controle por voz e texto offline
 
@@ -90,9 +96,9 @@ Escolha um microfone para comandos ou digite o pedido. O plano mostra o alvo, o 
 
 Windows 10 / 11 x64, .NET Framework 4.8 e Microsoft Visual C++ x64. O instalador segue o idioma do Windows e usa inglês quando não há uma opção compatível.
 
-Na versão 1.1.10, 1.1.11, 1.1.12, 1.1.13 ou 1.1.14, selecione **Atualizar → Baixar** e escolha quando instalar após a verificação. Na versão 1.1.9 ou anterior, feche o aplicativo e execute o instalador completo `20xinaudio_setup_Windows_1.1.15.exe`. O aplicativo instalado continua com o nome `20xinaudio.exe`. Para usar a versão portátil, extraia todo o ZIP.
+Na versão 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.14 ou 1.1.15, selecione **Atualizar → Baixar** e escolha quando instalar após a verificação. Na versão 1.1.9 ou anterior, feche o aplicativo e execute o instalador completo `20xinaudio_setup_Windows_1.1.16.exe`. O aplicativo instalado continua com o nome `20xinaudio.exe`. Para usar a versão portátil, extraia todo o ZIP.
 
-O instalador não tem assinatura Windows Authenticode. Confira o SHA-256 em [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.15/SHA256SUMS.txt). O aplicativo usa a internet para verificar atualizações e carregar banners. Estatísticas de uso e relatórios de falhas são opcionais.
+O instalador não tem assinatura Windows Authenticode. Confira o SHA-256 em [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.16/SHA256SUMS.txt). O aplicativo usa a internet para verificar atualizações e carregar banners. Estatísticas de uso e relatórios de falhas são opcionais.
 
 </details>
 

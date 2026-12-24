@@ -1,6 +1,6 @@
 # Voice tuning · 一句话调音
 
-Choose a language in the top-right corner. Select a command microphone and channel under Routing. Choose Stereo or an eight-stem mode. Click Speak and pause for a second after a short request, or type your request. Choose Examples to see local phrases. The non-Chinese voice workflow shows changes for review before applying them. If recognition misses a word, edit the transcript or type a shorter request.
+Choose a language in the top-right corner. Select a command microphone and channel under Routing. Choose Stereo or AI separation. Click Speak and pause for a second after a short request, or type your request. Choose Examples to see local phrases. The non-Chinese voice workflow shows changes for review before applying them. If recognition misses a word, edit the transcript or type a shorter request.
 
 The two Chinese interfaces use Mandarin recognition. The other nine languages use the selected speech language. The app maps listening terms to specific processing changes. It does not require an online AI account.
 
@@ -22,10 +22,10 @@ The two Chinese interfaces use Mandarin recognition. The other nine languages us
 
 **More bass** raises low frequencies. **Tighter bass** reduces loose resonance. **Deeper bass** changes the lowest octave. **Reduce sibilance** addresses sharp consonants, while **tame the highs** changes the broader treble balance.
 
-The source matters. To adjust an individual part, enable separation and make sure the track is available. Monitor volume and safety settings remain manual. Synthetic voice tests do not guarantee recognition for every microphone, accent or room.
+The source matters. To adjust an individual part, enable separation and make sure the track is available. Use a number from 1 to 24 when instrument names would be ambiguous. Monitor volume and safety settings remain manual. Synthetic voice tests do not guarantee recognition for every microphone, accent or room.
 
 ## 中文
 
-在“音频路由”中选择一句话指令麦及声道。点击“说话”，说完停顿约一秒或再次点击。听写不准确时可以直接修改文字。需要调整单独声部时，请先选择八轨分离，并核对声部标注。
+在“音频路由”中选择一句话指令麦及声道。点击“说话”，说完停顿约一秒或再次点击。听写不准确时可以直接修改文字。需要调整单独声部时，请先选择 AI 分轨，并核对声部名称与通道编号。可说“第二十四轨独听”“声场宽一点”“齿音收一点”。分不清是哪种吉他时，请按通道编号操作。
 
 “低频多一点”调整低频量感，“低频收紧一些”针对松散轰鸣，“下潜深一点”侧重更低的频段。涉及监听音量和安全保护的设置请手动调整。

@@ -36,12 +36,17 @@ Model and data acknowledgements
   https://huggingface.co/csukuangfj/sherpa-onnx-paraformer-zh-small-2024-03-09
   https://www.modelscope.cn/models/crazyant/speech_paraformer_asr_nat-zh-cn-16k-common-vocab8358-onnx/summary
   https://github.com/k2-fsa/sherpa-onnx/tree/v1.12.39
-- SCNet by Tong et al., upstream release by starrytong, redistributed by
-  Roman Solovyev. ONNX conversion and compression by audiojs. The local
-  streaming variant uses adapted input geometry and signal transforms.
-  https://github.com/starrytong/SCNet
-  https://huggingface.co/square-zero-labs/scnet
-  https://arxiv.org/abs/2401.13276
+- HTDemucs 6s, Meta Platforms, Inc. and affiliates (MIT).
+  https://github.com/facebookresearch/demucs
+  ONNX weights by StemSplit (MIT), revision 49df9b6989cf2150840ea65b0bef77a2e471b678.
+  https://huggingface.co/StemSplitio/htdemucs-6s-onnx
+  20xinaudio uses an adapted graph. Analysis and synthesis use native FFTs.
+  Learned FP16 parameters are unchanged.
+- YAMNet by the TensorFlow Authors (Apache License, Version 2.0).
+  https://github.com/tensorflow/models/tree/master/research/audioset/yamnet
+  ONNX conversion by mydubber-org, revision fc1697c7001385c7aead5a7411cf0474a4812a5d.
+  https://huggingface.co/mydubber-org/yamnet-onnx
+  Used for audio event classification. It does not generate audio.
 - pypinyin 0.56.0 was used to prepare phonetic indexes during development.
   https://github.com/mozillazg/python-pinyin
 

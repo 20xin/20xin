@@ -6,15 +6,15 @@
 
 腦放聲學實驗室（20xinaudio）是免費的 Windows 音樂播放器與即時混音軟體。可依耳機、桌上型喇叭或家用音響的特性調整低頻量感、減少低音轟鳴、提升人聲清晰度、柔化刺耳的高音，並改善音場定位。混音師也能從雙聲道成品分離聲部，逐軌處理。
 
-**24 段動態 EQ · 5 組獨立延遲 · 13 路混音 · 80 組音效預設**
+**24 段動態 EQ · 5 組獨立延遲 · 29 路混音 · 80 組音效預設**
 
-Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_setup_Windows_1.1.15.exe) · [免安裝 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_1.1.15_Windows_x64.zip) · [版本與校驗碼](https://github.com/20xin/20xin/releases/latest) · [官網](https://www.2j8.com/zh-tw/)
+Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_setup_Windows_1.1.16.exe) · [免安裝 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_1.1.16_Windows_x64.zip) · [版本與校驗碼](https://github.com/20xin/20xin/releases/latest) · [官網](https://www.2j8.com/zh-tw/)
 
-## 1.1.15 · 扒譜優先跟隨主唱
+## 1.1.16 · 24 軌 AI 分離與多聲部樂譜
 
-播放歌曲時，播放器會逐段判斷誰在唱或演奏主旋律。主唱清楚時，簡譜和五線譜會優先記錄主唱的旋律。到了間奏，或播放純音樂時，播放器會跟隨鋼琴、小提琴等主奏樂器。
+開啟整頁樂譜，點左上角的「聲部」。選主唱或主奏樂器，也能同時勾選幾種樂器，按照相同的拍格練習。 每個旋律聲部顯示一條主線，打擊樂用 × 標出節奏。總譜列出偵測到的聲部，複雜混音可能串音或漏音。
 
-這樣能減少把伴奏或泛音記成主旋律的情況。多人合唱或樂器重疊時，仍可能出現錯音。可以在譜面上選幾拍，放慢速度反覆聽，對照原曲核對。
+原有兩種分軌模式合併為 AI 分軌。新模型在本機分離，最多可調整 24 個聲部，調音預設同步擴充。 改善普通話聽寫對音場、結像、瞬態、低頻下潛等 Hi-Fi 詞彙的辨識。 AI 分軌在播放及跳轉時需要緩衝，立體聲可直接播放。
 
 ### 單獨循環想練的幾拍
 
@@ -37,7 +37,9 @@ Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/downl
 
 ![播放器中的主旋律簡譜、和弦與波形](images/player-tw.png)
 
-![整頁五線譜中的主旋律與循環選取範圍](images/score-tw.png)
+![樂團總譜](images/score-tw.png)
+
+分軌需要緩衝。複雜合奏仍可能串音、誤分或漏音，樂譜僅供練習參考。
 
 ## 耳機與音響調音
 
@@ -54,13 +56,17 @@ Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/downl
 
 ## 專業混音與母帶處理
 
-**13 條獨立處理鏈**，包括 8 路音樂、2 路麥克風、伴奏匯流排、人聲匯流排與總混音。雙聲道成品最多可分離為 8 個估算聲部。混音師可逐軌獨聽、檢查串音、指定聲部，並鎖定不希望自動混音更動的音軌。
+**29 條獨立處理鏈**，包括 24 路音樂、2 路麥克風、伴奏匯流排、人聲匯流排與總混音。雙聲道成品最多可分離為 24 個估算聲部。混音師可逐軌獨聽、檢查串音、指定聲部，並鎖定不希望自動混音更動的音軌。
 
-![分軌混音](images/mixer-zh.png)
+選擇「AI 分軌」，智慧檢視會顯示偵測到的聲部，全景可查看所有 24 個位置。點 S 獨聽，點聲部名稱調整 EQ 或套用預設。
+
+HTDemucs 先分離人聲、鼓、貝斯、吉他、鋼琴和其他聲音。YAMNet 協助辨識樂器，再依聲音特徵細分。最多使用 24 軌，無法辨識的聲音會留在其他軌。
+
+![分軌混音](images/mixer-tw.png) · [AI 分軌](images/route-tw.png)
 
 | 模組 | 功能與規格 |
 | --- | --- |
-| **混音台** | 每條處理鏈 321 項設定 × 13，加上 16 項全域控制，每個場景共 **4,189 項設定**。推桿 −48 至 +12 dB，前級增益 ±18 dB。 |
+| **混音台** | 每條處理鏈 321 項設定 × 29，加上 16 項全域控制，每個場景共 **9,325 項設定**。推桿 −48 至 +12 dB，前級增益 ±18 dB。 |
 | **動態等化** | **每條處理鏈 24 段**。頻率 24 Hz–20 kHz，Q 值 0.2–14，增益 ±15 dB，間距 0.1 dB，動態範圍 ±12 dB。 |
 | **等化路由** | 雙聲道、中央 M、側邊 S、僅左或僅右。8 種偵測來源，起音 0.2–160 ms，釋放 10–1,800 ms。 |
 | **壓縮與動態** | 壓縮比 1:1–20:1，起音 0.1–250 ms，釋放 8–2,400 ms。支援側鏈、平行壓縮、雜訊閘與瞬態塑形。 |
@@ -75,7 +81,7 @@ Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/downl
 | **音訊輸入輸出** | 內建播放器、音訊介面、系統回送。支援 WASAPI 共用和獨佔。48 kHz 浮點處理，相容裝置可升頻輸出至 384 kHz / 32 bit。 |
 | **母帶匯出** | 24 位元 PCM WAV、32 位元浮點 WAV、24 位元 FLAC、ALAC、MP3 320 kbps、AAC 256 kbps、Opus 192 kbps。另存新檔，保留原曲。 |
 
-[分軌混音](images/mixer-zh.png) · [動態等化](images/dynamic-eq-zh.png) · [調音方案](images/plan-zh.png) · [雙麥克風](images/vocals-zh.png)
+[分軌混音](images/mixer-tw.png) · [動態等化](images/dynamic-eq-zh.png) · [調音方案](images/plan-zh.png) · [雙麥克風](images/vocals-tw.png)
 
 ## 離線語音與文字調音
 
@@ -90,9 +96,9 @@ Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/downl
 
 支援 Windows 10 / 11 x64，使用 .NET Framework 4.8 與 Microsoft Visual C++ x64 執行階段。安裝時預選系統顯示語言，無對應語言時使用英文。
 
-1.1.10、1.1.11、1.1.12、1.1.13 或 1.1.14 使用者可在軟體中選擇「更新 → 下載更新」，驗證完成後再決定何時安裝。若從 1.1.9 或更早版本升級，請先結束舊版，執行完整安裝檔 `20xinaudio_setup_Windows_1.1.15.exe`。安裝後的主程式仍為 `20xinaudio.exe`。免安裝版請完整解壓縮 ZIP 檔。
+1.1.10、1.1.11、1.1.12、1.1.13、1.1.14 或 1.1.15 使用者可在軟體中選擇「更新 → 下載更新」，驗證完成後再決定何時安裝。若從 1.1.9 或更早版本升級，請先結束舊版，執行完整安裝檔 `20xinaudio_setup_Windows_1.1.16.exe`。安裝後的主程式仍為 `20xinaudio.exe`。免安裝版請完整解壓縮 ZIP 檔。
 
-安裝檔尚無 Windows Authenticode 發行者簽章，請比對 [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.15/SHA256SUMS.txt) 中的 SHA-256。軟體會連線檢查更新並載入橫幅，使用統計與錯誤報告可自行決定是否分享。
+安裝檔尚無 Windows Authenticode 發行者簽章，請比對 [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.16/SHA256SUMS.txt) 中的 SHA-256。軟體會連線檢查更新並載入橫幅，使用統計與錯誤報告可自行決定是否分享。
 
 </details>
 

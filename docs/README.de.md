@@ -6,15 +6,15 @@
 
 20xinaudio ist ein kostenloser Musikplayer mit Echtzeitmischer für Windows. Stimmen Sie Kopfhörer, Schreibtischlautsprecher und Hi-Fi-Anlagen ab. Reduzieren Sie dröhnende Bässe, verbessern Sie die Sprachverständlichkeit und glätten Sie scharfe Höhen. Für den professionellen Mix lassen sich einzelne Stimmen und Instrumente aus einer Stereodatei trennen und separat bearbeiten.
 
-**24-Band-Dynamik-EQ · 5 unabhängige Verzögerungen · 13 Mixerkanäle · 80 Effekt-Presets**
+**24-Band-Dynamik-EQ · 5 unabhängige Verzögerungen · 29 Mixerkanäle · 80 Effekt-Presets**
 
-Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_setup_Windows_1.1.15.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_1.1.15_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/de/)
+Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_setup_Windows_1.1.16.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_1.1.16_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/de/)
 
-## 1.1.15 · Die Transkription folgt der Hauptstimme
+## 1.1.16 · KI-Trennung mit 24 Kanälen und Partitur
 
-Der Player ermittelt für jeden Abschnitt, welche Stimme die Melodie trägt. Ist der Hauptgesang deutlich zu hören, folgt ihm die Melodie in Ziffern- und Standardnotation. In Zwischenspielen und Instrumentalstücken folgt sie dem führenden Instrument, etwa dem Klavier oder der Violine.
+Öffne die Partitur im Vollbild und wähle oben links „Parts“. Folge dem Hauptgesang, einem Leitinstrument oder mehreren Instrumenten im selben Taktraster. Pro Part wird eine Melodie gezeigt. × steht für Schlagwerk. Die Partitur enthält erkannte Parts. Dichte Mischungen können Übersprechen und Lücken verursachen.
 
-So gelangen Begleitstimmen und Obertöne seltener in die Melodie. Bei mehrstimmigem Gesang oder sich überlagernden Instrumenten können einzelne Töne falsch sein. Markieren Sie ein paar Schläge und hören Sie sie langsamer in einer Schleife an, um die Noten mit der Aufnahme zu vergleichen.
+Die KI-Trennung ersetzt beide bisherigen Modi. Neue lokale Modelle und Presets unterstützen bis zu 24 Parts. Das Mandarin-Diktat erkennt Hi-Fi-Begriffe zu Bühne, Abbildung, Transienten und Tiefgang besser. Die KI-Trennung puffert beim Start und beim Springen. Stereo startet sofort.
 
 ### Schwierige Takte in Schleife üben
 
@@ -37,7 +37,9 @@ Verlangsamen Sie ein Gitarrensolo auf 0,7×, um einzelne Töne herauszuhören. S
 
 ![Melodie in Ziffernnotation, Akkorde und Wellenform im Player](images/player-de.png)
 
-![Melodie und markierte Schleife in der Vollansicht der Noten](images/score-de.png)
+![Partitur](images/score-de.png)
+
+Die Trennung puffert vor. Dichte Mischungen können Übersprechen, Verwechslungen und fehlende Noten verursachen. Noten dienen als Übungshilfe.
 
 ## Kopfhörer und Lautsprecher abstimmen
 
@@ -54,13 +56,17 @@ Speichern Sie eine Szene pro Gerät. Kopieren Sie A nach B und vergleichen Sie d
 
 ## Mixing und Mastering
 
-**13 unabhängige Signalwege** für 8 Musikkanäle, 2 Mikrofone, Begleitung, Gesang und Master. Die KI schätzt bis zu 8 Einzelspuren aus einer Stereomischung. Spuren solo abhören, Übersprechen prüfen, Rollen zuweisen und fertige Kanäle für den Automix sperren.
+**29 unabhängige Signalwege** für 24 Musikkanäle, 2 Mikrofone, Begleitung, Gesang und Master. Die KI schätzt bis zu 24 Einzelspuren aus einer Stereomischung. Spuren solo abhören, Übersprechen prüfen, Rollen zuweisen und fertige Kanäle für den Automix sperren.
 
-![Mixer](images/mixer.png)
+KI-Trennung wählen. Auto zeigt erkannte Parts, die Übersicht alle 24 Plätze. Mit S hörst du einen Part solo. Über seinen Namen erreichst du EQ und Presets.
+
+HTDemucs trennt Gesang, Schlagzeug, Bass, Gitarre, Klavier und Sonstiges. YAMNet und Klangmerkmale helfen bei der weiteren Trennung. Maximal 24 Kanäle stehen bereit. Unklare Klänge bleiben in Sonstige.
+
+![Mixer](images/mixer-de.png) · [KI-Trennung](images/route-de.png)
 
 | Bereich | Funktionen und Werte |
 | --- | --- |
-| **Mischpult** | 321 Einstellungen × 13 Wege + 16 globale Regler = **4.189 Werte pro Szene**. Fader −48 bis +12 dB, Eingangs&shy;pegel ±18 dB. |
+| **Mischpult** | 321 Einstellungen × 29 Wege + 16 globale Regler = **9.325 Werte pro Szene**. Fader −48 bis +12 dB, Eingangs&shy;pegel ±18 dB. |
 | **Dynamik-EQ** | **24 Bänder pro Signalweg**. 24 Hz–20 kHz, Q 0,2–14, Gain ±15 dB in 0,1-dB-Schritten, Dynamik&shy;bereich ±12 dB. |
 | **EQ-Routing** | Stereo, Mitte, Seite, links oder rechts. 8 Detektor&shy;quellen. Attack 0,2–160 ms, Release 10–1.800 ms. |
 | **Kompressor** | Verhältnis 1:1–20:1, Attack 0,1–250 ms, Release 8–2.400 ms. Sidechain, Parallel&shy;kompression, Gate und Transienten&shy;bearbeitung. |
@@ -75,7 +81,7 @@ Speichern Sie eine Szene pro Gerät. Kopieren Sie A nach B und vergleichen Sie d
 | **Ein- und Ausgabe** | Player, Audio&shy;interface oder Loopback. WASAPI gemeinsam oder exklusiv. 48 kHz Fließ&shy;komma, optionales Upsampling bis 384 kHz / 32 Bit bei geeigneter Hardware. |
 | **Export** | 24-Bit-PCM-WAV, 32-Bit-Float-WAV, 24-Bit-FLAC, ALAC, MP3 320 kbps, AAC 256 kbps oder Opus 192 kbps. Das Original bleibt erhalten. |
 
-[Mixer](images/mixer.png) · [Dynamischer EQ](images/dynamic-eq.png) · [Änderungsplan](images/plan.png) · [Mikrofone](images/vocals.png)
+[Mixer](images/mixer-de.png) · [Dynamischer EQ](images/dynamic-eq.png) · [Änderungsplan](images/plan.png) · [Mikrofone](images/vocals-de.png)
 
 ## Lokale Sprach- und Textsteuerung
 
@@ -90,9 +96,9 @@ Wählen Sie ein Befehlsmikrofon oder geben Sie Text ein. Der Plan zeigt Ziel, al
 
 Windows 10 / 11 x64, .NET Framework 4.8 und Microsoft Visual C++ x64. Das Setup übernimmt die Windows-Anzeigesprache, andernfalls Englisch.
 
-Wählen Sie in 1.1.10, 1.1.11, 1.1.12, 1.1.13 oder 1.1.14 **Update → Herunterladen**. Nach der Prüfung entscheiden Sie, wann Sie installieren. Bei 1.1.9 oder älter schließen Sie die App und führen das vollständige Setup `20xinaudio_setup_Windows_1.1.15.exe` aus. Die installierte Anwendung heißt weiterhin `20xinaudio.exe`. Für die portable Version entpacken Sie die gesamte ZIP-Datei.
+Wählen Sie in 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.14 oder 1.1.15 **Update → Herunterladen**. Nach der Prüfung entscheiden Sie, wann Sie installieren. Bei 1.1.9 oder älter schließen Sie die App und führen das vollständige Setup `20xinaudio_setup_Windows_1.1.16.exe` aus. Die installierte Anwendung heißt weiterhin `20xinaudio.exe`. Für die portable Version entpacken Sie die gesamte ZIP-Datei.
 
-Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-Wert mit [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.15/SHA256SUMS.txt). Updates und Banner erfordern eine Internetverbindung. Nutzungsstatistiken und Fehlerberichte sind freiwillig.
+Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-Wert mit [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.16/SHA256SUMS.txt). Updates und Banner erfordern eine Internetverbindung. Nutzungsstatistiken und Fehlerberichte sind freiwillig.
 
 </details>
 

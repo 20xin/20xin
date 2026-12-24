@@ -6,15 +6,15 @@
 
 20xinaudio is a free Windows music player and real-time mixer. Adjust the sound of your headphones, desktop speakers or hi-fi system. Reduce bass boom, bring out vocals, soften harsh treble and improve stereo focus. Mixing engineers can isolate vocals and instruments from a stereo mix, process each stem independently and export a new master.
 
-**24-band dynamic EQ · 5 independent delays · 13 mixer channels · 80 effects presets**
+**24-band dynamic EQ · 5 independent delays · 29 mixer channels · 80 effects presets**
 
-Windows 10 / 11 x64 · [Download EXE](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_setup_Windows_1.1.15.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.15/20xinaudio_1.1.15_Windows_x64.zip) · [Releases](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/en/)
+Windows 10 / 11 x64 · [Download EXE](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_setup_Windows_1.1.16.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_1.1.16_Windows_x64.zip) · [Releases](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/en/)
 
-## 1.1.15 · Transcription follows the lead singer
+## 1.1.16 · 24-channel AI separation and multipart scores
 
-The player checks which part carries the melody in each passage. When it detects a clear lead vocal, both numbered and staff notation follow the singer. In instrumental breaks and pieces without vocals, the player follows the lead instrument, such as a piano or violin.
+Open the full score and click Parts at the top left. Follow the lead vocal or instrument, or select several instruments to compare them on the same beat grid. Each melodic part shows one main line. × marks percussion. The full score includes detected parts. Dense mixes may cause bleed or missing notes.
 
-This helps keep backing parts and overtones out of the melody. Close harmonies and overlapping instruments can still produce wrong notes. Select a few beats on the score and loop them at a slower speed to check the notes against the recording.
+One AI separation mode replaces both older modes. New on-device models and presets support up to 24 parts. Mandarin dictation better recognizes Hi-Fi terms for soundstage, imaging, transients and bass extension. AI separation buffers at startup and after seeking. Use stereo for immediate playback.
 
 ### Loop the beats you want to practise
 
@@ -37,7 +37,9 @@ Slow a guitar solo to 0.7× to pick out the notes, then work back up to full spe
 
 ![Numbered melody, chords and waveform in the player](images/player.png)
 
-![Melody and loop selection in the full staff view](images/score.png)
+![Full score](images/score.png)
+
+Separation needs buffering. Dense mixes can cause bleed, misclassification or missing notes. Scores are practice guides.
 
 ## Headphone and speaker tuning
 
@@ -54,13 +56,17 @@ Save a separate tuning scene for each pair of headphones or speakers. Copy A to 
 
 ## Professional mixing and mastering
 
-**13 independent processing chains** cover 8 music channels, 2 microphone inputs, a backing bus, a vocal bus and the master. Separate a stereo file into up to 8 estimated stems. Solo each part to check for bleed, assign its role and lock channels you want to preserve during automatic mixing.
+**29 independent processing chains** cover 24 music channels, 2 microphone inputs, a backing bus, a vocal bus and the master. Separate a stereo file into up to 24 estimated stems. Solo each part to check for bleed, assign its role and lock channels you want to preserve during automatic mixing.
 
-![Mixer](images/mixer.png)
+Choose AI separation. Auto shows detected parts, and Overview shows all 24 slots. Press S to solo a part or click its name to edit EQ and presets.
+
+HTDemucs first separates vocals, drums, bass, guitar, piano and other sounds. YAMNet helps identify instruments for further separation using audio features. The mixer has 24 slots. Uncertain sounds stay in Other.
+
+![Mixer](images/mixer.png) · [AI separation](images/route.png)
 
 | Section | Controls and ranges |
 | --- | --- |
-| **Mixer** | 321 settings per chain × 13 + 16 global controls = **4,189 values per scene**. Fader −48 to +12 dB, input trim ±18 dB. |
+| **Mixer** | 321 settings per chain × 29 + 16 global controls = **9,325 values per scene**. Fader −48 to +12 dB, input trim ±18 dB. |
 | **Dynamic EQ** | **24 bands per chain**. 24 Hz–20 kHz, Q 0.2–14, gain ±15 dB in 0.1 dB steps, dynamic range ±12 dB. |
 | **EQ routing** | Stereo, Mid, Side, left or right. 8 detector sources. Attack 0.2–160 ms, release 10–1,800 ms. |
 | **Compression** | Ratio 1:1–20:1, attack 0.1–250 ms, release 8–2,400 ms. Sidechain, parallel mix, gate and transient shaping. |
@@ -90,9 +96,9 @@ Select a command microphone or type a request. The tuning plan shows the target,
 
 Windows 10 / 11 x64, .NET Framework 4.8 and the Microsoft Visual C++ x64 runtime. Setup follows the system display language and falls back to English.
 
-On 1.1.10, 1.1.11, 1.1.12, 1.1.13 or 1.1.14, choose **Update → Download** and pick when to install after verification. On 1.1.9 or earlier, close the app and run the full installer, `20xinaudio_setup_Windows_1.1.15.exe`. The installed app is still `20xinaudio.exe`. For portable use, extract the entire ZIP.
+On 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.14 or 1.1.15, choose **Update → Download** and pick when to install after verification. On 1.1.9 or earlier, close the app and run the full installer, `20xinaudio_setup_Windows_1.1.16.exe`. The installed app is still `20xinaudio.exe`. For portable use, extract the entire ZIP.
 
-The installer has no Windows Authenticode signature. Compare its SHA-256 with [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.15/SHA256SUMS.txt). The app checks for updates and banners online. Usage statistics and fault reports are optional.
+The installer has no Windows Authenticode signature. Compare its SHA-256 with [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.16/SHA256SUMS.txt). The app checks for updates and banners online. Usage statistics and fault reports are optional.
 
 </details>
 
