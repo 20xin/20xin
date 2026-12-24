@@ -29,3 +29,27 @@ The source matters. To adjust an individual part, enable separation and make sur
 在“音频路由”中选择一句话指令麦及声道。点击“说话”，说完停顿约一秒或再次点击。听写不准确时可以直接修改文字。需要调整单独声部时，请先选择 AI 分轨，并核对声部名称与通道编号。可说“第二十四轨独听”“声场宽一点”“齿音收一点”。分不清是哪种吉他时，请按通道编号操作。
 
 “低频多一点”调整低频量感，“低频收紧一些”针对松散轰鸣，“下潜深一点”侧重更低的频段。涉及监听音量和安全保护的设置请手动调整。
+
+## 1.1.17 · Part name
+
+**简体中文**  可以直接说“吉他声大一些”“小提琴声结像前移”“降低所有弦乐的声音”。整组指令会跳过已锁定的轨道。
+
+**繁體中文**  可以說「吉他聲大一些」「小提琴聲結像前移」「降低所有弦樂的聲音」。整組調音會略過已鎖定的軌道。
+
+**English**  Try “Turn the guitars up a little”, “Bring the violin forward” or “Turn down all strings”. Group commands respect locked tracks.
+
+**日本語**  「ギターの音量を少し上げて」「バイオリンを手前に」「弦楽器すべての音量を下げて」など。ロック中のトラックは変更されません。
+
+**Deutsch**  Probiere „Gitarren etwas lauter“, „Violine weiter nach vorn“ oder „Alle Streicher leiser“. Gesperrte Spuren bleiben unverändert.
+
+**한국어**  “기타 소리를 조금 키워 줘”, “바이올린을 앞으로”, “현악기 소리를 모두 줄여 줘”처럼 말하세요. 잠긴 트랙은 바뀌지 않습니다.
+
+**Español**  Prueba «Sube un poco las guitarras», «Acerca el violín» o «Baja todas las cuerdas». Las pistas bloqueadas conservan sus ajustes.
+
+**Français**  Essayez « Monte un peu les guitares », « Avance le violon » ou « Baisse toutes les cordes ». Les pistes verrouillées restent inchangées.
+
+**Português (Brasil)**  Experimente “Aumente um pouco as guitarras”, “Aproxime o violino” ou “Abaixe todas as cordas”. As pistas bloqueadas mantêm os ajustes.
+
+**Italiano**  Prova “Alza un po’ le chitarre”, “Avvicina il violino” o “Abbassa tutti gli archi”. Le tracce bloccate restano invariate.
+
+**Русский**  Попробуйте «Сделай гитары чуть громче», «Приблизь скрипку» или «Сделай все струнные тише». Заблокированные дорожки не меняются.

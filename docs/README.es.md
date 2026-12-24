@@ -8,13 +8,13 @@
 
 **EQ dinámica de 24 bandas · 5 retardos independientes · 29 canales de mezcla · 80 presets de efectos**
 
-Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_setup_Windows_1.1.16.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_1.1.16_Windows_x64.zip) · [Versiones](https://github.com/20xin/20xin/releases/latest) · [Web oficial](https://www.2j8.com/es/)
+Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Versiones](https://github.com/20xin/20xin/releases/latest) · [Web oficial](https://www.2j8.com/es/)
 
-## 1.1.16 · Separación por IA en 24 canales y partitura completa
+## 1.1.17 · Piano en dos registros e inicio más rápido
 
-Abre la partitura a pantalla completa y pulsa Partes arriba a la izquierda. Sigue la voz o el instrumento principal, o elige varios instrumentos en la misma cuadrícula. Cada parte melódica muestra una línea. × indica percusión. La partitura reúne las partes detectadas. Puede haber filtraciones y notas omitidas.
+En la partitura completa, elige Piano a la izquierda de la notación numérica. Las dos líneas comparten el pulso y las notas simultáneas se apilan. La partitura se actualiza tras iniciar el audio y utiliza las partes separadas. Los registros se estiman por altura, sin distinguir qué mano toca. Pueden faltar notas en arpegios rápidos y mezclas densas.
 
-Un único modo de separación por IA sustituye a los dos anteriores. Nuevos modelos locales y presets para hasta 24 partes. El dictado en mandarín reconoce mejor términos Hi-Fi de escena, imagen, transitorios y extensión de graves. La separación necesita búfer al iniciar o saltar. Elige estéreo para escuchar de inmediato.
+La música y los efectos de bus se inician primero. La separación y la transcripción siguen en segundo plano. Con solo o silencio se espera a la separación. Ajusta instrumentos y grupos por nombre, como «Baja todas las cuerdas». Se refuerza la amplitud vertical.
 
 ### Repite los compases que quieras practicar
 
@@ -37,9 +37,9 @@ Reduce la velocidad de un solo de guitarra a 0,7× para distinguir las notas y v
 
 ![Melodía en notación numérica, acordes y forma de onda en el reproductor](images/player-es.png)
 
-![Partitura completa](images/score-es.png)
+![Lee ambos registros a la vez](images/score-es.png)
 
-La separación requiere búfer. Puede haber filtraciones, errores o notas omitidas en mezclas densas. La partitura sirve de guía.
+El nuevo modelo usa partes aisladas y ataques. La voz se divide en ocho posiciones por pulso. Las mezclas densas pueden dar errores.
 
 ## Ajuste de auriculares y altavoces
 
@@ -58,7 +58,7 @@ Guarda una escena por equipo. Copia A en B y compara el mismo fragmento a una so
 
 **29 cadenas independientes** para 24 canales de música, 2 micrófonos, un bus de acompañamiento, un bus vocal y el máster. La separación estima hasta 24 pistas a partir de un archivo estéreo. Escucha cada pista en solo, comprueba las filtraciones, asigna funciones y bloquea los canales que quieras excluir de la mezcla automática.
 
-Elige Separación IA. Auto muestra las partes detectadas y Vista general las 24 posiciones. Pulsa S para aislar o el nombre para ajustar EQ y presets.
+Prueba «Sube un poco las guitarras», «Acerca el violín» o «Baja todas las cuerdas». Las pistas bloqueadas conservan sus ajustes. Los filtros de elevación independientes conservan los graves. La sensación de altura varía según la persona y los auriculares.
 
 HTDemucs separa voz, batería, bajo, guitarra, piano y otros sonidos. YAMNet y las características del audio permiten afinar la separación. Hay hasta 24 canales. Los sonidos dudosos quedan en Otros.
 
@@ -96,9 +96,9 @@ Selecciona un micrófono de comandos o escribe tu petición. El plan muestra el 
 
 Windows 10 / 11 x64, .NET Framework 4.8 y Microsoft Visual C++ x64. El instalador usa el idioma de Windows o el inglés si no está disponible.
 
-En la versión 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.14 o 1.1.15, elige **Actualizar → Descargar** y decide cuándo instalar tras la verificación. Si usas 1.1.9 o una versión anterior, cierra la aplicación y ejecuta el instalador completo `20xinaudio_setup_Windows_1.1.16.exe`. El programa instalado conserva el nombre `20xinaudio.exe`. Para la versión portátil, extrae todo el ZIP.
+En la versión 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.14, 1.1.15 o 1.1.16, elige **Actualizar → Descargar** y decide cuándo instalar tras la verificación. Si usas 1.1.9 o una versión anterior, cierra la aplicación y ejecuta el instalador completo `20xinaudio_setup_Windows_1.1.17.exe`. El programa instalado conserva el nombre `20xinaudio.exe`. Para la versión portátil, extrae todo el ZIP.
 
-El instalador no tiene firma Windows Authenticode. Compara el SHA-256 con [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.16/SHA256SUMS.txt). La aplicación consulta actualizaciones y anuncios en línea. Las estadísticas y los informes de fallos son opcionales.
+El instalador no tiene firma Windows Authenticode. Compara el SHA-256 con [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.17/SHA256SUMS.txt). La aplicación consulta actualizaciones y anuncios en línea. Las estadísticas y los informes de fallos son opcionales.
 
 </details>
 

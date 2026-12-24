@@ -8,13 +8,13 @@
 
 **24-band dynamic EQ · 5 independent delays · 29 mixer channels · 80 effects presets**
 
-Windows 10 / 11 x64 · [Download EXE](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_setup_Windows_1.1.16.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_1.1.16_Windows_x64.zip) · [Releases](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/en/)
+Windows 10 / 11 x64 · [Download EXE](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Releases](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/en/)
 
-## 1.1.16 · 24-channel AI separation and multipart scores
+## 1.1.17 · Piano registers and faster playback
 
-Open the full score and click Parts at the top left. Follow the lead vocal or instrument, or select several instruments to compare them on the same beat grid. Each melodic part shows one main line. × marks percussion. The full score includes detected parts. Dense mixes may cause bleed or missing notes.
+Open the part selector to the left of Numbered and choose Piano. The upper and lower rows follow the same beats. Notes sounding together appear vertically. The score updates after playback starts. Part scores use separated audio. Registers are estimated by pitch and cannot identify which hand played a note. Fast arpeggios and dense mixes can cause omissions.
 
-One AI separation mode replaces both older modes. New on-device models and presets support up to 24 parts. Mandarin dictation better recognizes Hi-Fi terms for soundstage, imaging, transients and bass extension. AI separation buffers at startup and after seeking. Use stereo for immediate playback.
+Music and bus effects start first. Separation and scoring run in the background. Solo or muted tracks wait for separation. Adjust an instrument or group by name, for example “Turn down all strings”. Vertical spread is more pronounced.
 
 ### Loop the beats you want to practise
 
@@ -37,9 +37,9 @@ Slow a guitar solo to 0.7× to pick out the notes, then work back up to full spe
 
 ![Numbered melody, chords and waveform in the player](images/player.png)
 
-![Full score](images/score.png)
+![Read both registers together](images/score.png)
 
-Separation needs buffering. Dense mixes can cause bleed, misclassification or missing notes. Scores are practice guides.
+The new model uses isolated parts and note attacks. Vocals use up to eight positions per beat. Dense mixes can still cause errors.
 
 ## Headphone and speaker tuning
 
@@ -58,7 +58,7 @@ Save a separate tuning scene for each pair of headphones or speakers. Copy A to 
 
 **29 independent processing chains** cover 24 music channels, 2 microphone inputs, a backing bus, a vocal bus and the master. Separate a stereo file into up to 24 estimated stems. Solo each part to check for bleed, assign its role and lock channels you want to preserve during automatic mixing.
 
-Choose AI separation. Auto shows detected parts, and Overview shows all 24 slots. Press S to solo a part or click its name to edit EQ and presets.
+Try “Turn the guitars up a little”, “Bring the violin forward” or “Turn down all strings”. Group commands respect locked tracks. Separate elevation filters adjust vertical spread while keeping bass stable. Height perception depends on your ears and headphones.
 
 HTDemucs first separates vocals, drums, bass, guitar, piano and other sounds. YAMNet helps identify instruments for further separation using audio features. The mixer has 24 slots. Uncertain sounds stay in Other.
 
@@ -96,9 +96,9 @@ Select a command microphone or type a request. The tuning plan shows the target,
 
 Windows 10 / 11 x64, .NET Framework 4.8 and the Microsoft Visual C++ x64 runtime. Setup follows the system display language and falls back to English.
 
-On 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.14 or 1.1.15, choose **Update → Download** and pick when to install after verification. On 1.1.9 or earlier, close the app and run the full installer, `20xinaudio_setup_Windows_1.1.16.exe`. The installed app is still `20xinaudio.exe`. For portable use, extract the entire ZIP.
+On 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.14, 1.1.15 or 1.1.16, choose **Update → Download** and pick when to install after verification. On 1.1.9 or earlier, close the app and run the full installer, `20xinaudio_setup_Windows_1.1.17.exe`. The installed app is still `20xinaudio.exe`. For portable use, extract the entire ZIP.
 
-The installer has no Windows Authenticode signature. Compare its SHA-256 with [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.16/SHA256SUMS.txt). The app checks for updates and banners online. Usage statistics and fault reports are optional.
+The installer has no Windows Authenticode signature. Compare its SHA-256 with [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.17/SHA256SUMS.txt). The app checks for updates and banners online. Usage statistics and fault reports are optional.
 
 </details>
 

@@ -8,13 +8,13 @@
 
 **24 段動態 EQ · 5 組獨立延遲 · 29 路混音 · 80 組音效預設**
 
-Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_setup_Windows_1.1.16.exe) · [免安裝 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_1.1.16_Windows_x64.zip) · [版本與校驗碼](https://github.com/20xin/20xin/releases/latest) · [官網](https://www.2j8.com/zh-tw/)
+Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [免安裝 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [版本與校驗碼](https://github.com/20xin/20xin/releases/latest) · [官網](https://www.2j8.com/zh-tw/)
 
-## 1.1.16 · 24 軌 AI 分離與多聲部樂譜
+## 1.1.17 · 鋼琴高低分譜，先聽音樂再看譜
 
-開啟整頁樂譜，點左上角的「聲部」。選主唱或主奏樂器，也能同時勾選幾種樂器，按照相同的拍格練習。 每個旋律聲部顯示一條主線，打擊樂用 × 標出節奏。總譜列出偵測到的聲部，複雜混音可能串音或漏音。
+在整頁樂譜點「簡譜」左側的聲部選擇框。選鋼琴即可對照高低兩行，同時發聲的音符會上下排列。 先播放音樂，樂譜逐步更新。聲部譜使用分離後的訊號。高低聲部依音域估計，無法判斷實際用哪隻手演奏。快速琶音和密集合奏仍可能漏音。
 
-原有兩種分軌模式合併為 AI 分軌。新模型在本機分離，最多可調整 24 個聲部，調音預設同步擴充。 改善普通話聽寫對音場、結像、瞬態、低頻下潛等 Hi-Fi 詞彙的辨識。 AI 分軌在播放及跳轉時需要緩衝，立體聲可直接播放。
+先播放音樂與匯流排效果，背景再分軌與扒譜。獨聽或靜音時會等待分離。 可依樂器名稱或整組調音，例如「吉他聲大一些」「降低所有弦樂的聲音」。空間定位的上下寬度更明顯。
 
 ### 單獨循環想練的幾拍
 
@@ -37,9 +37,9 @@ Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/downl
 
 ![播放器中的主旋律簡譜、和弦與波形](images/player-tw.png)
 
-![樂團總譜](images/score-tw.png)
+![選鋼琴，同時看兩行](images/score-tw.png)
 
-分軌需要緩衝。複雜合奏仍可能串音、誤分或漏音，樂譜僅供練習參考。
+新模型結合分軌與起音資訊辨識音符。人聲每拍細分八個位置，密集合奏仍可能有錯音。
 
 ## 耳機與音響調音
 
@@ -58,7 +58,7 @@ Windows 10 / 11 x64 · [安裝檔](https://github.com/20xin/20xin/releases/downl
 
 **29 條獨立處理鏈**，包括 24 路音樂、2 路麥克風、伴奏匯流排、人聲匯流排與總混音。雙聲道成品最多可分離為 24 個估算聲部。混音師可逐軌獨聽、檢查串音、指定聲部，並鎖定不希望自動混音更動的音軌。
 
-選擇「AI 分軌」，智慧檢視會顯示偵測到的聲部，全景可查看所有 24 個位置。點 S 獨聽，點聲部名稱調整 EQ 或套用預設。
+可以說「吉他聲大一些」「小提琴聲結像前移」「降低所有弦樂的聲音」。整組調音會略過已鎖定的軌道。 低頻維持穩定，上下寬度採用獨立仰角濾波。實際感受因耳機和個人聽覺而異。
 
 HTDemucs 先分離人聲、鼓、貝斯、吉他、鋼琴和其他聲音。YAMNet 協助辨識樂器，再依聲音特徵細分。最多使用 24 軌，無法辨識的聲音會留在其他軌。
 
@@ -96,9 +96,9 @@ HTDemucs 先分離人聲、鼓、貝斯、吉他、鋼琴和其他聲音。YAMNe
 
 支援 Windows 10 / 11 x64，使用 .NET Framework 4.8 與 Microsoft Visual C++ x64 執行階段。安裝時預選系統顯示語言，無對應語言時使用英文。
 
-1.1.10、1.1.11、1.1.12、1.1.13、1.1.14 或 1.1.15 使用者可在軟體中選擇「更新 → 下載更新」，驗證完成後再決定何時安裝。若從 1.1.9 或更早版本升級，請先結束舊版，執行完整安裝檔 `20xinaudio_setup_Windows_1.1.16.exe`。安裝後的主程式仍為 `20xinaudio.exe`。免安裝版請完整解壓縮 ZIP 檔。
+1.1.10、1.1.11、1.1.12、1.1.13、1.1.14、1.1.15 或 1.1.16 使用者可在軟體中選擇「更新 → 下載更新」，驗證完成後再決定何時安裝。若從 1.1.9 或更早版本升級，請先結束舊版，執行完整安裝檔 `20xinaudio_setup_Windows_1.1.17.exe`。安裝後的主程式仍為 `20xinaudio.exe`。免安裝版請完整解壓縮 ZIP 檔。
 
-安裝檔尚無 Windows Authenticode 發行者簽章，請比對 [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.16/SHA256SUMS.txt) 中的 SHA-256。軟體會連線檢查更新並載入橫幅，使用統計與錯誤報告可自行決定是否分享。
+安裝檔尚無 Windows Authenticode 發行者簽章，請比對 [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.17/SHA256SUMS.txt) 中的 SHA-256。軟體會連線檢查更新並載入橫幅，使用統計與錯誤報告可自行決定是否分享。
 
 </details>
 

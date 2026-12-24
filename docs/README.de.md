@@ -8,13 +8,13 @@
 
 **24-Band-Dynamik-EQ · 5 unabhängige Verzögerungen · 29 Mixerkanäle · 80 Effekt-Presets**
 
-Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_setup_Windows_1.1.16.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.16/20xinaudio_1.1.16_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/de/)
+Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/de/)
 
-## 1.1.16 · KI-Trennung mit 24 Kanälen und Partitur
+## 1.1.17 · Klavier in zwei Registern und schnellerer Start
 
-Öffne die Partitur im Vollbild und wähle oben links „Parts“. Folge dem Hauptgesang, einem Leitinstrument oder mehreren Instrumenten im selben Taktraster. Pro Part wird eine Melodie gezeigt. × steht für Schlagwerk. Die Partitur enthält erkannte Parts. Dichte Mischungen können Übersprechen und Lücken verursachen.
+Wähle im Vollbild links von der Ziffernnotation das Klavier. Beide Zeilen folgen den gleichen Schlägen. Gleichzeitig klingende Töne stehen übereinander. Die Noten werden nach dem Start anhand der getrennten Parts ergänzt. Die Register folgen der Tonhöhe. Die spielende Hand lässt sich nicht ermitteln. Bei Arpeggien und dichten Mischungen können Töne fehlen.
 
-Die KI-Trennung ersetzt beide bisherigen Modi. Neue lokale Modelle und Presets unterstützen bis zu 24 Parts. Das Mandarin-Diktat erkennt Hi-Fi-Begriffe zu Bühne, Abbildung, Transienten und Tiefgang besser. Die KI-Trennung puffert beim Start und beim Springen. Stereo startet sofort.
+Musik und Bus-Effekte starten zuerst. Trennung und Notenerkennung laufen im Hintergrund. Bei Solo oder Stummschaltung wartet der Player auf die Trennung. Instrumente und Gruppen per Name regeln, etwa „Alle Streicher leiser“. Die vertikale Breite wirkt stärker.
 
 ### Schwierige Takte in Schleife üben
 
@@ -37,9 +37,9 @@ Verlangsamen Sie ein Gitarrensolo auf 0,7×, um einzelne Töne herauszuhören. S
 
 ![Melodie in Ziffernnotation, Akkorde und Wellenform im Player](images/player-de.png)
 
-![Partitur](images/score-de.png)
+![Beide Register zusammen lesen](images/score-de.png)
 
-Die Trennung puffert vor. Dichte Mischungen können Übersprechen, Verwechslungen und fehlende Noten verursachen. Noten dienen als Übungshilfe.
+Das neue Modell nutzt getrennte Parts und Tonanfänge. Gesang wird in acht Schritten pro Schlag erfasst. Dichte Mischungen können Fehler verursachen.
 
 ## Kopfhörer und Lautsprecher abstimmen
 
@@ -58,7 +58,7 @@ Speichern Sie eine Szene pro Gerät. Kopieren Sie A nach B und vergleichen Sie d
 
 **29 unabhängige Signalwege** für 24 Musikkanäle, 2 Mikrofone, Begleitung, Gesang und Master. Die KI schätzt bis zu 24 Einzelspuren aus einer Stereomischung. Spuren solo abhören, Übersprechen prüfen, Rollen zuweisen und fertige Kanäle für den Automix sperren.
 
-KI-Trennung wählen. Auto zeigt erkannte Parts, die Übersicht alle 24 Plätze. Mit S hörst du einen Part solo. Über seinen Namen erreichst du EQ und Presets.
+Probiere „Gitarren etwas lauter“, „Violine weiter nach vorn“ oder „Alle Streicher leiser“. Gesperrte Spuren bleiben unverändert. Getrennte Höhenfilter halten den Bass stabil. Die wahrgenommene Höhe hängt von Gehör und Kopfhörern ab.
 
 HTDemucs trennt Gesang, Schlagzeug, Bass, Gitarre, Klavier und Sonstiges. YAMNet und Klangmerkmale helfen bei der weiteren Trennung. Maximal 24 Kanäle stehen bereit. Unklare Klänge bleiben in Sonstige.
 
@@ -96,9 +96,9 @@ Wählen Sie ein Befehlsmikrofon oder geben Sie Text ein. Der Plan zeigt Ziel, al
 
 Windows 10 / 11 x64, .NET Framework 4.8 und Microsoft Visual C++ x64. Das Setup übernimmt die Windows-Anzeigesprache, andernfalls Englisch.
 
-Wählen Sie in 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.14 oder 1.1.15 **Update → Herunterladen**. Nach der Prüfung entscheiden Sie, wann Sie installieren. Bei 1.1.9 oder älter schließen Sie die App und führen das vollständige Setup `20xinaudio_setup_Windows_1.1.16.exe` aus. Die installierte Anwendung heißt weiterhin `20xinaudio.exe`. Für die portable Version entpacken Sie die gesamte ZIP-Datei.
+Wählen Sie in 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.14, 1.1.15 oder 1.1.16 **Update → Herunterladen**. Nach der Prüfung entscheiden Sie, wann Sie installieren. Bei 1.1.9 oder älter schließen Sie die App und führen das vollständige Setup `20xinaudio_setup_Windows_1.1.17.exe` aus. Die installierte Anwendung heißt weiterhin `20xinaudio.exe`. Für die portable Version entpacken Sie die gesamte ZIP-Datei.
 
-Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-Wert mit [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.16/SHA256SUMS.txt). Updates und Banner erfordern eine Internetverbindung. Nutzungsstatistiken und Fehlerberichte sind freiwillig.
+Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-Wert mit [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.17/SHA256SUMS.txt). Updates und Banner erfordern eine Internetverbindung. Nutzungsstatistiken und Fehlerberichte sind freiwillig.
 
 </details>
 

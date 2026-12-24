@@ -6217,3 +6217,8 @@ Paraformer upstream model, Apache License 2.0, converted and quantized to ONNX b
 https://modelscope.cn/models/damo/speech_paraformer_asr_nat-zh-cn-16k-common-vocab8358-tensorflow1
 Traditional Chinese script conversion data derived from OpenCC (Apache License 2.0).
 Copyright BYVoid and OpenCC contributors. https://github.com/BYVoid/OpenCC
+
+Basic Pitch ICASSP 2022 · Spotify AB and contributors
+Apache License 2.0. Unmodified nmp.onnx from the basic-pitch 0.4.0 package.
+https://github.com/spotify/basic-pitch
+https://pypi.org/project/basic-pitch/0.4.0/
