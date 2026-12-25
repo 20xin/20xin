@@ -8,7 +8,7 @@
 
 **24 バンドのダイナミック EQ · 5 系統の遅延調整 · 29 チャンネルのミキサー · 80 種のエフェクトプリセット**
 
-Windows 10 / 11 x64 · [Windows 版](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [ポータブル ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [リリース](https://github.com/20xin/20xin/releases/latest) · [公式サイト](https://www.2j8.com/ja/)
+Windows 10 / 11 x64 · [Windows 版](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [ポータブル ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [リリース](https://github.com/20xin/20xin/releases/latest) · [公式サイト](https://20xin.com/ja/)
 
 ## 1.1.17 · ピアノの高低2段表示と再生の高速化
 
@@ -102,4 +102,4 @@ Windows 10 / 11 x64、.NET Framework 4.8、Microsoft Visual C++ x64 ランタイ
 
 </details>
 
-[ランタイム](https://learn.microsoft.com/ja-jp/cpp/windows/latest-supported-vc-redist) · [プライバシー](PRIVACY.md) · [ライセンス](LICENSES.md) · [不具合報告](https://github.com/20xin/20xin/issues) · [開発支援](https://www.2j8.com/ja/support/)
+[ランタイム](https://learn.microsoft.com/ja-jp/cpp/windows/latest-supported-vc-redist) · [プライバシー](PRIVACY.md) · [ライセンス](LICENSES.md) · [不具合報告](https://github.com/20xin/20xin/issues) · [開発支援](https://20xin.com/ja/support/)

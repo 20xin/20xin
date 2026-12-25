@@ -8,7 +8,7 @@
 
 **24-band dynamic EQ · 5 independent delays · 29 mixer channels · 80 effects presets**
 
-Windows 10 / 11 x64 · [Download EXE](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Releases](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/en/)
+Windows 10 / 11 x64 · [Download EXE](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Releases](https://github.com/20xin/20xin/releases/latest) · [Website](https://20xin.com/en/)
 
 ## 1.1.17 · Piano registers and faster playback
 
@@ -102,4 +102,4 @@ The installer has no Windows Authenticode signature. Compare its SHA-256 with [S
 
 </details>
 
-[Runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) · [Privacy](PRIVACY.md) · [Licenses](LICENSES.md) · [Report an issue](https://github.com/20xin/20xin/issues) · [Support](https://www.2j8.com/en/support/)
+[Runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) · [Privacy](PRIVACY.md) · [Licenses](LICENSES.md) · [Report an issue](https://github.com/20xin/20xin/issues) · [Support](https://20xin.com/en/support/)

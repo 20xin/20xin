@@ -8,7 +8,7 @@
 
 **24-Band-Dynamik-EQ · 5 unabhängige Verzögerungen · 29 Mixerkanäle · 80 Effekt-Presets**
 
-Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/de/)
+Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://20xin.com/de/)
 
 ## 1.1.17 · Klavier in zwei Registern und schnellerer Start
 
@@ -102,4 +102,4 @@ Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-W
 
 </details>
 
-[Laufzeit](https://learn.microsoft.com/de-de/cpp/windows/latest-supported-vc-redist) · [Datenschutz](PRIVACY.md) · [Lizenzen](LICENSES.md) · [Fehler melden](https://github.com/20xin/20xin/issues) · [Unterstützen](https://www.2j8.com/de/support/)
+[Laufzeit](https://learn.microsoft.com/de-de/cpp/windows/latest-supported-vc-redist) · [Datenschutz](PRIVACY.md) · [Lizenzen](LICENSES.md) · [Fehler melden](https://github.com/20xin/20xin/issues) · [Unterstützen](https://20xin.com/de/support/)

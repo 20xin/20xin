@@ -8,7 +8,7 @@
 
 **24밴드 다이내믹 EQ · 5개 독립 지연 제어 · 29채널 믹서 · 이펙트 프리셋 80종**
 
-Windows 10 / 11 x64 · [Windows 설치](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [포터블 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [릴리스](https://github.com/20xin/20xin/releases/latest) · [공식 사이트](https://www.2j8.com/ko/)
+Windows 10 / 11 x64 · [Windows 설치](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [포터블 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [릴리스](https://github.com/20xin/20xin/releases/latest) · [공식 사이트](https://20xin.com/ko/)
 
 ## 1.1.17 · 피아노 음역 분리와 빠른 재생
 
@@ -102,4 +102,4 @@ Windows 10 / 11 x64, .NET Framework 4.8, Microsoft Visual C++ x64 런타임이 �
 
 </details>
 
-[런타임](https://learn.microsoft.com/ko-kr/cpp/windows/latest-supported-vc-redist) · [개인정보](PRIVACY.md) · [라이선스](LICENSES.md) · [문제 신고](https://github.com/20xin/20xin/issues) · [후원](https://www.2j8.com/ko/support/)
+[런타임](https://learn.microsoft.com/ko-kr/cpp/windows/latest-supported-vc-redist) · [개인정보](PRIVACY.md) · [라이선스](LICENSES.md) · [문제 신고](https://github.com/20xin/20xin/issues) · [후원](https://20xin.com/ko/support/)

@@ -8,7 +8,7 @@ O 20xinaudio é um reprodutor de música gratuito para Windows com mesa de mixag
 
 **EQ dinâmico de 24 bandas · 5 atrasos independentes · 29 canais de mixagem · 80 presets de efeitos**
 
-Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Versões](https://github.com/20xin/20xin/releases/latest) · [Site oficial](https://www.2j8.com/pt-br/)
+Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Versões](https://github.com/20xin/20xin/releases/latest) · [Site oficial](https://20xin.com/pt-br/)
 
 ## 1.1.17 · Piano em dois registros e início mais rápido
 
@@ -102,4 +102,4 @@ O instalador não tem assinatura Windows Authenticode. Confira o SHA-256 em [SHA
 
 </details>
 
-[Componentes](https://learn.microsoft.com/pt-br/cpp/windows/latest-supported-vc-redist) · [Privacidade](PRIVACY.md) · [Licenças](LICENSES.md) · [Relatar problema](https://github.com/20xin/20xin/issues) · [Apoiar](https://www.2j8.com/pt-br/support/)
+[Componentes](https://learn.microsoft.com/pt-br/cpp/windows/latest-supported-vc-redist) · [Privacidade](PRIVACY.md) · [Licenças](LICENSES.md) · [Relatar problema](https://github.com/20xin/20xin/issues) · [Apoiar](https://20xin.com/pt-br/support/)

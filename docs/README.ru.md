@@ -8,7 +8,7 @@
 
 **24-полосный динамический EQ · 5 независимых задержек · 29 каналов микшера · 80 пресетов эффектов**
 
-Windows 10 / 11 x64 · [Установщик](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [ZIP-версия](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Выпуски](https://github.com/20xin/20xin/releases/latest) · [Сайт](https://www.2j8.com/ru/)
+Windows 10 / 11 x64 · [Установщик](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [ZIP-версия](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Выпуски](https://github.com/20xin/20xin/releases/latest) · [Сайт](https://20xin.com/ru/)
 
 ## 1.1.17 · Два регистра фортепиано и быстрый запуск
 
@@ -102,4 +102,4 @@ Windows 10 / 11 x64, .NET Framework 4.8 и Microsoft Visual C++ x64. Устан�
 
 </details>
 
-[Среда выполнения](https://learn.microsoft.com/ru-ru/cpp/windows/latest-supported-vc-redist) · [Конфиденциальность](PRIVACY.md) · [Лицензии](LICENSES.md) · [Сообщить об ошибке](https://github.com/20xin/20xin/issues) · [Поддержать](https://www.2j8.com/ru/support/)
+[Среда выполнения](https://learn.microsoft.com/ru-ru/cpp/windows/latest-supported-vc-redist) · [Конфиденциальность](PRIVACY.md) · [Лицензии](LICENSES.md) · [Сообщить об ошибке](https://github.com/20xin/20xin/issues) · [Поддержать](https://20xin.com/ru/support/)

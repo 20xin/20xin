@@ -8,7 +8,7 @@
 
 **24 段动态 EQ · 5 项独立延时 · 29 路混音 · 80 套音效预设**
 
-Windows 10 / 11 x64 · [安装包](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [免安装 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [版本与校验值](https://github.com/20xin/20xin/releases/latest) · [官网](https://www.2j8.com/)
+Windows 10 / 11 x64 · [安装包](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [免安装 ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [版本与校验值](https://github.com/20xin/20xin/releases/latest) · [官网](https://20xin.com/)
 
 ## 1.1.17 · 钢琴高低分谱，先听音乐再看谱
 
@@ -102,4 +102,4 @@ HTDemucs 先分离人声、鼓、贝斯、吉他、钢琴和其他声音。YAMNe
 
 </details>
 
-[运行库](https://learn.microsoft.com/zh-cn/cpp/windows/latest-supported-vc-redist) · [隐私说明](PRIVACY.md) · [第三方许可](LICENSES.md) · [问题反馈](https://github.com/20xin/20xin/issues) · [支持开发](https://www.2j8.com/support/?manual=1)
+[运行库](https://learn.microsoft.com/zh-cn/cpp/windows/latest-supported-vc-redist) · [隐私说明](PRIVACY.md) · [第三方许可](LICENSES.md) · [问题反馈](https://github.com/20xin/20xin/issues) · [支持开发](https://20xin.com/support/?manual=1)
