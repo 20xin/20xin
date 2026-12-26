@@ -1,0 +1,152 @@
+name: macOS package checks
+run-name: "macOS • ${{ inputs.mode }}"
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Run on both hosted Macs"
+        type: choice
+        options: [environment, verify]
+        default: environment
+        required: true
+      draft:
+        description: "Release draft ID"
+        type: string
+        required: false
+      sha256_arm64:
+        description: "SHA-256 of Apple Silicon ZIP"
+        type: string
+        required: false
+      sha256_intel:
+        description: "SHA-256 of Intel ZIP"
+        type: string
+        required: false
+
+permissions: {}
+jobs:
+  desktop:
+    if: github.repository == '20xin/20xin' && github.ref == 'refs/heads/main' && github.actor == github.repository_owner
+    # Only collaborators with push access can read unpublished release assets.
+    # Authentication is scoped to the download step. No checkout, writes or uploads.
+    permissions:
+      contents: write
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-15
+            machine: arm64
+          - runner: macos-15-intel
+            machine: x86_64
+    runs-on: ${{ matrix.runner }}
+    env:
+      MACHINE: ${{ matrix.machine }}
+    steps:
+      - name: Check platform
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(uname -s)" = Darwin
+          test "$(uname -m)" = "$MACHINE"
+          echo "macOS $(sw_vers -productVersion) / $MACHINE"
+          echo "## macOS $(sw_vers -productVersion) / $MACHINE" >> "$GITHUB_STEP_SUMMARY"
+          xcodebuild -version
+          /usr/bin/python3 -c "import platform; print('Runtime', platform.python_version())"
+          /usr/sbin/system_profiler SPAudioDataType -json > "$RUNNER_TEMP/audio-metadata.json"
+          /usr/bin/python3 -c 'import json,sys; print("Audio device count:", sum(len(k.get("_items",[])) for k in json.load(open(sys.argv[1])).get("SPAudioDataType",[])))' "$RUNNER_TEMP/audio-metadata.json"
+          test -x /usr/bin/codesign
+          test -x /usr/bin/ditto
+      - name: Fetch and verify unpublished binary
+        if: inputs.mode == 'verify'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRAFT: ${{ inputs.draft }}
+          ARM_HASH: ${{ inputs.sha256_arm64 }}
+          INTEL_HASH: ${{ inputs.sha256_intel }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$DRAFT" =~ ^[0-9]+$ ]]
+          [[ "$ARM_HASH" =~ ^[0-9a-fA-F]{64}$ && "$INTEL_HASH" =~ ^[0-9a-fA-F]{64}$ ]]
+          export GH_NO_UPDATE_NOTIFIER=1 GH_PROMPT_DISABLED=1
+          cd "$RUNNER_TEMP"
+          gh api "repos/$GITHUB_REPOSITORY/releases/$DRAFT" > meta.json
+          asset=$(/usr/bin/python3 - <<'PY'
+          import json,os,re
+          d=json.load(open('meta.json'))
+          assert d['draft'] is True
+          machine=os.environ['MACHINE']
+          tag=d['tag_name']
+          assert re.fullmatch(r'v[0-9]+\.[0-9]+\.[0-9]+(?:-mac-check(?:-[0-9]+)?)?',tag)
+          version=tag[1:].split('-')[0]
+          name='20xinaudio_'+version+'_macOS_'+machine+'.zip'
+          hits=[o['id'] for o in d['assets'] if o['name']==name and o['state']=='uploaded']
+          assert len(hits)==1 and isinstance(hits[0],int)
+          open('requested-version','w').write(version)
+          print(hits[0])
+          PY
+          )
+          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$asset" > package.zip
+          required="$ARM_HASH"
+          if [ "$MACHINE" = x86_64 ]; then required="$INTEL_HASH"; fi
+          echo "$required  package.zip" | shasum -a 256 -c -
+          echo "Verified ZIP digest $required" >> "$GITHUB_STEP_SUMMARY"
+      - name: Inspect signature, architecture and startup
+        if: inputs.mode == 'verify'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          /usr/bin/python3 - <<'PY'
+          import pathlib,zipfile,stat
+          with zipfile.ZipFile('package.zip') as archive:
+              assert archive.testzip() is None
+              for i in archive.infolist():
+                  assert not stat.S_ISLNK(i.external_attr>>16)
+                  p=pathlib.PurePosixPath(i.filename)
+                  assert not p.is_absolute() and '..' not in p.parts
+          PY
+          ditto -x -k package.zip checked
+          app="$RUNNER_TEMP/checked/20xinaudio.app"
+          exe="$app/Contents/MacOS/20xinaudio"
+          test -x "$exe"
+          version=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$app/Contents/Info.plist")
+          test "$version" = "$(cat requested-version)"
+          lipo -verify_arch "$MACHINE" "$exe"
+          codesign --verify --deep --strict --verbose=2 "$app"
+          echo "Version $version / application signature checked" >> "$GITHUB_STEP_SUMMARY"
+          echo "Ad hoc test build. Apple notarization is not covered by this check." >> "$GITHUB_STEP_SUMMARY"
+      - name: Run on macOS
+        if: inputs.mode == 'verify'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          exe="$RUNNER_TEMP/checked/20xinaudio.app/Contents/MacOS/20xinaudio"
+          mkdir -p "$RUNNER_TEMP/isolated/tmp"
+          for mode in normal compatibility; do
+            opt=(--verify "$RUNNER_TEMP/report-$mode")
+            if [ "$mode" = compatibility ]; then opt+=(--test-floor); fi
+            report="$RUNNER_TEMP/report-$mode"
+            set +e
+            env -i HOME="$RUNNER_TEMP/isolated" TMPDIR="$RUNNER_TEMP/isolated/tmp/" PATH="/usr/bin:/bin:/usr/sbin:/sbin" LANG="en_US.UTF-8" "$exe" "${opt[@]}" > "result-$mode.txt" 2>&1
+            rc=$?
+            set -e
+            /usr/bin/python3 - "$mode" <<'PY'
+          import sys,re,os,pathlib
+          name=sys.argv[1]
+          s=pathlib.Path('result-'+name+'.txt').read_text(errors='replace')
+          s=s.replace(os.environ['RUNNER_TEMP'],'$TEMP').replace(os.path.expanduser('~'),'$HOME')
+          s=re.sub(r'(?i)(token|secret|authorization|password)\s*[:=].*',r'\1=[redacted]',s)
+          for x in s.splitlines()[-80:]:
+              if not x.startswith('::'): print('  '+x[:240])
+          PY
+            test "$rc" = 0
+            grep -q 'PASS  COMPLETE' "$report/verify.log"
+            echo "Passed $mode startup and offline audio checks" >> "$GITHUB_STEP_SUMMARY"
+          done
+          env -i HOME="$RUNNER_TEMP/isolated" TMPDIR="$RUNNER_TEMP/isolated/tmp/" PATH="/usr/bin:/bin:/usr/sbin:/sbin" LANG="en_US.UTF-8" "$exe" --mac-smoke "$RUNNER_TEMP/desktop-smoke"
+          grep -q 'PASS  DESKTOP' "$RUNNER_TEMP/desktop-smoke/verify.log"
+          echo 'Passed desktop window and Core Audio initialization' >> "$GITHUB_STEP_SUMMARY"
+
