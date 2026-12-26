@@ -8,13 +8,21 @@
 
 **24-Band-Dynamik-EQ · 5 unabhängige Verzögerungen · 29 Mixerkanäle · 80 Effekt-Presets**
 
-Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.2j8.com/de/)
+Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_setup_Windows_1.1.18.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_1.1.18_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.20xin.com/de/)
 
-## 1.1.17 · Klavier in zwei Registern und schnellerer Start
+## 1.1.18 · Wiedergabe passend zum Gerät
 
-Wähle im Vollbild links von der Ziffernnotation das Klavier. Beide Zeilen folgen den gleichen Schlägen. Gleichzeitig klingende Töne stehen übereinander. Die Noten werden nach dem Start anhand der getrennten Parts ergänzt. Die Register folgen der Tonhöhe. Die spielende Hand lässt sich nicht ermitteln. Bei Arpeggien und dichten Mischungen können Töne fehlen.
+Unter Monitoring die Klangqualität öffnen. Der gemeinsame Modus folgt Windows. Exklusiv-Automatik bevorzugt Quellrate und höchste unterstützte Auflösung. Verstärker zuerst leiser stellen und bei gleichem Pegel vergleichen.
 
-Musik und Bus-Effekte starten zuerst. Trennung und Notenerkennung laufen im Hintergrund. Bei Solo oder Stummschaltung wartet der Player auf die Trennung. Instrumente und Gruppen per Name regeln, etwa „Alle Streicher leiser“. Die vertikale Breite wirkt stärker.
+Filter, H2 und H3, Pegelreserve, Balance und Polarität werden pro Gerät gespeichert. Obertöne sind zunächst aus. Diese Einstellungen betreffen nur das Abhören. Interne DAC-Optionen bietet der Hersteller.
+
+[Klangqualität](images/dac-de.png) · [Oberfläche](images/styles-de.png) · [Erste Schritte](images/guide-de.png)
+
+Bis zu vier Eingangs- und vier Ausgangspaare oder Standardgeräte wählen. Für Streams die Wiedergabeseite des virtuellen Kabels hinzufügen und die Aufnahmeseite als Mikrofon wählen. Doppelte Kanäle und Schleifen werden geprüft.
+
+Standardgeräte und mehrere Ein- und Ausgänge mit Loopback-Prüfung. Unter UI gibt es sechs Designs und eine Anleitung.
+
+Updater 1.1.18 per Installation oder Offline-ZIP erneuern. Große Downloads lassen sich fortsetzen und prüfen.
 
 ### Schwierige Takte in Schleife üben
 
@@ -28,18 +36,18 @@ Die Musik startet zuerst. Ihr PC erkennt Takt, Akkorde und Melodie im Hintergrun
 
 **60%–200%** · Klicken Sie für die Vollansicht auf die Noten. Mausrad oder +/− zum Zoomen, Klick auf einen Schlag zum Springen, Esc zum Zurückkehren.
 
-Verlangsamen Sie ein Gitarrensolo auf 0,7×, um einzelne Töne herauszuhören. Steigern Sie dann das Tempo schrittweise. Der Regler reicht von **0,3× bis 3,0×** in **0,1×-Schritten**. Die Tonhöhe bleibt gleich.
+Mit Ctrl+F nach Titel, Dateiname oder Pinyin-Initialen suchen. Über die Leiste springen, unten 0,3× bis 3,0× wählen oder die Wellenform ziehen.
 
-- **Rückwärts abspielen und einblenden.** Wechseln Sie zwischen Vorwärts- und Rückwärtswiedergabe. Wenn Sie die Wiedergabe starten oder fortsetzen, wird der Ton eine Sekunde lang eingeblendet.
+- Optionales Gesangsmodell in der Vollansicht. Tonhöhe und Korrektur beim Singen, feste Spurreihenfolge, Titelsuche und Sprung per Wellenform.
 - Jeder Schlag hat ein Feld. Hält ein Akkord vier Schläge lang, erscheint er viermal. Rot markiert den aktuellen Schlag, die Linie zeigt den Fortschritt. Grün zeigt den nächsten Wechsel. Der Countdown in Sekunden folgt dem Tempo und der Abspielrichtung.
 - Der Player schätzt BPM, Taktart, Tonart und Akkorde lokal. Klicken Sie auf die Taktart vor der Tonart, um die Schläge neu zu gruppieren oder den Taktanfang festzulegen. Das gilt für diesen Titel in der laufenden Sitzung. Freies Tempo und dichte Arrangements können die Erkennung erschweren. Pausen und unsichere Stellen bleiben leer.
 - **Updates.** Die App sucht bei jedem Start nach Updates und meldet neue Versionen. Sie bestimmen den Installationszeitpunkt. Beim ersten Start nach einem Update erscheinen die Änderungen in der gewählten Sprache. Alle 11 Sprachen sind verfügbar. Unter **Update → Neuerungen** können Sie die Liste erneut öffnen. Die Versionshinweise passen sich der Textlänge an und haben kleinere Absatzabstände.
 
 ![Melodie in Ziffernnotation, Akkorde und Wellenform im Player](images/player-de.png)
 
-![Beide Register zusammen lesen](images/score-de.png)
+![Notenansicht](images/score-de.png)
 
-Das neue Modell nutzt getrennte Parts und Tonanfänge. Gesang wird in acht Schritten pro Schlag erfasst. Dichte Mischungen können Fehler verursachen.
+In der Vollansicht Soloaufnahme für ein Instrument oder die Hauptstimme und einzelne Spuren für Ensembles wählen. Das Gesangsmodell ist enthalten. Musik bleibt lokal. Bei dichtem Zusammenspiel, Pausen und schnellen Tonhöhenwechseln sind Fehler möglich. Die Noten beim Üben mit der Aufnahme abgleichen.
 
 ## Kopfhörer und Lautsprecher abstimmen
 
@@ -58,7 +66,7 @@ Speichern Sie eine Szene pro Gerät. Kopieren Sie A nach B und vergleichen Sie d
 
 **29 unabhängige Signalwege** für 24 Musikkanäle, 2 Mikrofone, Begleitung, Gesang und Master. Die KI schätzt bis zu 24 Einzelspuren aus einer Stereomischung. Spuren solo abhören, Übersprechen prüfen, Rollen zuweisen und fertige Kanäle für den Automix sperren.
 
-Probiere „Gitarren etwas lauter“, „Violine weiter nach vorn“ oder „Alle Streicher leiser“. Gesperrte Spuren bleiben unverändert. Getrennte Höhenfilter halten den Bass stabil. Die wahrgenommene Höhe hängt von Gehör und Kopfhörern ab.
+Tonhöhe, Abweichung und Korrektur beim Singen sehen. Feste Spurreihenfolge. Instrument, Kanalnummer oder gesamtes Klangbild anpassen. Aus dem Prüfprotokoll werden nur angewandte Werte geladen.
 
 HTDemucs trennt Gesang, Schlagzeug, Bass, Gitarre, Klavier und Sonstiges. YAMNet und Klangmerkmale helfen bei der weiteren Trennung. Maximal 24 Kanäle stehen bereit. Unklare Klänge bleiben in Sonstige.
 
@@ -78,7 +86,7 @@ HTDemucs trennt Gesang, Schlagzeug, Bass, Gitarre, Klavier und Sonstiges. YAMNet
 | **Zwei Mikrofone** | 16 Stimmklänge. Separate Tonhöhen&shy;korrektur 0–100 %, Transposition ±5 Halbtöne, Feinstimmung ±50 Cent. Frequenz&shy;selektives Ducking der Begleitung. |
 | **Limiter** | Obergrenze −18 bis 0 dB, Release 10–1.000 ms. |
 | **Automix** | 26 Mischstile und 80 Effekt-Presets. Ein Stilwechsel ersetzt den bisherigen Automix und behält manuelle Einstellungen bei. |
-| **Ein- und Ausgabe** | Player, Audio&shy;interface oder Loopback. WASAPI gemeinsam oder exklusiv. 48 kHz Fließ&shy;komma, optionales Upsampling bis 384 kHz / 32 Bit bei geeigneter Hardware. |
+| **Ein- und Ausgabe** | Bis zu vier Eingangs- und vier Ausgangspaare oder Standardgeräte wählen. Für Streams die Wiedergabeseite des virtuellen Kabels hinzufügen und die Aufnahmeseite als Mikrofon wählen. Doppelte Kanäle und Schleifen werden geprüft. WASAPI · 32–384 kHz |
 | **Export** | 24-Bit-PCM-WAV, 32-Bit-Float-WAV, 24-Bit-FLAC, ALAC, MP3 320 kbps, AAC 256 kbps oder Opus 192 kbps. Das Original bleibt erhalten. |
 
 [Mixer](images/mixer-de.png) · [Dynamischer EQ](images/dynamic-eq.png) · [Änderungsplan](images/plan.png) · [Mikrofone](images/vocals-de.png)
@@ -96,10 +104,14 @@ Wählen Sie ein Befehlsmikrofon oder geben Sie Text ein. Der Plan zeigt Ziel, al
 
 Windows 10 / 11 x64, .NET Framework 4.8 und Microsoft Visual C++ x64. Das Setup übernimmt die Windows-Anzeigesprache, andernfalls Englisch.
 
-Wählen Sie in 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.14, 1.1.15 oder 1.1.16 **Update → Herunterladen**. Nach der Prüfung entscheiden Sie, wann Sie installieren. Bei 1.1.9 oder älter schließen Sie die App und führen das vollständige Setup `20xinaudio_setup_Windows_1.1.17.exe` aus. Die installierte Anwendung heißt weiterhin `20xinaudio.exe`. Für die portable Version entpacken Sie die gesamte ZIP-Datei.
+20xinaudio 1.1.18 enthält den neuen Updater und das erweiterte Gesangsmodell. Für 1.1.10 bis 1.1.17 das Installationsprogramm nutzen oder das Update-ZIP vollständig außerhalb des Programmordners entpacken. Die App schließen, im entpackten Ordner updata/update.exe starten und die installierte 20xinaudio.exe wählen. Einstellungen und Listen bleiben erhalten. Bis 1.1.9 ist die vollständige Installation nötig.
 
-Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-Wert mit [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.17/SHA256SUMS.txt). Updates und Banner erfordern eine Internetverbindung. Nutzungsstatistiken und Fehlerberichte sind freiwillig.
+20xinaudio_setup_Windows_1.1.18.exe · [ZIP · 1.1.10–1.1.17 → 1.1.18](https://www.20xin.com/down/20xinaudio_1.1.18_update.zip)
+
+Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-Wert mit [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.18/SHA256SUMS.txt). Updates und Banner erfordern eine Internetverbindung. Nutzungsstatistiken und Fehlerberichte sind freiwillig.
+
+Nutzungs- und Fehlerberichte sind freiwillig. Anzeigenzählung unter Diagnose abschaltbar. IP-Zählung nur mit eigener Zustimmung. Bestätigte Begriffe bleiben 90 Tage ohne Tonaufnahmen gespeichert.
 
 </details>
 
-[Laufzeit](https://learn.microsoft.com/de-de/cpp/windows/latest-supported-vc-redist) · [Datenschutz](PRIVACY.md) · [Lizenzen](LICENSES.md) · [Fehler melden](https://github.com/20xin/20xin/issues) · [Unterstützen](https://www.2j8.com/de/support/)
+[Laufzeit](https://learn.microsoft.com/de-de/cpp/windows/latest-supported-vc-redist) · [Datenschutz](PRIVACY.md) · [Lizenzen](LICENSES.md) · [Fehler melden](https://github.com/20xin/20xin/issues) · [Unterstützen](https://www.20xin.com/de/support/)

@@ -8,13 +8,21 @@
 
 **EQ dynamique à 24 bandes · 5 retards indépendants · 29 voies de mixage · 80 préréglages d’effets**
 
-Windows 10 / 11 x64 · [Installation Windows](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [ZIP portable](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Versions](https://github.com/20xin/20xin/releases/latest) · [Site officiel](https://www.2j8.com/fr/)
+Windows 10 / 11 x64 · [Installation Windows](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_setup_Windows_1.1.18.exe) · [ZIP portable](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_1.1.18_Windows_x64.zip) · [Versions](https://github.com/20xin/20xin/releases/latest) · [Site officiel](https://www.20xin.com/fr/)
 
-## 1.1.17 · Piano sur deux registres et lecture accélérée au démarrage
+## 1.1.18 · Une écoute adaptée à votre appareil
 
-En plein écran, sélectionnez Piano à gauche de la notation chiffrée. Les deux lignes partagent la pulsation et les notes simultanées se superposent. La partition se complète après le démarrage à partir des parties séparées. La hauteur détermine le registre, sans identifier la main qui joue. Les arpèges rapides et les mixages denses peuvent entraîner des omissions.
+Ouvrez Qualité audio dans le suivi. Le mode partagé suit Windows. Le mode exclusif automatique privilégie la fréquence source et la meilleure résolution disponible. Baissez l’ampli avant de comparer à volume égal.
 
-La musique et les effets de bus démarrent en priorité. Séparation et transcription suivent en arrière-plan. En solo ou avec une piste coupée, le lecteur attend la séparation. Réglez un instrument ou un groupe par son nom, par exemple « Baisse toutes les cordes ». L’amplitude verticale est renforcée.
+Filtres, harmoniques H2 et H3, réserve, balance et polarité sont mémorisés par sortie. Les harmoniques sont désactivées par défaut. Ces options ne touchent que l’écoute. Utilisez le panneau du fabricant pour le DAC interne.
+
+[Qualité audio](images/dac-fr.png) · [Style de l’interface](images/styles-fr.png) · [Premiers pas](images/guide-fr.png)
+
+Choisissez les appareils par défaut ou jusqu’à quatre paires en entrée et quatre en sortie. Pour diffuser, ajoutez la sortie du câble virtuel et sélectionnez son entrée comme micro. Les doublons et boucles sont contrôlés.
+
+Entrées et sorties multiples ou par défaut, avec contrôle des boucles. Ouvrez UI pour les six styles et le guide.
+
+Installez le nouvel outil 1.1.18 avec l’installateur ou le ZIP hors ligne. Il gère les gros fichiers, la reprise et la vérification.
 
 ### Répétez les mesures à travailler
 
@@ -28,18 +36,18 @@ La musique démarre en premier. L’ordinateur analyse le rythme, les accords et
 
 **60%–200%** · Cliquez sur la partition pour l’agrandir. Zoomez avec la molette ou +/−. Cliquez sur un temps pour y aller et appuyez sur Échap pour revenir.
 
-Ralentissez un solo de guitare à 0,7× pour distinguer les notes, puis revenez progressivement à la vitesse d’origine. Le curseur va de **0,3× à 3,0×** par pas de **0,1×**, sans changer la hauteur des notes.
+Ctrl+F recherche un titre, fichier ou des initiales pinyin. Faites défiler la liste. En bas, choisissez de 0,3× à 3,0× et naviguez sur la forme d’onde.
 
-- **Lecture inversée et fondu d’entrée.** Passez de la lecture normale à la lecture inversée. Chaque fois que vous lancez ou reprenez la lecture, le volume monte progressivement jusqu’au niveau choisi en une seconde.
+- Modèle vocal facultatif en pleine page. Hauteur et correction visibles pendant le chant. Ordre fixe des pistes, recherche et déplacement sur la forme d’onde.
 - Chaque temps a sa case. Un accord tenu quatre temps apparaît quatre fois. Le rouge marque le temps en cours et le trait suit sa progression. Le vert indique le prochain changement. Le décompte en secondes suit la vitesse et le sens de lecture.
 - Le lecteur estime localement le tempo (BPM), la mesure, la tonalité et les accords. Cliquez sur la mesure avant la tonalité pour regrouper les temps ou définir le début de la mesure. La correction vaut pour ce morceau pendant la session. Un tempo libre ou un arrangement complexe peut affecter la précision. Les silences et les temps incertains restent vides.
 - **Mises à jour.** À chaque démarrage, l’application recherche les mises à jour et signale toute nouvelle version. Vous choisissez quand l’installer. Au premier lancement après la mise à jour, les nouveautés s’affichent dans la langue choisie parmi les 11 proposées. Retrouvez-les sous **Mise à jour → Nouveautés**. Les notes de version s’adaptent au texte avec moins d’espace entre les paragraphes.
 
 ![Mélodie en notation chiffrée, accords et forme d’onde dans le lecteur](images/player-fr.png)
 
-![Lisez les deux registres ensemble](images/score-fr.png)
+![Pleine page](images/score-fr.png)
 
-Le modèle utilise les parties isolées et les attaques. Le chant est analysé sur huit positions par temps. Des erreurs restent possibles dans les mixages denses.
+En pleine page, choisissez Prise solo pour un instrument ou une ligne mélodique et des parties pour les ensembles. Le modèle vocal avancé est inclus. Les morceaux restent sur votre ordinateur. La mélodie dans les ensembles denses, les silences et les glissés rapides peuvent être erronés. Comparez la partition à l’enregistrement pendant vos exercices.
 
 ## Réglage du casque et des enceintes
 
@@ -58,7 +66,7 @@ Enregistrez une scène par équipement. Copiez A vers B et comparez le même pas
 
 **29 chaînes de traitement indépendantes** pour 24 voies musicales, 2 micros, le bus d’accompagnement, le bus voix et le master. La séparation estime jusqu’à 24 pistes à partir d’un fichier stéréo. Écoutez chaque piste en solo pour repérer la repisse, attribuez son rôle et verrouillez les voies à exclure du mixage automatique.
 
-Essayez « Monte un peu les guitares », « Avance le violon » ou « Baisse toutes les cordes ». Les pistes verrouillées restent inchangées. Des filtres d’élévation distincts préservent les graves. La perception dépend du casque et de l’auditeur.
+Suivez la hauteur, l’écart et la correction en chantant. Les pistes gardent leur ordre. Réglez un instrument, un canal ou l’image globale. Le fichier de révision restaure les réglages appliqués.
 
 HTDemucs sépare voix, batterie, basse, guitare, piano et autres sons. YAMNet et les propriétés du signal affinent la séparation. Le mixeur offre 24 pistes au maximum. Les sons incertains restent dans Autres.
 
@@ -78,7 +86,7 @@ HTDemucs sépare voix, batterie, basse, guitare, piano et autres sons. YAMNet et
 | **Deux micros** | 16 timbres vocaux. Correction indé&shy;pendante 0–100 %, trans&shy;position ±5 demi-tons, accord fin ±50 cents. La voix atténue une bande de fré&shy;quences de l’accompa&shy;gnement. |
 | **Limiteur** | Plafond de −18 à 0 dB, relâchement 10–1 000 ms. |
 | **Mix auto** | 26 styles et 80 préréglages d’effets. Le nouveau style remplace le mixage automatique précédent et conserve les réglages manuels. |
-| **Entrées et sorties** | Lecteur, interface audio ou boucle de retour système. WASAPI partagé ou exclusif. Traitement en virgule flottante à 48 kHz, suréchan&shy;tillonnage jusqu’à 384 kHz / 32 bits sur matériel compatible. |
+| **Entrées et sorties** | Choisissez les appareils par défaut ou jusqu’à quatre paires en entrée et quatre en sortie. Pour diffuser, ajoutez la sortie du câble virtuel et sélectionnez son entrée comme micro. Les doublons et boucles sont contrôlés. WASAPI · 32–384 kHz |
 | **Export** | WAV PCM 24 bits, WAV flottant 32 bits, FLAC 24 bits, ALAC, MP3 320 kbps, AAC 256 kbps ou Opus 192 kbps. Le fichier original est conservé. |
 
 [Console](images/mixer-fr.png) · [EQ dynamique](images/dynamic-eq.png) · [Plan de réglage](images/plan.png) · [Micros](images/vocals-fr.png)
@@ -96,10 +104,14 @@ Choisissez le micro de commande ou saisissez votre demande. Le plan indique la c
 
 Windows 10 / 11 x64, .NET Framework 4.8 et Microsoft Visual C++ x64. L’installation reprend la langue de Windows ou utilise l’anglais si elle est indisponible.
 
-Depuis la version 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.14, 1.1.15 ou 1.1.16, choisissez **Mise à jour → Télécharger** et décidez quand installer la mise à jour une fois la vérification terminée. Avec la version 1.1.9 ou une version antérieure, fermez l’application et lancez le programme d’installation complet `20xinaudio_setup_Windows_1.1.17.exe`. Le fichier installé garde le nom `20xinaudio.exe`. Pour la version portable, décompressez le ZIP en entier.
+20xinaudio 1.1.18 inclut le nouvel outil de mise à jour et le modèle vocal avancé. De 1.1.10 à 1.1.17, utilisez le programme d’installation ou extrayez le ZIP entier hors du dossier de l’application. Fermez le logiciel, lancez updata/update.exe dans le dossier extrait et choisissez le fichier 20xinaudio.exe installé. Réglages et listes sont conservés. Jusqu’à 1.1.9, utilisez le programme d’installation complet.
 
-Le programme d’installation ne porte pas de signature Windows Authenticode. Vérifiez le SHA-256 dans [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.17/SHA256SUMS.txt). La vérification des mises à jour et le chargement des bandeaux utilisent Internet. Les statistiques et rapports d’erreurs sont facultatifs.
+20xinaudio_setup_Windows_1.1.18.exe · [ZIP · 1.1.10–1.1.17 → 1.1.18](https://www.20xin.com/down/20xinaudio_1.1.18_update.zip)
+
+Le programme d’installation ne porte pas de signature Windows Authenticode. Vérifiez le SHA-256 dans [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.18/SHA256SUMS.txt). La vérification des mises à jour et le chargement des bandeaux utilisent Internet. Les statistiques et rapports d’erreurs sont facultatifs.
+
+Partage des usages et incidents facultatif. Comptage des annonces désactivable dans Diagnostic. Accord séparé pour les IP. Chaque expression confirmée est conservée 90 jours sans son.
 
 </details>
 
-[Composants requis](https://learn.microsoft.com/fr-fr/cpp/windows/latest-supported-vc-redist) · [Confidentialité](PRIVACY.md) · [Licences](LICENSES.md) · [Signaler un problème](https://github.com/20xin/20xin/issues) · [Soutenir](https://www.2j8.com/fr/support/)
+[Composants requis](https://learn.microsoft.com/fr-fr/cpp/windows/latest-supported-vc-redist) · [Confidentialité](PRIVACY.md) · [Licences](LICENSES.md) · [Signaler un problème](https://github.com/20xin/20xin/issues) · [Soutenir](https://www.20xin.com/fr/support/)

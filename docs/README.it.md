@@ -8,13 +8,21 @@
 
 **EQ dinamico a 24 bande · 5 ritardi indipendenti · 29 canali di mixaggio · 80 preset di effetti**
 
-Windows 10 / 11 x64 · [Programma di installazione](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [ZIP portatile](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Versioni](https://github.com/20xin/20xin/releases/latest) · [Sito ufficiale](https://www.2j8.com/it/)
+Windows 10 / 11 x64 · [Programma di installazione](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_setup_Windows_1.1.18.exe) · [ZIP portatile](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_1.1.18_Windows_x64.zip) · [Versioni](https://github.com/20xin/20xin/releases/latest) · [Sito ufficiale](https://www.20xin.com/it/)
 
-## 1.1.17 · Pianoforte su due registri e avvio più rapido
+## 1.1.18 · Riproduzione adatta al tuo dispositivo
 
-A schermo intero, scegli Pianoforte a sinistra della notazione numerica. Le due righe seguono gli stessi battiti e le note simultanee sono sovrapposte. La partitura si aggiorna dopo l’avvio, usando le parti separate. L’altezza determina il registro senza identificare la mano. Arpeggi rapidi e mix densi possono causare omissioni.
+Apri Qualità audio nel monitoraggio. La modalità condivisa segue Windows. L’esclusiva automatica preferisce frequenza originale e migliore risoluzione disponibile. Abbassa prima l’amplificatore e confronta a pari volume.
 
-Musica ed effetti bus partono per primi. Separazione e trascrizione avvengono in background. Con solo o muto si attende la separazione. Regola strumenti e gruppi per nome, ad esempio “Abbassa tutti gli archi”. L’ampiezza verticale è più evidente.
+Salva filtri, armoniche H2 e H3, margine, bilanciamento e polarità per ogni uscita. Le armoniche sono disattivate di serie. Le opzioni valgono solo per l’ascolto. Per il DAC interno usa il pannello del produttore.
+
+[Qualità audio](images/dac-it.png) · [Stile dell’interfaccia](images/styles-it.png) · [Per iniziare](images/guide-it.png)
+
+Usa i dispositivi predefiniti o fino a quattro coppie in ingresso e quattro in uscita. Per lo streaming aggiungi l’uscita del cavo virtuale e scegli la registrazione come microfono. Vengono controllati duplicati e loop.
+
+Dispositivi predefiniti o ingressi e uscite multiple con controllo dei loop. In UI trovi sei stili e la guida.
+
+Installa l’aggiornamento 1.1.18 con il programma di installazione o lo ZIP offline. Supporta file grandi, ripresa e verifica.
 
 ### Ripeti le battute che vuoi studiare
 
@@ -28,18 +36,18 @@ La musica parte subito. Il computer riconosce il ritmo, gli accordi e la melodia
 
 **60%–200%** · Fai clic sullo spartito per aprirlo. Usa la rotella o +/− per lo zoom, fai clic su un battito per spostarti e premi Esc per tornare.
 
-Rallenta un assolo di chitarra a 0,7× per distinguere le note, poi torna gradualmente alla velocità originale. Il cursore va da **0,3× a 3,0×** a passi di **0,1×**, mantenendo l’intonazione.
+Con Ctrl+F cerca titoli, file o iniziali pinyin. Trascina la barra dell’elenco. In basso scegli da 0,3× a 3,0× e naviga sulla forma d’onda.
 
-- **Riproduzione inversa e dissolvenza in entrata.** Passa dalla riproduzione normale a quella inversa. Ogni volta che avvii o riprendi la riproduzione, il volume sale gradualmente fino al livello impostato in un secondo.
+- Modello vocale facoltativo nello spartito intero. Altezza e correzione visibili durante il canto. Ordine fisso delle tracce, ricerca e navigazione sulla forma d’onda.
 - Ogni movimento ha una casella. Un accordo che dura quattro movimenti appare quattro volte. Il rosso indica il movimento attuale, la linea ne mostra l’avanzamento e il verde segnala il prossimo cambio. Il conto alla rovescia in secondi segue velocità e direzione di riproduzione.
 - Il lettore stima localmente BPM, metro, tonalità e accordi. Fai clic sul metro prima della tonalità per raggruppare i movimenti o impostare l’inizio della battuta. La correzione vale per il brano durante questa sessione. Il tempo libero e gli arrangiamenti complessi possono influire sulla precisione. Le pause e i movimenti incerti restano vuoti.
 - **Aggiornamenti.** A ogni avvio l’app cerca aggiornamenti e ti avvisa se è disponibile una nuova versione. Decidi tu quando installarla. Al primo avvio dopo l’aggiornamento, le novità appaiono nella lingua scelta tra le 11 disponibili. Puoi rileggerle in **Aggiorna → Novità**. Le note di aggiornamento si adattano al testo con meno spazio tra i paragrafi.
 
 ![Melodia in notazione numerica, accordi e forma d’onda nel lettore](images/player-it.png)
 
-![Leggi entrambi i registri insieme](images/score-it.png)
+![Apri spartito](images/score-it.png)
 
-Il nuovo modello usa le parti isolate e gli attacchi delle note. La voce ha otto posizioni per battito. I mix densi possono causare errori.
+Nello spartito intero scegli Registrazione solista per uno strumento o melodia e parti per gli ensemble. Il modello vocale avanzato è incluso. I brani restano sul computer. Melodie in ensemble densi, pause e glissati rapidi possono contenere errori. Confronta lo spartito con la registrazione durante lo studio.
 
 ## Regolazione di cuffie e diffusori
 
@@ -58,7 +66,7 @@ Salva una scena per ogni dispositivo. Copia A in B e confronta lo stesso passagg
 
 **29 catene di elaborazione indipendenti** per 24 canali musicali, 2 microfoni, bus di accompagnamento, bus vocale e master. Il programma stima fino a 24 tracce da un file stereo. Ascolta ogni traccia in solo, verifica eventuali residui delle altre parti, assegna i ruoli e blocca i canali da escludere dal mix automatico.
 
-Prova “Alza un po’ le chitarre”, “Avvicina il violino” o “Abbassa tutti gli archi”. Le tracce bloccate restano invariate. Filtri di elevazione separati mantengono stabili i bassi. La percezione dell’altezza dipende dall’ascoltatore e dalle cuffie.
+Controlla altezza, scarto e correzione mentre canti. Le tracce mantengono l’ordine. Regola strumento, canale o immagine globale. Il file di revisione ripristina solo i valori applicati.
 
 HTDemucs separa voce, batteria, basso, chitarra, pianoforte e altri suoni. YAMNet e le proprietà acustiche affinano la separazione. Sono disponibili fino a 24 canali. I suoni incerti restano in Altro.
 
@@ -78,7 +86,7 @@ HTDemucs separa voce, batteria, basso, chitarra, pianoforte e altri suoni. YAMNe
 | **Due microfoni** | 16 timbri vocali. Correzione indi&shy;pendente 0–100%, traspo&shy;sizione ±5 semitoni, regolazione fine ±50 cent. La voce attiva l’attenua&shy;zione selettiva dell’accom&shy;pagna&shy;mento. |
 | **Limiter** | Soglia massima da −18 a 0 dB, rilascio 10–1.000 ms. |
 | **Mix auto** | 26 stili e 80 preset di effetti. Il cambio di stile sostituisce il mix automatico precedente e mantiene le regolazioni manuali. |
-| **Ingressi e uscite** | Lettore, interfaccia audio o loopback di sistema. WASAPI condiviso o esclusivo. Elabora&shy;zione a 48 kHz in virgola mobile, sovra&shy;campio&shy;namento fino a 384 kHz / 32 bit su dispositivi compatibili. |
+| **Ingressi e uscite** | Usa i dispositivi predefiniti o fino a quattro coppie in ingresso e quattro in uscita. Per lo streaming aggiungi l’uscita del cavo virtuale e scegli la registrazione come microfono. Vengono controllati duplicati e loop. WASAPI · 32–384 kHz |
 | **Export** | WAV PCM a 24 bit, WAV float a 32 bit, FLAC a 24 bit, ALAC, MP3 320 kbps, AAC 256 kbps o Opus 192 kbps. Il file originale resta intatto. |
 
 [Mixer](images/mixer-it.png) · [EQ dinamico](images/dynamic-eq.png) · [Piano di regolazione](images/plan.png) · [Microfoni](images/vocals-it.png)
@@ -96,10 +104,14 @@ Scegli il microfono per i comandi o scrivi la richiesta. Il piano mostra la dest
 
 Windows 10 / 11 x64, .NET Framework 4.8 e Microsoft Visual C++ x64. Il programma di installazione segue la lingua di Windows e usa l’inglese se non è supportata.
 
-Nella versione 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.14, 1.1.15 o 1.1.16, seleziona **Aggiorna → Scaricare** e decidi quando installare l’aggiornamento dopo la verifica. Con la versione 1.1.9 o precedente, chiudi l’app ed esegui il programma di installazione completo `20xinaudio_setup_Windows_1.1.17.exe`. Il programma installato mantiene il nome `20xinaudio.exe`. Per la versione portatile, estrai tutto lo ZIP.
+20xinaudio 1.1.18 include il nuovo programma di aggiornamento e il modello vocale avanzato. Dalla 1.1.10 alla 1.1.17, usa il programma di installazione o estrai l’intero ZIP di aggiornamento fuori dalla cartella dell’app. Chiudi l’app, esegui updata/update.exe dalla cartella estratta e scegli il file 20xinaudio.exe installato. Impostazioni e playlist restano invariate. Fino alla 1.1.9 usa il programma di installazione completo.
 
-Il programma di installazione non ha firma Windows Authenticode. Confronta il valore SHA-256 con [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.17/SHA256SUMS.txt). Il controllo degli aggiornamenti e il caricamento dei banner usano Internet. Statistiche e segnalazioni di errori sono facoltative.
+20xinaudio_setup_Windows_1.1.18.exe · [ZIP · 1.1.10–1.1.17 → 1.1.18](https://www.20xin.com/down/20xinaudio_1.1.18_update.zip)
+
+Il programma di installazione non ha firma Windows Authenticode. Confronta il valore SHA-256 con [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.18/SHA256SUMS.txt). Il controllo degli aggiornamenti e il caricamento dei banner usano Internet. Statistiche e segnalazioni di errori sono facoltative.
+
+L’invio di uso ed errori è facoltativo. Disattiva il conteggio annunci in Diagnostica. Per gli IP serve un consenso distinto. Le frasi approvate restano 90 giorni senza audio.
 
 </details>
 
-[Runtime](https://learn.microsoft.com/it-it/cpp/windows/latest-supported-vc-redist) · [Privacy](PRIVACY.md) · [Licenze](LICENSES.md) · [Segnala un problema](https://github.com/20xin/20xin/issues) · [Sostieni](https://www.2j8.com/it/support/)
+[Runtime](https://learn.microsoft.com/it-it/cpp/windows/latest-supported-vc-redist) · [Privacy](PRIVACY.md) · [Licenze](LICENSES.md) · [Segnala un problema](https://github.com/20xin/20xin/issues) · [Sostieni](https://www.20xin.com/it/support/)

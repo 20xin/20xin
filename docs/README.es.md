@@ -8,13 +8,21 @@
 
 **EQ dinámica de 24 bandas · 5 retardos independientes · 29 canales de mezcla · 80 presets de efectos**
 
-Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_setup_Windows_1.1.17.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.1.17/20xinaudio_1.1.17_Windows_x64.zip) · [Versiones](https://github.com/20xin/20xin/releases/latest) · [Web oficial](https://www.2j8.com/es/)
+Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_setup_Windows_1.1.18.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_1.1.18_Windows_x64.zip) · [Versiones](https://github.com/20xin/20xin/releases/latest) · [Web oficial](https://www.20xin.com/es/)
 
-## 1.1.17 · Piano en dos registros e inicio más rápido
+## 1.1.18 · Reproducción adaptada a tu equipo
 
-En la partitura completa, elige Piano a la izquierda de la notación numérica. Las dos líneas comparten el pulso y las notas simultáneas se apilan. La partitura se actualiza tras iniciar el audio y utiliza las partes separadas. Los registros se estiman por altura, sin distinguir qué mano toca. Pueden faltar notas en arpegios rápidos y mezclas densas.
+Abre Calidad de audio en Monitor. El modo compartido sigue a Windows. El exclusivo automático prioriza la frecuencia original y la mejor resolución disponible. Baja el amplificador antes de comparar a igual volumen.
 
-La música y los efectos de bus se inician primero. La separación y la transcripción siguen en segundo plano. Con solo o silencio se espera a la separación. Ajusta instrumentos y grupos por nombre, como «Baja todas las cuerdas». Se refuerza la amplitud vertical.
+Guarda filtros, armónicos H2 y H3, margen, balance y polaridad por dispositivo. Los armónicos vienen desactivados. Solo afectan a la escucha. Usa el panel del fabricante para el DAC interno.
+
+[Calidad de audio](images/dac-es.png) · [Estilo de interfaz](images/styles-es.png) · [Primeros pasos](images/guide-es.png)
+
+Elige las salidas predeterminadas o hasta cuatro pares de entrada y cuatro de salida. Para transmitir, añade la salida del cable virtual y usa su extremo de grabación como micrófono. Se comprueban duplicados y bucles.
+
+Usa dispositivos predeterminados o varias entradas y salidas con control de bucles. En UI hay seis estilos y una guía.
+
+Actualiza la herramienta 1.1.18 con el instalador o el ZIP sin conexión. Admite archivos grandes, reanudación y verificación.
 
 ### Repite los compases que quieras practicar
 
@@ -28,18 +36,18 @@ La música empieza primero. El equipo calcula el ritmo, los acordes y la melodí
 
 **60%–200%** · Pulsa la partitura para ampliarla. Usa la rueda o +/− para el zoom, haz clic en un tiempo para saltar y pulsa Esc para volver.
 
-Reduce la velocidad de un solo de guitarra a 0,7× para distinguir las notas y vuelve poco a poco a la velocidad original. El deslizador va de **0,3× a 3,0×** en pasos de **0,1×** sin alterar el tono.
+Busca por título, archivo o iniciales pinyin con Ctrl+F. Arrastra la barra de la lista. Abajo, elige de 0,3× a 3,0× o salta en la onda.
 
-- **Reproducción inversa y entrada gradual.** Alterna entre el sentido normal y el inverso. Cada vez que pulsas reproducir o reanudar, el volumen sube hasta el nivel elegido en un segundo.
+- Modelo vocal opcional en la partitura completa. Consulta tono y corrección al cantar. Pistas en orden fijo, búsqueda y navegación por la forma de onda inferior.
 - Cada pulso tiene una casilla. Si un acorde dura cuatro pulsos, aparece cuatro veces. El rojo marca el pulso actual, la línea indica su avance y el verde señala el próximo cambio. La cuenta atrás en segundos se ajusta a la velocidad y al sentido de reproducción.
 - El reproductor estima los BPM, el compás, la tonalidad y los acordes en tu equipo. Pulsa el compás antes de la tonalidad para reagrupar los pulsos o marcar el inicio del compás. La corrección se aplica solo a esta pista durante la sesión. El tempo libre y los arreglos complejos pueden afectar a la precisión. Los silencios y pulsos inciertos quedan en blanco.
 - **Avisos de actualización.** Al iniciar la aplicación se buscan actualizaciones. Si hay una versión nueva, tú decides cuándo instalarla. La primera vez que la abras tras actualizar verás las novedades en el idioma de la interfaz. Hay 11 idiomas disponibles. Vuelve a consultarlas en **Actualizar → Novedades**. Las notas de la versión tienen menos espacio entre párrafos y se adaptan al texto.
 
 ![Melodía en notación numérica, acordes y forma de onda en el reproductor](images/player-es.png)
 
-![Lee ambos registros a la vez](images/score-es.png)
+![Ver partitura](images/score-es.png)
 
-El nuevo modelo usa partes aisladas y ataques. La voz se divide en ocho posiciones por pulso. Las mezclas densas pueden dar errores.
+En la partitura completa, elige Grabación solista para un instrumento, o la melodía y las partes para conjuntos. Incluye el modelo vocal. Las canciones se analizan en tu equipo. La melodía en conjuntos densos, los silencios y los deslizamientos rápidos pueden fallar. Compara la partitura con la grabación al practicar.
 
 ## Ajuste de auriculares y altavoces
 
@@ -58,7 +66,7 @@ Guarda una escena por equipo. Copia A en B y compara el mismo fragmento a una so
 
 **29 cadenas independientes** para 24 canales de música, 2 micrófonos, un bus de acompañamiento, un bus vocal y el máster. La separación estima hasta 24 pistas a partir de un archivo estéreo. Escucha cada pista en solo, comprueba las filtraciones, asigna funciones y bloquea los canales que quieras excluir de la mezcla automática.
 
-Prueba «Sube un poco las guitarras», «Acerca el violín» o «Baja todas las cuerdas». Las pistas bloqueadas conservan sus ajustes. Los filtros de elevación independientes conservan los graves. La sensación de altura varía según la persona y los auriculares.
+Observa tono, desviación y corrección al cantar. Las pistas mantienen su orden. Ajusta cada instrumento, canal o la imagen global. El archivo de revisión recupera solo valores aplicados.
 
 HTDemucs separa voz, batería, bajo, guitarra, piano y otros sonidos. YAMNet y las características del audio permiten afinar la separación. Hay hasta 24 canales. Los sonidos dudosos quedan en Otros.
 
@@ -78,7 +86,7 @@ HTDemucs separa voz, batería, bajo, guitarra, piano y otros sonidos. YAMNet y l
 | **Dos micros** | 16 timbres vocales. Corrección indepen&shy;diente 0–100 %, trans&shy;posición ±5 semitonos, ajuste fino ±50 cents. La voz atenúa una banda concreta del acompa&shy;ñamiento. |
 | **Limitador** | Techo de −18 a 0 dB, recupe&shy;ración 10–1.000 ms. |
 | **Mezcla auto** | 26 estilos y 80 presets de efectos. Cambiar de estilo sustituye la mezcla automática anterior y conserva los ajustes manuales. |
-| **Entrada y salida** | Reproductor, interfaz de audio o retorno del sistema. WASAPI compartido o exclusivo. Procesa&shy;miento en coma flotante a 48 kHz, sobre&shy;muestreo opcional hasta 384 kHz / 32 bits en equipos compatibles. |
+| **Entrada y salida** | Elige las salidas predeterminadas o hasta cuatro pares de entrada y cuatro de salida. Para transmitir, añade la salida del cable virtual y usa su extremo de grabación como micrófono. Se comprueban duplicados y bucles. WASAPI · 32–384 kHz |
 | **Exportar** | WAV PCM de 24 bits, WAV flotante de 32 bits, FLAC de 24 bits, ALAC, MP3 320 kbps, AAC 256 kbps u Opus 192 kbps. Conserva el original. |
 
 [Mezclador](images/mixer-es.png) · [EQ dinámica](images/dynamic-eq.png) · [Plan de ajustes](images/plan.png) · [Micrófonos](images/vocals-es.png)
@@ -96,10 +104,14 @@ Selecciona un micrófono de comandos o escribe tu petición. El plan muestra el 
 
 Windows 10 / 11 x64, .NET Framework 4.8 y Microsoft Visual C++ x64. El instalador usa el idioma de Windows o el inglés si no está disponible.
 
-En la versión 1.1.10, 1.1.11, 1.1.12, 1.1.13, 1.1.14, 1.1.15 o 1.1.16, elige **Actualizar → Descargar** y decide cuándo instalar tras la verificación. Si usas 1.1.9 o una versión anterior, cierra la aplicación y ejecuta el instalador completo `20xinaudio_setup_Windows_1.1.17.exe`. El programa instalado conserva el nombre `20xinaudio.exe`. Para la versión portátil, extrae todo el ZIP.
+20xinaudio 1.1.18 incluye el nuevo actualizador y el modelo vocal mejorado. Para 1.1.10 a 1.1.17, usa el instalador o extrae todo el ZIP de actualización fuera de la carpeta de la aplicación. Cierra el programa, ejecuta updata/update.exe desde la carpeta extraída y selecciona el 20xinaudio.exe instalado. Se conservan ajustes y listas. Para 1.1.9 o anteriores usa el instalador completo.
 
-El instalador no tiene firma Windows Authenticode. Compara el SHA-256 con [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.17/SHA256SUMS.txt). La aplicación consulta actualizaciones y anuncios en línea. Las estadísticas y los informes de fallos son opcionales.
+20xinaudio_setup_Windows_1.1.18.exe · [ZIP · 1.1.10–1.1.17 → 1.1.18](https://www.20xin.com/down/20xinaudio_1.1.18_update.zip)
+
+El instalador no tiene firma Windows Authenticode. Compara el SHA-256 con [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.18/SHA256SUMS.txt). La aplicación consulta actualizaciones y anuncios en línea. Las estadísticas y los informes de fallos son opcionales.
+
+El uso y los fallos se comparten a voluntad. Desactiva el recuento de anuncios en Diagnóstico. Contar IP requiere permiso aparte. Cada frase se confirma y se guarda 90 días sin audio.
 
 </details>
 
-[Entorno de ejecución](https://learn.microsoft.com/es-es/cpp/windows/latest-supported-vc-redist) · [Privacidad](PRIVACY.md) · [Licencias](LICENSES.md) · [Informar de un error](https://github.com/20xin/20xin/issues) · [Apoyar](https://www.2j8.com/es/support/)
+[Entorno de ejecución](https://learn.microsoft.com/es-es/cpp/windows/latest-supported-vc-redist) · [Privacidad](PRIVACY.md) · [Licencias](LICENSES.md) · [Informar de un error](https://github.com/20xin/20xin/issues) · [Apoyar](https://www.20xin.com/es/support/)
