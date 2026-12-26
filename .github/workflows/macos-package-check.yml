@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Run on both hosted Macs"
+        description: "Select a test"
         type: choice
-        options: [environment, verify]
+        options: [environment, decoder, verify]
         default: environment
         required: true
       image:
@@ -30,8 +30,143 @@ on:
 
 permissions: {}
 jobs:
+  decoder:
+    if: github.repository == '20xin/20xin' && github.ref == 'refs/heads/main' && github.actor == github.repository_owner && inputs.mode == 'decoder'
+    # Only pinned, public third-party audio sources. No application files or GitHub credentials.
+    permissions: {}
+    runs-on: ${{ inputs.image == '15' && 'macos-15-intel' || 'macos-26-intel' }}
+    timeout-minutes: 45
+    steps:
+      - name: Verify open-source decoder builds for both targets
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > rebuild.sh <<'END_SCRIPT'
+          #!/bin/bash
+          # Rebuild the standalone audio-only helper from verified open source tarballs.
+          # Requires Xcode tools, CMake, pkg-config and Python 3. No checkout or credentials.
+          set -euo pipefail
+          arch=$1
+          case "$arch" in
+            arm64) target=aarch64 ;;
+            x86_64) target=x86_64 ;;
+            *) exit 2 ;;
+          esac
+          work=$(pwd)
+          export MACOSX_DEPLOYMENT_TARGET=12.0
+          export SDKROOT="$(xcrun --sdk macosx --show-sdk-path)"
+          export LC_ALL=C
+          export ZERO_AR_DATE=1
+          export SOURCE_DATE_EPOCH=1797897600
+          mkdir -p "$work/result" "$work/src" "$work/build-$arch"
+          source_dir="$work/src"
+          prefix="$work/build-$arch/prefix"
+          fetch() {
+            local file=$1 hash=$2 url=$3
+            if [[ ! -f "$source_dir/$file" ]]; then
+              curl -fLsS --connect-timeout 30 --max-time 180 --retry 3 --proto '=https' --proto-redir '=https' "$url" -o "$source_dir/$file"
+            fi
+            echo "$hash  $source_dir/$file" | shasum -a 256 -c -
+            mkdir -p "$work/build-$arch/$4"
+            tar -xf "$source_dir/$file" --strip-components=1 -C "$work/build-$arch/$4"
+          }
+          fetch ffmpeg.tar.gz b16bb2c2a0affb8d50051d928d151b2879312e13a81f8fa3943b48fffdfcc56c https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/fc652537fd46691a7f29c9dcd2de4aaca45cec6f ffmpeg
+          fetch lame.tar.gz ddfe36cab873794038ae2c1210557ad34857a4b6bdc515785d1da9e175b1da1e https://deb.debian.org/debian/pool/main/l/lame/lame_3.100.orig.tar.gz lame
+          fetch opus.tar.gz 65c1d2f78b9f2fb20082c38cbe47c951ad5839345876e46941612ee87f9a7ce1 https://downloads.xiph.org/releases/opus/opus-1.5.2.tar.gz opus
+          fetch soxr.tar.xz b111c15fdc8c029989330ff559184198c161100a59312f5dc19ddeb9b5a15889 https://deb.debian.org/debian/pool/main/libs/libsoxr/libsoxr_0.1.3.orig.tar.xz soxr
+          cd "$work/build-$arch"
+          jobs=$(sysctl -n hw.ncpu)
+          if [[ $jobs -gt 6 ]]; then jobs=6; fi
+          env_arch="-arch $arch -mmacosx-version-min=12.0"
+          export CC="$(xcrun --find clang)" CXX="$(xcrun --find clang++)"
+          export CFLAGS="-O3 $env_arch -fno-strict-aliasing -ffile-prefix-map=$work=."
+          export CXXFLAGS="$CFLAGS" LDFLAGS="$env_arch -L$prefix/lib" CPPFLAGS="-I$prefix/include"
+          export PKG_CONFIG_LIBDIR="$prefix/lib/pkgconfig" PKG_CONFIG_PATH="$prefix/lib/pkgconfig"
+          mkdir -p "$prefix"
+          echo "Testing audio libraries for $arch"
+          (
+            cd lame
+            CFLAGS="$CFLAGS -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types" ./configure --prefix="$prefix" --host="$target-apple-darwin" --disable-shared --enable-static --disable-frontend --disable-decoder --disable-nasm --disable-gtktest
+            make -j"$jobs"
+            make install
+          ) > lame.log 2>&1 || { tail -45 lame.log; exit 1; }
+          (
+            cd opus
+            ./configure --prefix="$prefix" --host="$target-apple-darwin" --enable-static --disable-shared --disable-extra-programs --disable-doc --disable-asm
+            make -j"$jobs"
+            make install
+          ) > opus.log 2>&1 || { tail -45 opus.log; exit 1; }
+          (
+            cmake -S soxr -B soxr-out -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX="$prefix" \
+              -DCMAKE_SYSTEM_NAME=Darwin -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
+              -DCMAKE_OSX_ARCHITECTURES="$arch" -DCMAKE_OSX_DEPLOYMENT_TARGET=12.0 \
+              -DBUILD_SHARED_LIBS=OFF -DBUILD_TESTS=OFF -DBUILD_EXAMPLES=OFF \
+              -DWITH_OPENMP=OFF -DWITH_LSR_BINDINGS=OFF -DWITH_CR64=ON -DWITH_CR32=ON \
+              -DWITH_CR32S=OFF -DWITH_CR64S=OFF -DWITH_DEV_TRACE=OFF
+            cmake --build soxr-out --parallel "$jobs"
+            cmake --install soxr-out
+          ) > soxr.log 2>&1 || { tail -45 soxr.log; exit 1; }
+          for lib in libmp3lame libopus libsoxr; do lipo -verify_arch "$arch" "$prefix/lib/$lib.a"; done
+          cd ffmpeg
+          decoders=$(python3 - <<'PY'
+          from pathlib import Path
+          import re
+          s=Path("libavcodec/allcodecs.c").read_text().split("/* audio codecs */")[1].split("/* subtitles */")[0]
+          names=sorted(set(re.findall(r'\bff_([a-z0-9_]+)_decoder;',s)))
+          assert len(names)>100 and "flac" in names
+          print(",".join(names))
+          PY
+          )
+          opts=()
+          if [[ "$arch" == "x86_64" ]]; then
+            if command -v nasm >/dev/null; then opts+=(--x86asmexe=nasm); else opts+=(--disable-x86asm); fi
+          else
+            opts+=(--enable-neon)
+          fi
+          echo "Testing the FFmpeg audio CLI for $arch"
+          ./configure --arch="$target" --target-os=darwin --enable-cross-compile \
+            --cc="$CC" --cxx="$CXX" --sysroot="$SDKROOT" --pkg-config=pkg-config --pkg-config-flags=--static \
+            --extra-cflags="$CFLAGS $CPPFLAGS" --extra-ldflags="$LDFLAGS" --extra-asflags="$env_arch" \
+            --disable-debug --disable-doc --disable-ffplay --disable-ffprobe --disable-avdevice --disable-network \
+            --disable-autodetect --disable-everything --disable-shared --enable-static --enable-pthreads --enable-zlib \
+            --enable-ffmpeg --enable-protocol=file,pipe --enable-libsoxr --enable-libmp3lame --enable-libopus \
+            --enable-decoder="$decoders" --enable-parser=aac,aac_latm,ac3,adx,amr,cook,dca,dolby_e,flac,g723_1,g729,gsm,mlp,mpegaudio,opus,sbc,sipr,tak,vorbis,xma \
+            --enable-demuxer=wav,w64,flac,aiff,caf,au,mp3,aac,mov,ogg,asf,ape,mpc,mpc8,wv,tta,tak,dsf,iff,matroska,ac3,eac3,dts,dtshd,truehd,mlp,amr,amrnb,amrwb,rm,pcm_f32le \
+            --enable-encoder=pcm_s16le,pcm_s24le,pcm_f32le,flac,libmp3lame,aac,libopus,alac \
+            --enable-muxer=null,wav,pcm_f32le,flac,mp3,ipod,opus \
+            --enable-bsf=aac_adtstoasc --enable-filter=aresample,areverse,atrim,asetpts,anull,aformat,asplit,volume,pan \
+            "${opts[@]}" > configure.log 2>&1 || { tail -30 configure.log; tail -30 ffbuild/config.log; exit 1; }
+          for feature in LIBSOXR LIBMP3LAME LIBOPUS; do grep -q "^#define CONFIG_$feature 1" config.h; done
+          for feature in AREVERSE_FILTER ARESAMPLE_FILTER LIBMP3LAME_ENCODER LIBOPUS_ENCODER AAC_ENCODER ALAC_ENCODER FLAC_ENCODER PCM_F32LE_MUXER PCM_F32LE_DEMUXER IPOD_MUXER OPUS_MUXER; do
+            grep -q "^#define CONFIG_$feature 1" config_components.h || { echo "Missing $feature"; exit 1; }
+          done
+          make -j"$jobs" ffmpeg > build.log 2>&1 || { tail -55 build.log; exit 1; }
+          lipo -verify_arch "$arch" ffmpeg
+          otool -L ffmpeg
+          if otool -L ffmpeg | tail -n+2 | grep -Ev '^[[:space:]]+(/usr/lib/|/System/Library/)'; then exit 1; fi
+          if [[ "$(uname -m)" == "$arch" ]]; then
+            ./ffmpeg -version | head -n2
+            dd if=/dev/zero bs=8 count=4800 2>/dev/null | ./ffmpeg -v error -f f32le -ar 48000 -ac 2 -i pipe:0 -af "aresample=96000:resampler=soxr:precision=33:cheby=1:cutoff=0.97:tsf=dblp" -f f32le -c:a pcm_f32le pipe:1 > out.raw
+            test "$(wc -c < out.raw)" -eq 76800
+          fi
+          cp ffmpeg "$work/result/ffmpeg-$arch"
+          shasum -a 256 "$work/result/ffmpeg-$arch"
+          END_SCRIPT
+          bash -n rebuild.sh
+          bash rebuild.sh x86_64
+          bash rebuild.sh arm64
+      - name: Retain the two open-source test executables for local package verification
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ffmpeg-macos-test
+          path: |
+            ${{ runner.temp }}/result/ffmpeg-x86_64
+            ${{ runner.temp }}/result/ffmpeg-arm64
+          retention-days: 2
+          if-no-files-found: error
   desktop:
-    if: github.repository == '20xin/20xin' && github.ref == 'refs/heads/main' && github.actor == github.repository_owner
+    if: github.repository == '20xin/20xin' && github.ref == 'refs/heads/main' && github.actor == github.repository_owner && inputs.mode != 'decoder'
     # Only collaborators with push access can read unpublished release assets.
     # Authentication is scoped to the download step. No checkout, writes or uploads.
     permissions:
