@@ -107,7 +107,7 @@ jobs:
             cmake --build soxr-out --parallel "$jobs"
             cmake --install soxr-out
           ) > soxr.log 2>&1 || { tail -45 soxr.log; exit 1; }
-          for lib in libmp3lame libopus libsoxr; do lipo -verify_arch "$arch" "$prefix/lib/$lib.a"; done
+          for lib in libmp3lame libopus libsoxr; do lipo "$prefix/lib/$lib.a" -verify_arch "$arch"; done
           cd ffmpeg
           decoders=$(python3 - <<'PY'
           from pathlib import Path
@@ -142,11 +142,12 @@ jobs:
             grep -q "^#define CONFIG_$feature 1" config_components.h || { echo "Missing $feature"; exit 1; }
           done
           make -j"$jobs" ffmpeg > build.log 2>&1 || { tail -55 build.log; exit 1; }
-          lipo -verify_arch "$arch" ffmpeg
+          lipo ffmpeg -verify_arch "$arch"
           otool -L ffmpeg
           if otool -L ffmpeg | tail -n+2 | grep -Ev '^[[:space:]]+(/usr/lib/|/System/Library/)'; then exit 1; fi
           if [[ "$(uname -m)" == "$arch" ]]; then
-            ./ffmpeg -version | head -n2
+            ./ffmpeg -version > version.log
+            head -n2 version.log
             dd if=/dev/zero bs=8 count=4800 2>/dev/null | ./ffmpeg -v error -f f32le -ar 48000 -ac 2 -i pipe:0 -af "aresample=96000:resampler=soxr:precision=33:cheby=1:cutoff=0.97:tsf=dblp" -f f32le -c:a pcm_f32le pipe:1 > out.raw
             test "$(wc -c < out.raw)" -eq 76800
           fi
@@ -254,7 +255,7 @@ jobs:
           test -x "$exe"
           version=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$app/Contents/Info.plist")
           test "$version" = "$(cat requested-version)"
-          lipo -verify_arch "$MACHINE" "$exe"
+          lipo "$exe" -verify_arch "$MACHINE"
           codesign --verify --deep --strict --verbose=2 "$app"
           echo "Version $version / application signature checked" >> "$GITHUB_STEP_SUMMARY"
           echo "Ad hoc test build. Apple notarization is not covered by this check." >> "$GITHUB_STEP_SUMMARY"
