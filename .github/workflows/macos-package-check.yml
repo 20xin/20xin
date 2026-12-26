@@ -127,7 +127,7 @@ jobs:
           echo "Testing the FFmpeg audio CLI for $arch"
           ./configure --arch="$target" --target-os=darwin --enable-cross-compile \
             --cc="$CC" --cxx="$CXX" --sysroot="$SDKROOT" --pkg-config=pkg-config --pkg-config-flags=--static \
-            --extra-cflags="$CFLAGS $CPPFLAGS" --extra-ldflags="$LDFLAGS" --extra-asflags="$env_arch" \
+            --extra-cflags="$CFLAGS $CPPFLAGS" --extra-ldflags="$LDFLAGS" \
             --disable-debug --disable-doc --disable-ffplay --disable-ffprobe --disable-avdevice --disable-network \
             --disable-autodetect --disable-everything --disable-shared --enable-static --enable-pthreads --enable-zlib \
             --enable-ffmpeg --enable-protocol=file,pipe --enable-libsoxr --enable-libmp3lame --enable-libopus \
