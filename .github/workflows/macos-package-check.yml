@@ -1,5 +1,5 @@
 name: macOS package checks
-run-name: "macOS • ${{ inputs.mode }}"
+run-name: "macOS ${{ inputs.image }} • ${{ inputs.mode }}"
 on:
   workflow_dispatch:
     inputs:
@@ -8,6 +8,12 @@ on:
         type: choice
         options: [environment, verify]
         default: environment
+        required: true
+      image:
+        description: "Hosted macOS release"
+        type: choice
+        options: ['26', '15']
+        default: '26'
         required: true
       draft:
         description: "Release draft ID"
@@ -35,9 +41,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - runner: macos-15
+          - runner: ${{ inputs.image == '15' && 'macos-15' || 'macos-26' }}
             machine: arm64
-          - runner: macos-15-intel
+          - runner: ${{ inputs.image == '15' && 'macos-15-intel' || 'macos-26-intel' }}
             machine: x86_64
     runs-on: ${{ matrix.runner }}
     env:
