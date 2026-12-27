@@ -2,27 +2,139 @@
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Русский](README.ru.md)
 
-**Better sound from budget headphones and speakers**
+**HIFI upsampling, 4× smoothing and 28 classic tube amp models. Switch between A and B while the same track plays.**
 
-20xinaudio is a free Windows music player and real-time mixer. Adjust the sound of your headphones, desktop speakers or hi-fi system. Reduce bass boom, bring out vocals, soften harsh treble and improve stereo focus. Mixing engineers can isolate vocals and instruments from a stereo mix, process each stem independently and export a new master.
+Windows 10 / 11 x64 · [Download EXE](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_setup_Windows_1.2.3.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_Windows_x64.zip) · [Releases](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.20xin.com/en/)
+
+[Intel macOS 13.4+ · Mac trial without Apple notarization](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_macOS_x86_64.zip) · [HIFI](https://www.20xin.com/en/#hifi) · [SHA-256](https://github.com/20xin/20xin/releases/download/v1.2.3/SHA256SUMS.txt)
+
+This build has an ad hoc signature. It has not been notarized by Apple. macOS may block the first launch. Compare the SHA-256 with our website. If blocked, keep the message and stop. Leave system protections enabled.
+
+## 1.2.3 · One familiar passage, two ways to hear it
+
+### HIFI upsampling · SoXR
+
+Select HIFI in Routing and play a local track at 1.0×. Start with filters, harmonics and gain compensation off. Match levels when comparing. The player skips resampling when the source and output rates match. Windows offers shared and exclusive output. Mac uses shared Core Audio. If your device supports it, you can upsample to 384 kHz. Upsampling cannot restore detail missing from a recording.
+
+Auto selects a supported rate and bit depth up to 384 kHz. At normal speed, matching rates skip conversion. Upsampling uses high-precision SoXR. Auto chooses a high rate, preferring 24 bits or more, and enables smooth sampling. It keeps monitor gain, mute and the system default device intact.
+
+![HIFI upsampling](images/hifi-en.webp)
+
+### Smooth sampling   4×
+
+Three points are estimated between each pair of samples. The waveform is reconstructed at 4× density, then band-limited for the selected output rate.
+
+![Smooth sampling](images/interpolate-en.webp)
+
+### Tube simulation · Classic amps
+
+Choose from 79 tube entries for the preamp, driver, power and rectifier stages. Bypass any stage or turn off tubes to hear the unprocessed path.
+
+NHA-300B　·　JJ 6SN7 → JJ 6SL7 → Western Electric 300B
+
+All 28 amps have individual bass, midrange and treble responses. Enhanced sound is on by default. Toggle it during playback. Each output remembers the setting. Drive stays at 100% with true-peak protection. Enhanced sound emphasizes tonal differences. Models use selected measurements, specifications and estimates. They approximate the hardware.
+
+![Classic amps](images/ampmodels-en.webp)
+
+[Tube simulation](images/tube-en.webp) · [Shape the tone on your terms](images/hifi-en.webp)
+
+### A/B comparison
+
+Compare HIFI too. A and B each save inputs, outputs, mics, volume and sound quality. Copy duplicates the current setup. Device or format changes resume playback in place. Master mute stays global.
+
+Set up A and copy it to B. Match the volume, change a filter or amp and switch as you listen. Device or format changes pause briefly and resume in place.
+
+![A/B](images/ab123-en.webp)
+
+### macOS · Intel · Mac trial without Apple notarization
+
+[Intel macOS 13.4+ · Mac trial without Apple notarization](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_macOS_x86_64.zip)
+
+This build has an ad hoc signature. It has not been notarized by Apple. macOS may block the first launch. Compare the SHA-256 with our website. If blocked, keep the message and stop. Leave system protections enabled.
+
+Unzip the archive and drag the entire 20xinaudio.app into Applications. Turn down the volume, add a local song, choose your output and left and right channels under Routing, then start playback.
+
+Singing and voice control require microphone permission. The Mac trial uses shared Core Audio. For streaming, capture the app’s audio or use an existing loopback device. The Windows cable driver is not installed on Mac. Settings stay on this Mac. Download updates for your chip from our website.
+
+![macOS · Core Audio](images/mac123-en.webp)
+
+### Vocals · Follow lead
+
+Each mic can follow the original lead or use nearby notes in the scale. The two microphones have separate tone and effects controls. Follow lead locks the correction amount and restores the manual value when turned off. Natural corrections glide, hard tuning snaps. More opens the selected mic’s mixer. Follow the lead or bypass effects per mic. Adjust lead removal, reverb and echo directly.
+
+### Windows · Go live with the 20xin cable
+
+Windows setup and updates include a Microsoft-signed audio driver. In Stream send, connect 20xin output. Select 20xin input as the microphone in your streaming app. Keep your usual default device and leave the return out of Music input. Stop playback before switching devices. Use headphones, turn off duplicate monitoring and run the feedback check.
+
+Review the driver prompt if Windows requests permission. A portable edition is also available.
+
+<details>
+<summary><strong>1.2.3 · HIFI / Bug fixes / Player and routing</strong></summary>
+
+### HIFI
+
+- **A/B comparison**　Compare HIFI too. A and B each save inputs, outputs, mics, volume and sound quality. Copy duplicates the current setup. Device or format changes resume playback in place. Master mute stays global.
+- **HIFI mode**　Select HIFI in Routing to bypass mixing, separation and mic effects. Use 1.0×, lower the amplifier first, and compare at matched levels.
+- **HIFI · Rate and depth**　Auto selects a supported rate and bit depth up to 384 kHz. At normal speed, matching rates skip conversion. Upsampling uses high-precision SoXR.
+- **Auto optimize**　Auto chooses a high rate, preferring 24 bits or more, and enables smooth sampling. It keeps monitor gain, mute and the system default device intact.
+- **HIFI · 4× smoothing**　Three intermediate samples per interval reconstruct the signal at 4× density. Band limiting precedes output at the selected rate.
+- **Output format**　4× is internal density. A 48 kHz output can use 192 kHz reconstruction. Bit depth sets quantization precision. Upsampling cannot restore missing detail.
+- **Device & format**　Shared output follows the system mixer. Exclusive auto prefers the source rate. Manual lets you select a supported rate and bit depth.
+
+### Filters & harmonics
+
+- **HIFI · Live controls**　Change digital filters, H2 and H3 during playback. Single-source local HIFI processes them on the decoder thread and crossfades changes without repeatedly reopening the device.
+- **Digital filter**　Choose from eight filters including linear phase, minimum phase and an 18 Hz high-pass. Tap the question mark to compare responses and see the cutoff at the current rate.
+- **Filter reference**　Source mode keeps the cutoff tied to the recording after upsampling. Output mode follows the device rate. The 18 Hz high-pass stays fixed. Both are bypassed when filtering is off.
+- **H2 / H3**　H2 and H3 add −35, −30 and −25 dBc. Closer to 0 is stronger. Values refer to a full-scale tone. Actual harmonics depend on the music level.
+- **Harmonic mode**　All 28 amps have individual bass, midrange and treble responses. Enhanced sound is on by default. Toggle it during playback. Each output remembers the setting. Drive stays at 100% with true-peak protection.
+- **Auto dither**　When reducing to 16- or 24-bit integers, low-level triangular noise disperses quantization distortion. Exact samples, silence and increased bit depth need no added noise.
+- **Headroom**　Reduce both channels together to leave headroom for peaks from filters and harmonics. Try −1 dB first.
+
+### Bug fixes
+
+- **Mute all**　Fixed a device interruption leaving the player muted after restart. Only a manual click turns on master mute. F12 and feedback protection stop playback without changing that switch.
+- **Monitor output**　If a device drops out or reading stalls on a single local route, the player tries once to resume on the same device at the saved position. A changed device or failed retry stops playback.
+- **Repeat one**　Fixed repeat stopping at the end of a song with Quality open. Single-route HIFI repeat reuses the stream at normal speed. Quick Stop now updates the status immediately.
+- **Playback buffer**　Fixed a possible wait with large buffers at 384 kHz. Switching back to shared clears incompatible overrides. If a new format is rejected, the previous format is tried once.
+- **Filters & harmonics**　Harmonic levels now reserve peak headroom. Change the rate and bit depth together, then resume without repeated stops.
+- **Presets**　Legacy presets no longer parse format labels as integers. A/B comparison and previous settings are preserved. Voice control better distinguishes the whole mix from a selected track.
+- **Feedback**　Feedback errors identify the step and code. Drafts stay local. Retrying unchanged text uses the same request ID to prevent duplicates.
+
+### Stereo and AI stems
+
+- **Stereo**　Added device profiles, exclusive format matching, peak protection and optional harmonics. Improved dynamics for stereo, AI separation and normal-speed playback.
+- **AI separation**　Mix at 48 kHz in floating point with peak protection and fixed track order. Separate vocal and instrument transcription merges vibrato and keeps solo rests.
+- **Mixer**　Lead vocals, harmonies and instruments are analyzed separately. Solo rests are preserved. Guitar uses a single staff, keyboards can use a grand staff and chord tones can sustain independently.
+- **Lead instrument**　Vocal scores consolidate vibrato. An initial full score appears before refinement by part. Fast passages have fewer spurious notes. Both automatic melody and lead instrument preserve solo rests.
+- **Anti-clip**　True-peak protection estimates peaks between samples and reduces both channels together near overload. It also affects exports.
+
+### Vocals
+
+- **Pitch correction**　Each mic can follow the original lead or use nearby notes in the scale. The two microphones have separate tone and effects controls.
+- **Follow lead**　Follow lead locks the correction amount and restores the manual value when turned off. Natural corrections glide, hard tuning snaps. More opens the selected mic’s mixer.
+- **Bypass effects**　Follow the lead or bypass effects per mic. Adjust lead removal, reverb and echo directly.
+- **Stream send**　Setup and updates include a Microsoft-signed audio driver. The endpoints 20xin output and 20xin input appear when you enable the cable.
+- **20xin input**　Apply and start playback. Choose 20xin input as the streaming app’s microphone. Disable duplicate monitoring.
+- **Feedback check**　Stream send matches recording returns and blocks invalid connections. This update added feedback checks and simplified routing and themes.
+
+### Player and routing
+
+- **Add folder**　Adding or dropping a folder includes songs from every subfolder. Paths distinguish identical names. Press F5 to add new tracks while retaining the current order.
+- **Routing**　Use system defaults for music input and monitor output. Multiple routes include duplicate and loop detection. A first-run guide explains connections.
+- **Audio quality**　Auto dither defaults to off. Apply rate and depth together and resume after a brief pause. Open the illustrated settings from Monitor or Monitor output.
+- **Playlist**　Added playlist search, initials, waveform seeking, speed selection and a Lunar New Year theme. The updater resumes and verifies large downloads in parts.
+- **Voice tuning**　Added a vocal pitch model, solo detection, fixed mixer ordering and a live pitch graph. Fixed loading older presets and identifying channels in voice commands.
+- **UI**　Classic dark · Moonlit ink · Lunar New Year · Apricot · Polar glow · Obsidian gold
+- **www.20xin.com**　Revised diagnostics and statistics settings. Tuning terms are sent only when you choose to share them. The official site is www.20xin.com.
+
+</details>
+
+## Transcription by part
+
+Lead vocals, harmonies and instruments are analyzed separately. Vibrato fragments are merged, solo rests kept and staves chosen by instrument. Check fast runs and overlapping parts against the recording.
 
 **24-band dynamic EQ · 5 independent delays · 29 mixer channels · 80 effects presets**
-
-Windows 10 / 11 x64 · [Download EXE](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_setup_Windows_1.1.18.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_1.1.18_Windows_x64.zip) · [Releases](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.20xin.com/en/)
-
-## 1.1.18 · Playback tuned to your device
-
-Open Audio quality in Monitor. Shared mode follows Windows. Exclusive auto mode prefers the source rate and the best supported precision. Turn down your amp first and compare Direct and the processed mix at matched levels.
-
-Save filters, H2 and H3 harmonics, headroom, balance and polarity per device. Harmonics start off. These settings affect monitoring only. Use the vendor’s panel for internal DAC settings.
-
-[Audio quality](images/dac.png) · [Interface style](images/styles.png) · [Get started](images/guide.png)
-
-Route up to four input pairs and four output pairs. Choose system defaults or add a virtual cable’s playback end and use its recording end as the streaming mic. Duplicate channels and loopback conflicts are checked.
-
-Use system defaults or multiple inputs and outputs. Loopback conflicts are blocked. Open UI for six styles and the quick guide.
-
-Upgrade to the 1.1.18 updater with the installer or offline update ZIP. It supports large files, resumable transfers and verification.
 
 ### Loop the beats you want to practise
 
@@ -104,11 +216,11 @@ Select a command microphone or type a request. The tuning plan shows the target,
 
 Windows 10 / 11 x64, .NET Framework 4.8 and the Microsoft Visual C++ x64 runtime. Setup follows the system display language and falls back to English.
 
-20xinaudio 1.1.18 includes the new updater and enhanced vocal model. For 1.1.10 through 1.1.17, run the full installer or extract the entire update ZIP outside the app folder. Close the old app, run updata/update.exe from the extracted folder and select the installed 20xinaudio.exe. Settings and playlists are kept. For 1.1.9 and earlier use the full installer.
+Windows 1.1.18 users can update in the app or extract the update ZIP outside the install folder. Quit the app, run updata/update.exe and select the installed 20xinaudio.exe. For earlier versions use the full installer.
 
-20xinaudio_setup_Windows_1.1.18.exe · [ZIP · 1.1.10–1.1.17 → 1.1.18](https://www.20xin.com/down/20xinaudio_1.1.18_update.zip)
+20xinaudio_setup_Windows_1.2.3.exe · [Update ZIP · 1.1.18 → 1.2.3](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_update.zip) · [Source and build notes](https://github.com/20xin/20xin/releases/download/v1.2.3/FFmpeg-source-and-build.zip)
 
-The installer has no Windows Authenticode signature. Compare its SHA-256 with [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.18/SHA256SUMS.txt). The app checks for updates and banners online. Usage statistics and fault reports are optional.
+The installer has no Windows Authenticode signature. Compare its SHA-256 with [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.2.3/SHA256SUMS.txt). The app checks for updates and banners online. Usage statistics and fault reports are optional.
 
 Usage and fault sharing are optional. Ad views count separately and can be disabled in Diagnostics. IP counting needs separate consent. You review each shared phrase, kept for 90 days without recordings.
 

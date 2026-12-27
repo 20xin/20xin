@@ -2,27 +2,139 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Español](README.es.md) · **Français** · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Русский](README.ru.md)
 
-**Un meilleur son sur des casques et des enceintes abordables**
+**Suréchantillonnage HIFI, lissage 4× et 28 modèles d’amplis à lampes. Passez de A à B pendant la lecture.**
 
-20xinaudio est un lecteur de musique gratuit pour Windows avec une console de mixage en temps réel. Il permet de maîtriser les basses qui résonnent, de clarifier les voix, d’adoucir les aigus et de recentrer l’image stéréo sur casque, enceintes de bureau ou chaîne hi-fi. Les ingénieurs du son peuvent aussi isoler et traiter les parties d’un mixage stéréo.
+Windows 10 / 11 x64 · [Installation Windows](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_setup_Windows_1.2.3.exe) · [ZIP portable](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_Windows_x64.zip) · [Versions](https://github.com/20xin/20xin/releases/latest) · [Site officiel](https://www.20xin.com/fr/)
+
+[Intel macOS 13.4+ · Version d’essai Mac sans notarisation Apple](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_macOS_x86_64.zip) · [HIFI](https://www.20xin.com/fr/#hifi) · [SHA-256](https://github.com/20xin/20xin/releases/download/v1.2.3/SHA256SUMS.txt)
+
+L’app porte une signature ad hoc et n’a pas été notariée par Apple. macOS peut bloquer la première ouverture. Comparez le SHA-256 à celui de notre site. En cas de blocage, conservez le message et arrêtez-vous. Gardez les protections du système activées.
+
+## 1.2.3 · Un même passage, deux écoutes
+
+### Suréchantillonnage HIFI · SoXR
+
+Dans le routage, choisissez HIFI et lisez un morceau local à 1,0×. Désactivez filtres, harmoniques et compensation de gain pour commencer. Comparez à volume égal. Si les fréquences d’origine et de sortie coïncident, le lecteur évite le rééchantillonnage. Windows propose une sortie partagée ou exclusive. Le Mac utilise Core Audio en mode partagé. Le suréchantillonnage va jusqu’à 384 kHz sur les appareils compatibles. Il ne recrée pas les détails absents de l’enregistrement.
+
+Choix automatique du couple fréquence et résolution jusqu’à 384 kHz. À vitesse normale et fréquences égales, la conversion est évitée. Suréchantillonnage précis par SoXR. Choisit une fréquence élevée en privilégiant 24 bits ou plus et active le lissage. Le volume, la sourdine et l’appareil par défaut sont préservés.
+
+![Suréchantillonnage HIFI](images/hifi-fr.webp)
+
+### Échantillonnage lissé   4×
+
+Trois points sont calculés entre les échantillons. Le signal est reconstruit à densité quadruple, puis filtré et envoyé à la fréquence choisie.
+
+![Échantillonnage lissé](images/interpolate-fr.webp)
+
+### Simulation de lampes · Amplis classiques
+
+79 références de lampes pour le préampli, le pilote, la puissance et le redresseur. Désactivez chaque étage ou coupez les lampes pour retrouver le son d’origine.
+
+NHA-300B　·　JJ 6SN7 → JJ 6SL7 → Western Electric 300B
+
+28 amplis avec leur propre réponse. Le relief sonore est actif par défaut, réglable en lecture et mémorisé par sortie. Niveau à 100 % et protection des crêtes réelles conservés. Le relief sonore accentue les différences de timbre. Les modèles approchent les appareils à partir de mesures, de spécifications et d’estimations.
+
+![Amplis classiques](images/ampmodels-fr.webp)
+
+[Simulation de lampes](images/tube-fr.webp) · [Réglez votre couleur sonore](images/hifi-fr.webp)
+
+### Comparaison A/B
+
+En HIFI aussi, A et B mémorisent entrées, sorties, micros, volume et qualité. Copier duplique le groupe actif. Après un changement de format ou d’appareil, la lecture reprend au même point. La sourdine reste globale.
+
+Réglez A et copiez vers B. À volume égal, changez seulement le filtre ou l’ampli. Un changement de format ou d’appareil marque une brève pause avant de reprendre au même endroit.
+
+![A/B](images/ab123-fr.webp)
+
+### macOS · Intel · Version d’essai Mac sans notarisation Apple
+
+[Intel macOS 13.4+ · Version d’essai Mac sans notarisation Apple](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_macOS_x86_64.zip)
+
+L’app porte une signature ad hoc et n’a pas été notariée par Apple. macOS peut bloquer la première ouverture. Comparez le SHA-256 à celui de notre site. En cas de blocage, conservez le message et arrêtez-vous. Gardez les protections du système activées.
+
+Décompressez le ZIP et faites glisser 20xinaudio.app en entier dans Applications. Baissez le volume, ajoutez un morceau local, choisissez la sortie et les canaux gauche et droit dans le routage, puis lancez la lecture.
+
+Le chant et les commandes vocales nécessitent l’accès au micro. La sortie Core Audio est partagée. Pour diffuser, captez le son de l’app ou utilisez un périphérique de bouclage existant. Le pilote de câble virtuel Windows ne s’installe pas sur Mac. Les réglages restent sur ce Mac. Téléchargez les mises à jour adaptées à votre puce sur notre site.
+
+![macOS · Core Audio](images/mac123-fr.webp)
+
+### Voix · Suivre le chant
+
+Chaque micro suit la voix originale ou se corrige selon la gamme. Timbre et effets séparés pour les deux micros. Le suivi verrouille la correction et rend la valeur manuelle à l’arrêt. Glissement naturel ou effet rapide. « Plus » ouvre la tranche du micro choisi. Suivez le chant ou coupez les effets par micro. Accès direct au retrait de la voix, à la réverbération et à l’écho.
+
+### Windows · Diffusez avec le câble 20xin
+
+L’installation et les mises à jour Windows comprennent un pilote audio signé par Microsoft. Connectez 20xin output dans l’envoi audio et choisissez 20xin input comme micro de diffusion. Gardez la sortie par défaut et ne renvoyez pas ce retour dans l’entrée musique. Arrêtez la lecture avant de changer d’appareil. Mettez un casque, coupez le double retour et lancez le contrôle du larsen.
+
+Si Windows demande une autorisation, consultez le message du pilote. Une version portable est aussi proposée.
+
+<details>
+<summary><strong>1.2.3 · HIFI / Correctifs / Lecture et routage</strong></summary>
+
+### HIFI
+
+- **Comparaison A/B**　En HIFI aussi, A et B mémorisent entrées, sorties, micros, volume et qualité. Copier duplique le groupe actif. Après un changement de format ou d’appareil, la lecture reprend au même point. La sourdine reste globale.
+- **Mode HIFI**　HIFI contourne mixage, séparation et micros. Baissez l’ampli avant de comparer à 1,0× à volume égal.
+- **HIFI · Taux et résolution**　Choix automatique du couple fréquence et résolution jusqu’à 384 kHz. À vitesse normale et fréquences égales, la conversion est évitée. Suréchantillonnage précis par SoXR.
+- **Optimiser**　Choisit une fréquence élevée en privilégiant 24 bits ou plus et active le lissage. Le volume, la sourdine et l’appareil par défaut sont préservés.
+- **HIFI · Lissage 4×**　Trois points intermédiaires par intervalle reconstituent l’onde à densité quadruple. Après filtrage, la sortie reprend la fréquence choisie.
+- **Format de sortie**　4× est la densité interne. Pour une sortie à 48 kHz, le calcul se fait à 192 kHz. La résolution détermine la quantification sans recréer les détails perdus.
+- **Appareil et format**　La sortie partagée suit le mixeur système. Le mode exclusif automatique privilégie la source. En manuel, choisissez une fréquence et une résolution prises en charge.
+
+### Filtres et harmoniques
+
+- **HIFI · Écoute en direct**　Modifiez les filtres, H2 et H3 pendant la lecture. En HIFI locale à source unique, le décodeur effectue les calculs et lisse les changements sans rouvrir l’appareil.
+- **Filtre numérique**　Huit filtres dont phase linéaire, phase minimale et passe-haut à 18 Hz. L’aide compare les courbes et affiche la coupure.
+- **Référence du filtre**　Source conserve la coupure après suréchantillonnage. Sortie suit la fréquence de l’appareil. Le passe-haut à 18 Hz reste fixe. Sans filtre, les deux sont sans effet.
+- **H2 / H3**　H2 et H3 gagnent −35, −30 et −25 dBc. Plus près de 0, l’effet augmente. Référence sur un son pur pleine échelle. Les harmoniques dépendent du niveau.
+- **Harmoniques**　28 amplis avec leur propre réponse. Le relief sonore est actif par défaut, réglable en lecture et mémorisé par sortie. Niveau à 100 % et protection des crêtes réelles conservés.
+- **Dithering auto**　Pour réduire à 16 ou 24 bits entiers, un léger bruit triangulaire disperse la distorsion de quantification. Les valeurs exactes, le silence et la résolution accrue restent sans bruit ajouté.
+- **Réserve de niveau**　Réduisez les deux canaux pour laisser de la marge aux crêtes des filtres et des harmoniques. Essayez −1 dB.
+
+### Correctifs
+
+- **Muet**　Correction de la sourdine persistante après une déconnexion. Seul un clic active la sourdine générale. F12 et la protection contre le larsen arrêtent la lecture sans la modifier.
+- **Sortie d’écoute**　En lecture locale à sortie unique, une seule tentative reprend au même endroit sur le même appareil. En cas d’échec ou de changement d’appareil, la lecture s’arrête.
+- **Répéter le titre**　La répétition continue avec le panneau qualité ouvert. En HIFI à vitesse normale sur une seule sortie, le flux est conservé. L’arrêt actualise aussitôt l’état.
+- **Tampon de lecture**　Correction d’attentes à 384 kHz avec de grands tampons. Retour au partage sans format forcé incompatible. En cas de refus, essai du format précédent.
+- **Filtres et harmoniques**　Marge de crête adaptée aux harmoniques. Appliquez fréquence et résolution ensemble pour éviter les arrêts répétés.
+- **Préréglages**　Les anciens formats ne sont plus lus comme des entiers. A/B et réglages sont conservés. La commande vocale distingue mieux mix global et piste.
+- **Avis**　En cas d’échec, l’étape et le code sont affichés. Le brouillon reste local. Un nouvel envoi sans modification conserve le même identifiant pour éviter les doublons.
+
+### Stéréo et pistes IA
+
+- **Stéréo**　Profils par appareil, sélection exclusive, protection des crêtes et harmoniques en option. Dynamique améliorée en stéréo, en séparation IA et à vitesse normale.
+- **Séparation IA**　Mixage flottant à 48 kHz, protection des crêtes et ordre fixe. La transcription distingue voix et instruments, regroupe le vibrato et préserve les silences.
+- **Mixeur**　Analyse séparée de la voix principale, des harmonies et des instruments. Silences des solos conservés, portée simple pour la guitare, double possible au clavier et durées indépendantes dans les accords.
+- **Instrument principal**　Les fragments de vibrato sont regroupés. La partition complète est ensuite affinée par partie. Moins de fausses notes rapides, silences conservés en automatique et pour l’instrument soliste.
+- **Anti-écrêtage**　La protection des crêtes vraies estime les pics entre échantillons et réduit les deux canaux avant saturation. Elle concerne aussi l’export.
+
+### Voix
+
+- **Justesse**　Chaque micro suit la voix originale ou se corrige selon la gamme. Timbre et effets séparés pour les deux micros.
+- **Suivre le chant**　Le suivi verrouille la correction et rend la valeur manuelle à l’arrêt. Glissement naturel ou effet rapide. « Plus » ouvre la tranche du micro choisi.
+- **Sans effets**　Suivez le chant ou coupez les effets par micro. Accès direct au retrait de la voix, à la réverbération et à l’écho.
+- **Envoi direct**　Installation et mises à jour incluent un pilote signé par Microsoft. 20xin output et 20xin input apparaissent à l’activation du câble.
+- **20xin input**　Appliquez et lancez la lecture. Sélectionnez 20xin input comme micro de diffusion et désactivez la double écoute.
+- **Test anti-larsen**　L’envoi direct associe les retours et bloque les erreurs de connexion. Contrôle du larsen, routage et thèmes simplifiés.
+
+### Lecture et routage
+
+- **Ajouter un dossier**　Ajouter ou déposer un dossier inclut tous les sous-dossiers. Les chemins distinguent les titres identiques. F5 complète la liste sans changer son ordre.
+- **Routage**　Entrée musique et sortie d’écoute par défaut du système. Routes multiples, détection des doublons et boucles et guide de branchement au premier lancement.
+- **Qualité audio**　Le dither automatique est désactivé par défaut. Appliquez fréquence et résolution ensemble pour reprendre après une brève pause. Les graphiques sont accessibles depuis le moniteur et sa sortie.
+- **Liste des chansons**　Recherche, saut par initiale, forme d’onde, menu de vitesse et thème du Nouvel An lunaire. L’outil de mise à jour reprend et vérifie les gros fichiers par blocs.
+- **Réglage vocal**　Modèle vocal intégré, solos améliorés et ordre des pistes stabilisé. Courbe de hauteur en direct. Chargement des anciens préréglages et choix des canaux par la voix corrigés.
+- **UI**　Sombre classique · Encre de lune · Nouvel An lunaire · Abricot · Lueur polaire · Obsidienne et or
+- **www.20xin.com**　Options de diagnostic et de statistiques revues. Seuls les termes que vous choisissez de partager sont transmis. Site officiel www.20xin.com.
+
+</details>
+
+## Transcription par partie
+
+Le chant principal, les harmonies et les instruments sont analysés séparément. Les fragments du vibrato sont regroupés, les silences des solos préservés et les portées adaptées à l’instrument. Vérifiez les passages rapides ou superposés à l’oreille.
 
 **EQ dynamique à 24 bandes · 5 retards indépendants · 29 voies de mixage · 80 préréglages d’effets**
-
-Windows 10 / 11 x64 · [Installation Windows](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_setup_Windows_1.1.18.exe) · [ZIP portable](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_1.1.18_Windows_x64.zip) · [Versions](https://github.com/20xin/20xin/releases/latest) · [Site officiel](https://www.20xin.com/fr/)
-
-## 1.1.18 · Une écoute adaptée à votre appareil
-
-Ouvrez Qualité audio dans le suivi. Le mode partagé suit Windows. Le mode exclusif automatique privilégie la fréquence source et la meilleure résolution disponible. Baissez l’ampli avant de comparer à volume égal.
-
-Filtres, harmoniques H2 et H3, réserve, balance et polarité sont mémorisés par sortie. Les harmoniques sont désactivées par défaut. Ces options ne touchent que l’écoute. Utilisez le panneau du fabricant pour le DAC interne.
-
-[Qualité audio](images/dac-fr.png) · [Style de l’interface](images/styles-fr.png) · [Premiers pas](images/guide-fr.png)
-
-Choisissez les appareils par défaut ou jusqu’à quatre paires en entrée et quatre en sortie. Pour diffuser, ajoutez la sortie du câble virtuel et sélectionnez son entrée comme micro. Les doublons et boucles sont contrôlés.
-
-Entrées et sorties multiples ou par défaut, avec contrôle des boucles. Ouvrez UI pour les six styles et le guide.
-
-Installez le nouvel outil 1.1.18 avec l’installateur ou le ZIP hors ligne. Il gère les gros fichiers, la reprise et la vérification.
 
 ### Répétez les mesures à travailler
 
@@ -104,11 +216,11 @@ Choisissez le micro de commande ou saisissez votre demande. Le plan indique la c
 
 Windows 10 / 11 x64, .NET Framework 4.8 et Microsoft Visual C++ x64. L’installation reprend la langue de Windows ou utilise l’anglais si elle est indisponible.
 
-20xinaudio 1.1.18 inclut le nouvel outil de mise à jour et le modèle vocal avancé. De 1.1.10 à 1.1.17, utilisez le programme d’installation ou extrayez le ZIP entier hors du dossier de l’application. Fermez le logiciel, lancez updata/update.exe dans le dossier extrait et choisissez le fichier 20xinaudio.exe installé. Réglages et listes sont conservés. Jusqu’à 1.1.9, utilisez le programme d’installation complet.
+Sous Windows 1.1.18, mettez à jour depuis l’app ou décompressez le ZIP hors du dossier d’installation. Quittez l’app, lancez updata/update.exe et sélectionnez le fichier 20xinaudio.exe installé. Pour les versions antérieures, utilisez le programme d’installation complet.
 
-20xinaudio_setup_Windows_1.1.18.exe · [ZIP · 1.1.10–1.1.17 → 1.1.18](https://www.20xin.com/down/20xinaudio_1.1.18_update.zip)
+20xinaudio_setup_Windows_1.2.3.exe · [ZIP de mise à jour · 1.1.18 → 1.2.3](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_update.zip) · [Sources et compilation](https://github.com/20xin/20xin/releases/download/v1.2.3/FFmpeg-source-and-build.zip)
 
-Le programme d’installation ne porte pas de signature Windows Authenticode. Vérifiez le SHA-256 dans [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.18/SHA256SUMS.txt). La vérification des mises à jour et le chargement des bandeaux utilisent Internet. Les statistiques et rapports d’erreurs sont facultatifs.
+Le programme d’installation ne porte pas de signature Windows Authenticode. Vérifiez le SHA-256 dans [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.2.3/SHA256SUMS.txt). La vérification des mises à jour et le chargement des bandeaux utilisent Internet. Les statistiques et rapports d’erreurs sont facultatifs.
 
 Partage des usages et incidents facultatif. Comptage des annonces désactivable dans Diagnostic. Accord séparé pour les IP. Chaque expression confirmée est conservée 90 jours sans son.
 

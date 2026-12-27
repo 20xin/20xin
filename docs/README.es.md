@@ -2,27 +2,139 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · **Español** · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Русский](README.ru.md)
 
-**Mejor sonido en auriculares y altavoces económicos**
+**Sobremuestreo HIFI, suavizado 4× y 28 amplificadores clásicos de válvulas. Alterna entre A y B durante la reproducción.**
 
-20xinaudio es un reproductor de música gratuito con mezclador en tiempo real para Windows. Permite controlar graves retumbantes, aclarar las voces, suavizar agudos molestos y mejorar la imagen estéreo en auriculares, altavoces de escritorio y equipos de alta fidelidad. Los profesionales de la mezcla pueden separar una grabación estéreo y procesar cada parte por separado.
+Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_setup_Windows_1.2.3.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_Windows_x64.zip) · [Versiones](https://github.com/20xin/20xin/releases/latest) · [Web oficial](https://www.20xin.com/es/)
+
+[Intel macOS 13.4+ · Prueba para Mac sin notarización de Apple](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_macOS_x86_64.zip) · [HIFI](https://www.20xin.com/es/#hifi) · [SHA-256](https://github.com/20xin/20xin/releases/download/v1.2.3/SHA256SUMS.txt)
+
+La app tiene una firma ad hoc y carece de notarización de Apple. macOS puede bloquear el primer inicio. Compara el SHA-256 con el de nuestra web. Si se bloquea, conserva el aviso y detente. Mantén activada la protección del sistema.
+
+## 1.2.3 · Un pasaje conocido, dos formas de escucharlo
+
+### Sobremuestreo HIFI · SoXR
+
+Selecciona HIFI en Enrutamiento y reproduce una pista local a 1,0×. Empieza sin filtros, armónicos ni compensación de ganancia. Compara al mismo volumen. Si coinciden las frecuencias de origen y salida, se omite el remuestreo. Windows admite salida compartida o exclusiva. Mac usa Core Audio compartido. Si el dispositivo lo admite, puedes subir la frecuencia hasta 384 kHz. Esto no recupera información ausente en la grabación.
+
+El ajuste automático combina tasa y bits hasta 384 kHz. A velocidad normal y con tasas iguales omite el remuestreo. Para subir la tasa usa SoXR de alta precisión. Se elige una frecuencia alta, con preferencia por 24 bits o más, y se activa el muestreo suave. Se conservan el volumen, el silencio y el dispositivo predeterminado.
+
+![Sobremuestreo HIFI](images/hifi-es.webp)
+
+### Muestreo suave   4×
+
+Se calculan tres puntos entre cada par de muestras. Se reconstruye la onda a 4×, se filtra fuera de banda y se emite a la frecuencia seleccionada.
+
+![Muestreo suave](images/interpolate-es.webp)
+
+### Simulación de válvulas · Amplis clásicos
+
+Elige entre 79 entradas para previo, excitador, potencia y rectificador. Puedes omitir cada etapa o desactivar las válvulas para escuchar el original.
+
+NHA-300B　·　JJ 6SN7 → JJ 6SL7 → Western Electric 300B
+
+28 amplis con graves, medios y agudos propios. El realce viene activo, se cambia al escuchar y se guarda por salida. Se mantienen la excitación al 100 % y la protección de pico real. El realce destaca el timbre. Los modelos aproximan los equipos mediante mediciones, especificaciones y estimaciones.
+
+![Amplis clásicos](images/ampmodels-es.webp)
+
+[Simulación de válvulas](images/tube-es.webp) · [Elige tu timbre](images/hifi-es.webp)
+
+### Comparación A/B
+
+También en HIFI, A y B guardan entradas, salidas, micros, volumen y calidad. Copiar duplica el grupo activo. Al cambiar dispositivo o formato se reanuda en el mismo punto. Se mantiene el silencio global.
+
+Configura A y copia sus ajustes a B. Iguala el volumen y cambia solo el filtro o el ampli. Al cambiar de dispositivo o formato hay una pausa breve y la música sigue desde el mismo punto.
+
+![A/B](images/ab123-es.webp)
+
+### macOS · Intel · Prueba para Mac sin notarización de Apple
+
+[Intel macOS 13.4+ · Prueba para Mac sin notarización de Apple](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_macOS_x86_64.zip)
+
+La app tiene una firma ad hoc y carece de notarización de Apple. macOS puede bloquear el primer inicio. Compara el SHA-256 con el de nuestra web. Si se bloquea, conserva el aviso y detente. Mantén activada la protección del sistema.
+
+Descomprime el ZIP y arrastra 20xinaudio.app completo a Aplicaciones. Baja el volumen, añade una canción local, elige la salida y los canales izquierdo y derecho en Enrutamiento e inicia la reproducción.
+
+El canto y el control por voz requieren permiso de micrófono. La salida es compartida mediante Core Audio. Para emitir, captura el audio de la app o usa un retorno existente. El controlador de cable virtual de Windows no se instala en Mac. Los ajustes se guardan en el Mac. Descarga en nuestra web la actualización para tu chip.
+
+![macOS · Core Audio](images/mac123-es.webp)
+
+### Voces · Seguir voz
+
+Cada micro puede seguir la voz original o corregirse según la escala. El timbre y los efectos son independientes. Seguir voz bloquea la intensidad y al desactivarlo vuelve el valor manual. Corrección suave o efecto rápido. Más abre el mezclador del micro elegido. Cada micro puede seguir la voz o evitar efectos. Ajusta la voz original, la reverberación y el eco.
+
+### Windows · Emite con el cable 20xin
+
+La instalación y las actualizaciones de Windows incluyen un controlador de audio firmado por Microsoft. Conecta 20xin output en el envío de audio y elige 20xin input como micrófono en tu programa de emisión. Conserva el dispositivo predeterminado y evita devolver esa señal a la entrada de música. Detén la reproducción antes de cambiar de dispositivo. Usa auriculares, apaga la monitorización duplicada y comprueba los acoples.
+
+Revisa el aviso del controlador si Windows pide permiso. También tienes una edición portátil.
+
+<details>
+<summary><strong>1.2.3 · HIFI / Correcciones / Reproducción y rutas</strong></summary>
+
+### HIFI
+
+- **Comparación A/B**　También en HIFI, A y B guardan entradas, salidas, micros, volumen y calidad. Copiar duplica el grupo activo. Al cambiar dispositivo o formato se reanuda en el mismo punto. Se mantiene el silencio global.
+- **Modo HIFI**　HIFI omite mezcla, separación y micrófonos. Baja primero el amplificador y compara a 1,0× con el mismo volumen.
+- **HIFI · Tasa y bits**　El ajuste automático combina tasa y bits hasta 384 kHz. A velocidad normal y con tasas iguales omite el remuestreo. Para subir la tasa usa SoXR de alta precisión.
+- **Optimizar**　Se elige una frecuencia alta, con preferencia por 24 bits o más, y se activa el muestreo suave. Se conservan el volumen, el silencio y el dispositivo predeterminado.
+- **HIFI · Suavizado 4×**　Calcula tres muestras intermedias por intervalo. Reconstruye a densidad cuádruple, limita la banda y entrega a la frecuencia elegida.
+- **Formato de salida**　4× es la densidad interna. Con salida a 48 kHz se reconstruye a 192 kHz. Los bits fijan la precisión y el sobremuestreo no recupera detalles perdidos.
+- **Dispositivo y formato**　Compartida sigue el mezclador del sistema. Exclusiva automática prioriza la frecuencia de origen. En manual eliges frecuencia y bits compatibles.
+
+### Filtros y armónicos
+
+- **HIFI · Ajuste en vivo**　Ajusta filtros, H2 y H3 durante la reproducción. En HIFI local de una sola fuente, el decodificador realiza el cálculo y suaviza las transiciones sin reabrir la salida.
+- **Filtro digital**　Ocho filtros con fase lineal, mínima o paso alto a 18 Hz. Pulsa la ayuda para comparar la respuesta y el corte.
+- **Referencia del filtro**　Origen conserva el corte al subir la tasa. Salida sigue al dispositivo. El paso alto de 18 Hz es fijo. Sin filtro, ninguna opción cambia el sonido.
+- **H2 / H3**　H2 y H3 añaden −35, −30 y −25 dBc. Cuanto más cerca de 0, más fuerte. Referencia de tono a escala completa. El efecto depende del nivel musical.
+- **Modo armónico**　28 amplis con graves, medios y agudos propios. El realce viene activo, se cambia al escuchar y se guarda por salida. Se mantienen la excitación al 100 % y la protección de pico real.
+- **Dither automático**　Al reducir a enteros de 16 o 24 bits, un leve ruido triangular dispersa la distorsión de cuantización. No se añade al silencio, las muestras exactas ni al subir la profundidad.
+- **Margen de nivel**　Baja ambos canales para dejar margen a los picos generados por filtros y armónicos. Prueba primero con −1 dB.
+
+### Correcciones
+
+- **Silenciar**　Se corrigió el silencio persistente tras una desconexión. Solo un clic activa el silencio general. F12 y el control de acoples detienen la reproducción sin cambiarlo.
+- **Salida de escucha**　En reproducción local con una sola ruta, se intenta reanudar una vez en el mismo dispositivo y posición. Si falla o cambia el equipo, se detiene sin pasar a otros altavoces.
+- **Repetir pista**　Corregida la repetición con el panel de calidad abierto. HIFI a velocidad normal reutiliza el flujo de una sola ruta. Parar actualiza el estado de inmediato.
+- **Búfer de audio**　Corregida la espera con búferes grandes a 384 kHz. Al volver a compartida se eliminan formatos forzados incompatibles. Si se rechaza el formato se prueba el anterior.
+- **Filtros y armónicos**　El nivel de armónicos reserva margen para los picos. Cambia tasa y bits juntos para continuar sin paradas repetidas.
+- **Presets**　Corregida la lectura de etiquetas de formato como enteros en ajustes antiguos. Se conservan A/B y ajustes. La voz distingue mejor mezcla y pista.
+- **Comentarios**　Los errores indican el paso y el código. El borrador queda en el equipo. Si reintentas sin editar, se usa el mismo identificador para evitar duplicados.
+
+### Estéreo y pistas IA
+
+- **Estéreo**　Perfiles por dispositivo, ajuste exclusivo, protección de picos y armónicos opcionales. Mejora de la dinámica en estéreo, separación por IA y reproducción a velocidad normal.
+- **Separación IA**　Mezcla flotante a 48 kHz, protección de picos y orden fijo. La transcripción separa voces e instrumentos, agrupa el vibrato y conserva silencios.
+- **Mezclador**　Análisis separado de voz principal, armonías e instrumentos. Se respetan los silencios del solo. Guitarra usa un pentagrama, teclado admite dos y las notas de un acorde pueden durar distinto.
+- **Instrumento principal**　Se unen los fragmentos del vibrato. La partitura completa aparece primero y luego se afina por partes. Menos notas falsas en pasajes rápidos y silencios en solos tanto en automático como con el instrumento principal.
+- **Anticlip**　La protección de pico real estima los picos entre muestras y atenúa los dos canales antes de la sobrecarga. También afecta a las exportaciones.
+
+### Voces
+
+- **Afinación**　Cada micro puede seguir la voz original o corregirse según la escala. El timbre y los efectos son independientes.
+- **Seguir voz**　Seguir voz bloquea la intensidad y al desactivarlo vuelve el valor manual. Corrección suave o efecto rápido. Más abre el mezclador del micro elegido.
+- **Sin efectos**　Cada micro puede seguir la voz o evitar efectos. Ajusta la voz original, la reverberación y el eco.
+- **Envío en vivo**　La instalación y las actualizaciones incluyen un controlador firmado por Microsoft. 20xin output y 20xin input aparecen al activar el cable.
+- **20xin input**　Aplica e inicia la reproducción. En la app de emisión elige 20xin input como micrófono y desactiva el monitoreo duplicado.
+- **Control de acoples**　El envío en vivo empareja los retornos de grabación y bloquea conexiones erróneas. Se añadió una prueba de acoples y se simplificaron las rutas y los temas.
+
+### Reproducción y rutas
+
+- **Añadir carpeta**　Al añadir o arrastrar una carpeta se incluyen todas las subcarpetas. Las rutas distinguen títulos iguales. F5 añade canciones sin cambiar el orden existente.
+- **Rutas**　Entrada musical y salida de escucha con opción predeterminada del sistema. Rutas múltiples, control de duplicados y bucles, y guía inicial de conexiones.
+- **Calidad de audio**　El dither automático viene desactivado. Aplica frecuencia y bits a la vez para continuar tras una pausa breve. Consulta los gráficos desde Monitor o la salida de escucha.
+- **Lista de reproducción**　Búsqueda, salto por inicial, navegación por forma de onda, menú de velocidad y tema de Año Nuevo lunar. El actualizador reanuda y comprueba archivos grandes por partes.
+- **Ajuste por voz**　Modelo vocal integrado, solos mejorados y orden fijo del mezclador. Gráfico de afinación en vivo. Correcciones al cargar ajustes antiguos y reconocer canales por voz.
+- **UI**　Oscuro clásico · Tinta lunar · Año Nuevo lunar · Albaricoque · Luz polar · Obsidiana y oro
+- **www.20xin.com**　Ajustes de diagnóstico y estadísticas revisados. Los términos de mezcla solo se envían si eliges compartirlos. Web oficial www.20xin.com.
+
+</details>
+
+## Transcripción por partes
+
+Se analizan por separado la voz, las armonías y los instrumentos. Se agrupan las notas del vibrato, se respetan los silencios del solo y se elige el pentagrama según el instrumento. Contrasta los pasajes rápidos y superpuestos con el original.
 
 **EQ dinámica de 24 bandas · 5 retardos independientes · 29 canales de mezcla · 80 presets de efectos**
-
-Windows 10 / 11 x64 · [Instalador](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_setup_Windows_1.1.18.exe) · [ZIP portátil](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_1.1.18_Windows_x64.zip) · [Versiones](https://github.com/20xin/20xin/releases/latest) · [Web oficial](https://www.20xin.com/es/)
-
-## 1.1.18 · Reproducción adaptada a tu equipo
-
-Abre Calidad de audio en Monitor. El modo compartido sigue a Windows. El exclusivo automático prioriza la frecuencia original y la mejor resolución disponible. Baja el amplificador antes de comparar a igual volumen.
-
-Guarda filtros, armónicos H2 y H3, margen, balance y polaridad por dispositivo. Los armónicos vienen desactivados. Solo afectan a la escucha. Usa el panel del fabricante para el DAC interno.
-
-[Calidad de audio](images/dac-es.png) · [Estilo de interfaz](images/styles-es.png) · [Primeros pasos](images/guide-es.png)
-
-Elige las salidas predeterminadas o hasta cuatro pares de entrada y cuatro de salida. Para transmitir, añade la salida del cable virtual y usa su extremo de grabación como micrófono. Se comprueban duplicados y bucles.
-
-Usa dispositivos predeterminados o varias entradas y salidas con control de bucles. En UI hay seis estilos y una guía.
-
-Actualiza la herramienta 1.1.18 con el instalador o el ZIP sin conexión. Admite archivos grandes, reanudación y verificación.
 
 ### Repite los compases que quieras practicar
 
@@ -104,11 +216,11 @@ Selecciona un micrófono de comandos o escribe tu petición. El plan muestra el 
 
 Windows 10 / 11 x64, .NET Framework 4.8 y Microsoft Visual C++ x64. El instalador usa el idioma de Windows o el inglés si no está disponible.
 
-20xinaudio 1.1.18 incluye el nuevo actualizador y el modelo vocal mejorado. Para 1.1.10 a 1.1.17, usa el instalador o extrae todo el ZIP de actualización fuera de la carpeta de la aplicación. Cierra el programa, ejecuta updata/update.exe desde la carpeta extraída y selecciona el 20xinaudio.exe instalado. Se conservan ajustes y listas. Para 1.1.9 o anteriores usa el instalador completo.
+En Windows 1.1.18, actualiza desde la app o extrae el ZIP de actualización fuera de la carpeta de instalación. Cierra la app, ejecuta updata/update.exe y selecciona el 20xinaudio.exe instalado. Para versiones anteriores, usa el instalador completo.
 
-20xinaudio_setup_Windows_1.1.18.exe · [ZIP · 1.1.10–1.1.17 → 1.1.18](https://www.20xin.com/down/20xinaudio_1.1.18_update.zip)
+20xinaudio_setup_Windows_1.2.3.exe · [ZIP de actualización · 1.1.18 → 1.2.3](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_update.zip) · [Código y compilación](https://github.com/20xin/20xin/releases/download/v1.2.3/FFmpeg-source-and-build.zip)
 
-El instalador no tiene firma Windows Authenticode. Compara el SHA-256 con [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.18/SHA256SUMS.txt). La aplicación consulta actualizaciones y anuncios en línea. Las estadísticas y los informes de fallos son opcionales.
+El instalador no tiene firma Windows Authenticode. Compara el SHA-256 con [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.2.3/SHA256SUMS.txt). La aplicación consulta actualizaciones y anuncios en línea. Las estadísticas y los informes de fallos son opcionales.
 
 El uso y los fallos se comparten a voluntad. Desactiva el recuento de anuncios en Diagnóstico. Contar IP requiere permiso aparte. Cada frase se confirma y se guarda 90 días sin audio.
 

@@ -2,27 +2,139 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **Deutsch** · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Русский](README.ru.md)
 
-**Besserer Klang für günstige Kopfhörer und Lautsprecher**
+**HIFI-Upsampling, 4-fache Glättung und 28 klassische Röhrenverstärker. Beim Hören direkt zwischen A und B wechseln.**
 
-20xinaudio ist ein kostenloser Musikplayer mit Echtzeitmischer für Windows. Stimmen Sie Kopfhörer, Schreibtischlautsprecher und Hi-Fi-Anlagen ab. Reduzieren Sie dröhnende Bässe, verbessern Sie die Sprachverständlichkeit und glätten Sie scharfe Höhen. Für den professionellen Mix lassen sich einzelne Stimmen und Instrumente aus einer Stereodatei trennen und separat bearbeiten.
+Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_setup_Windows_1.2.3.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.20xin.com/de/)
+
+[Intel macOS 13.4+ · Mac-Testversion ohne Apple-Notarisierung](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_macOS_x86_64.zip) · [HIFI](https://www.20xin.com/de/#hifi) · [SHA-256](https://github.com/20xin/20xin/releases/download/v1.2.3/SHA256SUMS.txt)
+
+Die App ist ad hoc signiert. Apple hat sie nicht notarisiert. macOS kann den ersten Start blockieren. SHA-256 mit der Website vergleichen. Bei einer Sperre die Meldung aufbewahren und abbrechen. Den Systemschutz eingeschaltet lassen.
+
+## 1.2.3 · Eine vertraute Passage, zwei Klänge
+
+### HIFI-Upsampling · SoXR
+
+Im Routing HIFI wählen und einen lokalen Titel mit 1,0× abspielen. Filter, Obertöne und Pegelausgleich zuerst ausschalten. Bei gleicher Lautstärke vergleichen. Stimmen Quell- und Ausgaberate überein, entfällt die Abtastratenwandlung. Windows bietet gemeinsame und exklusive Ausgabe. Der Mac nutzt Core Audio im gemeinsamen Modus. Je nach Gerät ist Upsampling bis 384 kHz möglich. Fehlende Details der Aufnahme lassen sich so nicht wiederherstellen.
+
+Automatische Gerätewahl für Formatpaare bis 384 kHz. Bei Originaltempo und gleicher Rate entfällt die Wandlung. Präzises Upsampling mit SoXR. Wählt eine hohe Rate mit möglichst 24 Bit oder mehr und aktiviert die Glättung. Abhörpegel, Stummschaltung und Standardgerät bleiben erhalten.
+
+![HIFI-Upsampling](images/hifi-de.webp)
+
+### Abtastglättung   4×
+
+Drei Zwischenwerte pro Abtastintervall ergeben intern die vierfache Dichte. Nach der Bandbegrenzung erfolgt die Ausgabe mit der gewählten Rate.
+
+![Abtastglättung](images/interpolate-de.webp)
+
+### Röhrensimulation · Klassische Verstärker
+
+79 Röhren stehen für Vorstufe, Treiber, Endstufe und Gleichrichter bereit. Jede Stufe lässt sich einzeln überbrücken. Für den Originalklang alle Röhren deaktivieren.
+
+NHA-300B　·　JJ 6SN7 → JJ 6SL7 → Western Electric 300B
+
+28 Verstärker mit eigenem Frequenzgang. Der Klangakzent ist standardmäßig aktiv, beim Hören umschaltbar und pro Ausgabegerät gespeichert. Drive 100 % und True-Peak-Schutz bleiben erhalten. Der Klangakzent betont Unterschiede. Messwerte, technische Daten und Schätzungen dienen zur Annäherung an die Geräte.
+
+![Klassische Verstärker](images/ampmodels-de.webp)
+
+[Röhrensimulation](images/tube-de.webp) · [Dein Klang für jedes Gerät](images/hifi-de.webp)
+
+### A/B-Vergleich
+
+A und B speichern auch in HIFI Ein- und Ausgänge, Mikrofone, Pegel und Klang. Kopieren überträgt die aktive Gruppe. Nach Geräte- oder Formatwechsel geht es an derselben Stelle weiter. Stummschaltung bleibt global.
+
+A einrichten und nach B kopieren. Bei gleichem Pegel nur Filter oder Verstärker wechseln. Ein Geräte- oder Formatwechsel unterbricht kurz und setzt an gleicher Stelle fort.
+
+![A/B](images/ab123-de.webp)
+
+### macOS · Intel · Mac-Testversion ohne Apple-Notarisierung
+
+[Intel macOS 13.4+ · Mac-Testversion ohne Apple-Notarisierung](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_macOS_x86_64.zip)
+
+Die App ist ad hoc signiert. Apple hat sie nicht notarisiert. macOS kann den ersten Start blockieren. SHA-256 mit der Website vergleichen. Bei einer Sperre die Meldung aufbewahren und abbrechen. Den Systemschutz eingeschaltet lassen.
+
+ZIP entpacken und 20xinaudio.app vollständig in „Programme“ ziehen. Lautstärke senken, einen lokalen Titel hinzufügen, unter Routing den Ausgang und die linken und rechten Kanäle wählen und die Wiedergabe starten.
+
+Gesang und Sprachsteuerung benötigen Mikrofonzugriff. Die App nutzt die gemeinsame Core Audio-Ausgabe. Für Streams den App-Ton erfassen oder ein vorhandenes Loopback-Gerät nutzen. Der Windows-Treiber für das virtuelle Kabel wird auf dem Mac nicht installiert. Einstellungen bleiben auf diesem Mac. Updates für deinen Chip gibt es auf unserer Website.
+
+![macOS · Core Audio](images/mac123-de.webp)
+
+### Gesang · Gesang folgen
+
+Jedes Mikrofon kann der Aufnahme folgen oder die nächste Note der Tonleiter ansteuern. Klang und Effekte sind für beide Mikros getrennt regelbar. Beim Folgen ist die Stärke gesperrt, danach gilt der manuelle Wert. Natürliche Korrekturen gleiten, Hard Tune springt direkt zur Note. Mehr öffnet den gewählten Mikrofonkanal. Jedes Mikrofon kann dem Gesang folgen oder Effekte umgehen. Direkter Zugriff auf Gesang, Hall und Echo.
+
+### Windows · Mit dem 20xin-Kabel streamen
+
+Windows-Installation und Updates enthalten einen von Microsoft signierten Audiotreiber. In der Stream-Ausgabe 20xin output verbinden und in der Streaming-App 20xin input als Mikrofon wählen. Standardgerät beibehalten und den Rückkanal vom Musikeingang trennen. Vor dem Gerätewechsel die Wiedergabe stoppen. Kopfhörer verwenden, doppeltes Monitoring ausschalten und auf Rückkopplung prüfen.
+
+Wenn Windows um Erlaubnis bittet, den Treiberhinweis prüfen. Eine portable Version steht ebenfalls bereit.
+
+<details>
+<summary><strong>1.2.3 · HIFI / Fehlerkorrekturen / Player und Routing</strong></summary>
+
+### HIFI
+
+- **A/B-Vergleich**　A und B speichern auch in HIFI Ein- und Ausgänge, Mikrofone, Pegel und Klang. Kopieren überträgt die aktive Gruppe. Nach Geräte- oder Formatwechsel geht es an derselben Stelle weiter. Stummschaltung bleibt global.
+- **HIFI-Modus**　HIFI im Routing umgeht Mix, Trennung und Mikrofone. Verstärker zuerst leiser stellen und bei 1,0× mit gleichem Pegel vergleichen.
+- **HIFI · Rate und Bittiefe**　Automatische Gerätewahl für Formatpaare bis 384 kHz. Bei Originaltempo und gleicher Rate entfällt die Wandlung. Präzises Upsampling mit SoXR.
+- **Automatisch optimieren**　Wählt eine hohe Rate mit möglichst 24 Bit oder mehr und aktiviert die Glättung. Abhörpegel, Stummschaltung und Standardgerät bleiben erhalten.
+- **HIFI · 4×-Glättung**　Drei Zwischenwerte je Intervall ergeben vierfache Dichte. Nach der Bandbegrenzung erfolgt die Ausgabe mit der gewählten Rate.
+- **Ausgabeformat**　4× gilt intern. Bei 48 kHz Ausgabe kann mit 192 kHz rekonstruiert werden. Die Bittiefe bestimmt die Quantisierung. Verlorene Details bleiben verloren.
+- **Gerät und Format**　Gemeinsam folgt dem Systemmixer. Exklusiv automatisch bevorzugt die Quellrate. Manuell sind unterstützte Raten und Bittiefen wählbar.
+
+### Filter und Obertöne
+
+- **HIFI · Live-Klang**　Digitalfilter, H2 und H3 lassen sich während der Wiedergabe anpassen. Lokales HIFI mit einer Quelle rechnet im Decoder und blendet Änderungen ohne erneutes Öffnen des Geräts über.
+- **Digitalfilter**　Acht Filter mit linearer oder minimaler Phase und 18-Hz-Hochpass. Das Fragezeichen zeigt den Vergleich mit Grenzfrequenz.
+- **Filterbezug**　Die Quelle hält die Grenzfrequenz beim Upsampling konstant. Die Ausgabe folgt der Geräterate. Der 18-Hz-Hochpass bleibt fest. Ohne Filter wirken beide Einstellungen nicht.
+- **H2 / H3**　Neue H2- und H3-Stufen bei −35, −30 und −25 dBc. Näher an 0 ist stärker. Bezug ist ein voll ausgesteuerter Sinus. Die Wirkung ist pegelabhängig.
+- **Obertonmodus**　28 Verstärker mit eigenem Frequenzgang. Der Klangakzent ist standardmäßig aktiv, beim Hören umschaltbar und pro Ausgabegerät gespeichert. Drive 100 % und True-Peak-Schutz bleiben erhalten.
+- **Auto-Dither**　Beim Reduzieren auf 16 oder 24 Bit verteilt leises Dreiecksrauschen den Quantisierungsfehler. Stille, genaue Werte und erhöhte Bittiefe bleiben rauschfrei.
+- **Aussteuerungsreserve**　Beide Kanäle absenken, damit Spitzen durch Filter und Obertöne Platz haben. Zum Einstieg −1 dB wählen.
+
+### Fehlerkorrekturen
+
+- **Ton aus**　Nach einem Gerätefehler blieb der Player bisher stumm. Nur ein Klick aktiviert die Stummschaltung. F12 und Rückkopplungsschutz stoppen die Wiedergabe, ohne den Schalter zu ändern.
+- **Monitorausgang**　Bei Ausfall oder Lesestillstand eines lokalen Titels mit einer Route wird einmal am selben Gerät und derselben Stelle fortgesetzt. Bei Gerätewechsel oder Fehlschlag stoppt der Player.
+- **Titel wiederholen**　Wiederholen endet nicht mehr bei geöffneter Klangansicht. HIFI nutzt bei Normaltempo und einer Route denselben Stream. Stopp aktualisiert den Status sofort.
+- **Wiedergabepuffer**　Lange Wartezeiten bei 384 kHz und großem Puffer behoben. Im gemeinsamen Modus werden ungeeignete Vorgaben gelöscht. Bei Ablehnung wird das alte Format versucht.
+- **Filter und Obertöne**　Pegelreserve passend zu den Obertönen. Rate und Bittiefe zusammen übernehmen und ohne mehrfachen Stopp fortsetzen.
+- **Presets**　Alte Formatnamen werden nicht mehr als Zahlen gelesen. A/B und Einstellungen bleiben erhalten. Sprachbefehle unterscheiden Gesamtmix und Einzelspur besser.
+- **Feedback**　Fehler zeigen Schritt und Code an. Entwürfe bleiben lokal. Erneutes Senden desselben Texts verwendet dieselbe ID und verhindert Duplikate.
+
+### Stereo und KI-Spuren
+
+- **Stereo**　Geräteprofile, exklusive Formatanpassung, Spitzenschutz und optionale Obertöne. Verbesserte Dynamik bei Stereo, KI-Trennung und Originaltempo.
+- **KI-Trennung**　48-kHz-Gleitkommamix, Spitzenschutz und feste Reihenfolge. Getrennte Notenerkennung für Stimmen und Instrumente bündelt Vibrato und erhält Pausen.
+- **Mixer**　Hauptgesang, Harmonien und Instrumente werden getrennt analysiert. Solopausen bleiben erhalten. Gitarre nutzt ein System, Tasten können zwei nutzen. Akkordtöne dürfen einzeln ausklingen.
+- **Leitinstrument**　Vibrato wird zusammengefasst. Die erste Gesamtpartitur wird pro Stimme verfeinert. Weniger Fehlnoten in schnellen Läufen und echte Solopausen bei Automatik und Hauptinstrument.
+- **Clip-Schutz**　Der True-Peak-Schutz schätzt Spitzen zwischen Abtastwerten und senkt bei drohender Übersteuerung beide Kanäle ab. Gilt auch für Exporte.
+
+### Gesang
+
+- **Tonkorrektur**　Jedes Mikrofon kann der Aufnahme folgen oder die nächste Note der Tonleiter ansteuern. Klang und Effekte sind für beide Mikros getrennt regelbar.
+- **Gesang folgen**　Beim Folgen ist die Stärke gesperrt, danach gilt der manuelle Wert. Natürliche Korrekturen gleiten, Hard Tune springt direkt zur Note. Mehr öffnet den gewählten Mikrofonkanal.
+- **Effekte aus**　Jedes Mikrofon kann dem Gesang folgen oder Effekte umgehen. Direkter Zugriff auf Gesang, Hall und Echo.
+- **Stream-Ausgabe**　Installation und Updates enthalten einen von Microsoft signierten Treiber. 20xin output und 20xin input erscheinen nach Aktivierung des Kabels.
+- **20xin input**　Übernehmen und Wiedergabe starten. In der Streaming-App 20xin input als Mikrofon wählen. Doppeltes Mithören deaktivieren.
+- **Rückkopplungscheck**　Die Stream-Ausgabe ordnet Rückkanäle zu und verhindert Fehlverbindungen. Rückkopplungsprüfung, übersichtlicheres Routing und überarbeitete Farben.
+
+### Player und Routing
+
+- **Ordner hinzufügen**　Beim Hinzufügen oder Ablegen eines Ordners werden alle Unterordner erfasst. Pfade unterscheiden gleichnamige Titel. F5 ergänzt neue Titel und behält die Reihenfolge bei.
+- **Routing**　Systemstandard für Musikeingang und Abhörausgang, mehrere Routen und Prüfung auf doppelte Kanäle und Schleifen. Beim ersten Start erklärt die App die Verkabelung.
+- **Klangqualität**　Auto-Dither ist standardmäßig aus. Rate und Bittiefe lassen sich gemeinsam übernehmen. Die Wiedergabe wird nach kurzer Pause fortgesetzt. Vergleichsgrafiken gibt es in Monitor und Abhörausgang.
+- **Playlist**　Titelsuche, Sprung nach Anfangsbuchstaben, Wellenform, Tempomenü und Neujahrsdesign. Große Updates lassen sich abschnittsweise fortsetzen und prüfen.
+- **Sprachbefehl**　Gesangsmodell, bessere Soloerkennung und feste Spurreihenfolge. Live-Tonhöhe sowie Korrekturen für ältere Presets und die Kanalwahl per Sprachbefehl.
+- **UI**　Klassisch dunkel · Mond und Tusche · Frühlingsfest · Aprikose · Polarlicht · Obsidian und Gold
+- **www.20xin.com**　Diagnose und Statistik überarbeitet. Klangbegriffe werden nur nach Auswahl zum Teilen übertragen. Offizielle Website www.20xin.com.
+
+</details>
+
+## Noten nach Stimmen
+
+Gesang, Harmonien und Instrumente werden getrennt erkannt. Vibrato wird gebündelt, Solopausen bleiben erhalten und das Notensystem richtet sich nach dem Instrument. Schnelle Läufe und überlagerte Stimmen mit der Aufnahme abgleichen.
 
 **24-Band-Dynamik-EQ · 5 unabhängige Verzögerungen · 29 Mixerkanäle · 80 Effekt-Presets**
-
-Windows 10 / 11 x64 · [Windows-Setup](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_setup_Windows_1.1.18.exe) · [Portable ZIP](https://github.com/20xin/20xin/releases/download/v1.1.18/20xinaudio_1.1.18_Windows_x64.zip) · [Versionen](https://github.com/20xin/20xin/releases/latest) · [Website](https://www.20xin.com/de/)
-
-## 1.1.18 · Wiedergabe passend zum Gerät
-
-Unter Monitoring die Klangqualität öffnen. Der gemeinsame Modus folgt Windows. Exklusiv-Automatik bevorzugt Quellrate und höchste unterstützte Auflösung. Verstärker zuerst leiser stellen und bei gleichem Pegel vergleichen.
-
-Filter, H2 und H3, Pegelreserve, Balance und Polarität werden pro Gerät gespeichert. Obertöne sind zunächst aus. Diese Einstellungen betreffen nur das Abhören. Interne DAC-Optionen bietet der Hersteller.
-
-[Klangqualität](images/dac-de.png) · [Oberfläche](images/styles-de.png) · [Erste Schritte](images/guide-de.png)
-
-Bis zu vier Eingangs- und vier Ausgangspaare oder Standardgeräte wählen. Für Streams die Wiedergabeseite des virtuellen Kabels hinzufügen und die Aufnahmeseite als Mikrofon wählen. Doppelte Kanäle und Schleifen werden geprüft.
-
-Standardgeräte und mehrere Ein- und Ausgänge mit Loopback-Prüfung. Unter UI gibt es sechs Designs und eine Anleitung.
-
-Updater 1.1.18 per Installation oder Offline-ZIP erneuern. Große Downloads lassen sich fortsetzen und prüfen.
 
 ### Schwierige Takte in Schleife üben
 
@@ -104,11 +216,11 @@ Wählen Sie ein Befehlsmikrofon oder geben Sie Text ein. Der Plan zeigt Ziel, al
 
 Windows 10 / 11 x64, .NET Framework 4.8 und Microsoft Visual C++ x64. Das Setup übernimmt die Windows-Anzeigesprache, andernfalls Englisch.
 
-20xinaudio 1.1.18 enthält den neuen Updater und das erweiterte Gesangsmodell. Für 1.1.10 bis 1.1.17 das Installationsprogramm nutzen oder das Update-ZIP vollständig außerhalb des Programmordners entpacken. Die App schließen, im entpackten Ordner updata/update.exe starten und die installierte 20xinaudio.exe wählen. Einstellungen und Listen bleiben erhalten. Bis 1.1.9 ist die vollständige Installation nötig.
+Ab Windows-Version 1.1.18 direkt in der App aktualisieren oder das Update-ZIP außerhalb des Installationsordners entpacken. App schließen, updata/update.exe starten und die installierte 20xinaudio.exe wählen. Für ältere Versionen den vollständigen Installer nutzen.
 
-20xinaudio_setup_Windows_1.1.18.exe · [ZIP · 1.1.10–1.1.17 → 1.1.18](https://www.20xin.com/down/20xinaudio_1.1.18_update.zip)
+20xinaudio_setup_Windows_1.2.3.exe · [Update-ZIP · 1.1.18 → 1.2.3](https://github.com/20xin/20xin/releases/download/v1.2.3/20xinaudio_1.2.3_update.zip) · [Quellcode und Bauanleitung](https://github.com/20xin/20xin/releases/download/v1.2.3/FFmpeg-source-and-build.zip)
 
-Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-Wert mit [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.1.18/SHA256SUMS.txt). Updates und Banner erfordern eine Internetverbindung. Nutzungsstatistiken und Fehlerberichte sind freiwillig.
+Das Setup hat keine Windows-Authenticode-Signatur. Vergleichen Sie den SHA-256-Wert mit [SHA256SUMS.txt](https://github.com/20xin/20xin/releases/download/v1.2.3/SHA256SUMS.txt). Updates und Banner erfordern eine Internetverbindung. Nutzungsstatistiken und Fehlerberichte sind freiwillig.
 
 Nutzungs- und Fehlerberichte sind freiwillig. Anzeigenzählung unter Diagnose abschaltbar. IP-Zählung nur mit eigener Zustimmung. Bestätigte Begriffe bleiben 90 Tage ohne Tonaufnahmen gespeichert.
 
